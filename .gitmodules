@@ -1,0 +1,6 @@
+# This app-testing gitlink has no published remote and is not used by the book.
+# Keep the recorded commit intact while skipping it in recursive web builds.
+[submodule "internal_testing_package"]
+	path = internal_testing_package
+	url = ""
+	update = none
