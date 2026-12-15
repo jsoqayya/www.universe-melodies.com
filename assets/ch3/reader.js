@@ -66,12 +66,10 @@ function resizePic(enable){
 all('.zoomable').forEach(b=>b.onclick=()=>{const im=b.querySelector('img');big.alt=im.alt;big.src=im.src;openPanel(viewer);resizePic(false)});
 zoom.onclick=big.onclick=()=>resizePic(!view.classList.contains('enlarged'));
 viewer.addEventListener('close',()=>{big.removeAttribute('src');resizePic(false)});
-let settings={skin:'paper',font:'naskh',size:100};
-try{const s=JSON.parse(recall('prefs'));if(s&&['day','night','paper'].includes(s.skin)&&['naskh','amiri'].includes(s.font)&&s.size>=80&&s.size<=140)settings=s}catch{}
+let settings={skin:'paper',font:'naskh'};
+try{const s=JSON.parse(recall('prefs'));if(s&&['day','night','paper'].includes(s.skin)&&['naskh','amiri'].includes(s.font))settings={skin:s.skin,font:s.font}}catch{}
 function apply(){
  root.dataset.skin=settings.skin;root.dataset.font=settings.font;
- root.style.setProperty('--size',settings.size/100);
- id('size').textContent=ar(settings.size)+'٪';id('plus').disabled=settings.size>=140;id('minus').disabled=settings.size<=80;
  all('#settings [data-skin]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.skin===settings.skin));
  all('#settings [data-font]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.font===settings.font));
  tick()
@@ -84,9 +82,7 @@ function change(vals){
 }
 all('#settings [data-skin]').forEach(b=>b.onclick=()=>change({skin:b.dataset.skin}));
 all('#settings [data-font]').forEach(b=>b.onclick=()=>change({font:b.dataset.font}));
-id('plus').onclick=()=>change({size:Math.min(140,settings.size+10)});
-id('minus').onclick=()=>change({size:Math.max(80,settings.size-10)});
-id('reset').onclick=()=>change({skin:'paper',font:'naskh',size:100});
+id('reset').onclick=()=>change({skin:'paper',font:'naskh'});
 id('print').onclick=()=>{id('settings').close();window.print()};
 let collapsed=[];
 addEventListener('beforeprint',()=>{all('dialog[open]').forEach(x=>x.close());collapsed=all('details:not([open])');collapsed.forEach(x=>x.open=true);all('img[loading=lazy]').forEach(x=>x.loading='eager')});
