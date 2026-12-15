@@ -1,0 +1,73 @@
+/* الفصل الثامن · الشعر والحواشي المشتركة بين أكثر من موضع */
+.flow .copy h6 {
+  font: 700 1em/1.78 var(--book);
+  color: var(--sea);
+  margin: 1.1em 0 .45em;
+  break-after: avoid;
+  scroll-margin-block: 10px;
+}
+.flow .copy h6::before {
+  content: "";
+  display: inline-block;
+  width: .72em;
+  height: 2px;
+  margin-inline-end: .43em;
+  background: var(--linegold);
+  vertical-align: middle;
+}
+.sws {font: 400 1em/1 Amiri,serif}
+#contents .subs a.level-h6 {font-size: .93em; padding-inline-start: 2.6em; color: var(--sea)}
+#contents .subs a.level-h5 {font-weight: 600; color: var(--inkgold)}
+#contents .subs a {overflow-wrap:anywhere}
+#contents .subs a:hover {text-decoration:underline; text-underline-offset:4px}
+.copy .poem {
+  font: 400 1.045em/1.95 var(--display);
+  color: var(--memo-ink);
+  background: var(--cap-paper);
+  border-block: 1px solid var(--border);
+  border-radius: 4px 20px;
+  margin: 1.08em auto 1.3em;
+  padding: .75em .6em .46em;
+  text-align: center;
+  container: stanzas / inline-size;
+}
+.copy .poem[lang="fa"] {font-family:var(--book); font-size:1em}
+.copy .couplet {display:grid; grid-template-columns:1fr 1fr; gap:.9em; align-items:baseline; break-inside:avoid}
+.copy .couplet span,.poem>span {display:block; text-wrap:balance}
+.copy .poem figcaption {font: 400 1em/1.35 var(--book); margin-top:.28em; text-align:center; break-before:avoid}
+.poem figcaption::before,.poem figcaption::after {
+  content:""; display:inline-block; width:1.6em; height:1px; background:var(--linegold);
+  vertical-align:middle; margin-inline:.23em; opacity:.67;
+}
+.copy .poem .nref {vertical-align:middle}
+@container stanzas (max-width: 24em) {
+  .copy .couplet{display:block}
+  .copy .couplet+.couplet{margin-block-start:.24em;padding-block-start:.27em;border-top:1px solid var(--border)}
+}
+.notes-intro{margin:1em auto;color:var(--ink);font-size:var(--note-size);line-height:1.87}
+.notes-intro p{margin:.7em 0}
+.reflinks .backref[aria-current="location"] {color:var(--paper);background:var(--accent)}
+#notes li>div,#excerpt,.reflinks a {min-width:0;overflow-wrap:anywhere}
+#notes .reflinks a, #excerpt .reflinks a {max-width:100%}
+#excerpt .reflinks a:not(.backref){display:inline-block}
+@media screen{
+  .copy {container: prose / inline-size}
+  .copy>.h + .h{margin-top:.4em}
+  .copy>.h + h3.h{margin-top:1em}
+  .copy .poem .couplet + .couplet{padding-top:.15em}
+  .copy h3,.copy h4,.copy h5,.copy h6{line-height:1.7}
+  @media(max-width:530px){
+    .copy .poem{padding-inline:.3em;font-size:1.08em}
+    .copy .poem[lang="fa"]{font-size:1em}
+    #contents .subs .level-h5,#contents .subs .level-h6{padding-inline-start:1.2em}
+    .notes-intro{font-size:.93em}
+  }
+}
+@media print {
+  .copy .poem{container-type:normal;break-inside:avoid;margin:.75em auto;padding:.6em .25em .32em}
+  .copy .poem .couplet{display:grid;grid-template-columns:1fr 1fr;gap:.4em;margin:0;padding:0;border:0}
+  .copy h6,.copy h5,.copy h4,.copy h3{break-after:avoid-page}
+  .copy .poem .nref{font-size:.73em}
+  .notes-intro{font-size:12pt}
+  .copy .v,.copy .c,.copy .d {box-decoration-break:clone;-webkit-box-decoration-break:clone}
+}
