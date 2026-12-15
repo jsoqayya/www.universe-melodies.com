@@ -364,7 +364,7 @@ main{margin:0 auto;max-width:1316px;padding-inline:clamp(13px,3vw,42px)}
 #main .book-art{margin:1.45em auto 1.6em;max-width:745px;break-inside:avoid}
 #main .book-art figcaption{font:400 max(18px,.83em)/1.82 var(--book);color:var(--ink);margin:18px auto 10px}
 #main .book-art .art{outline:1px solid var(--border);border-radius:11px}
-.origin{display:block;color:var(--copper);font:600 13px/1.8 var(--ui);margin-bottom:6px}
+#main .book-art figcaption strong{color:var(--txt-sky);font-weight:700}
 #main .book-art{font-size:inherit}
 #main .art-note .art,#main .art-note .art img{height:auto;object-fit:contain}
 #notes .sources a,#excerpt .sources a{overflow-wrap:anywhere;white-space:normal}
@@ -408,7 +408,6 @@ main{margin:0 auto;max-width:1316px;padding-inline:clamp(13px,3vw,42px)}
  #main .part .plate{max-width:139mm;margin:6.5mm auto}
  #main .flow .copy .point{padding-inline-start:1.25em}
  #main .book-art{max-width:145mm;margin-block:8mm}#main .book-art figcaption{font-size:12pt;line-height:1.7}
- #main .origin{font-size:9.5pt}
  #main .copy>p,#main .copy div p{orphans:2;widows:2}
  #main .copy p,#main .copy .verse, #main .copy .saying, #main .copy .accent{margin-bottom:.55em}
  #main .copy .credit{break-before:avoid}
