@@ -17,11 +17,8 @@ function filterTOC(){
 }
 $('#toc input').oninput=filterTOC;
 $('#toc').onclose=()=>{$('#toc input').value='';filterTOC()};
-let size=23;
-function adjust(inc){size=Math.min(33,Math.max(18,size+inc));document.documentElement.style.setProperty('--size',size+'px')}
-$('#plus').onclick=()=>adjust(2);$('#minus').onclick=()=>adjust(-2);
 function dark(v){document.body.classList.toggle('night',v);$('#theme').textContent=v?'الوضع النهاري':'الوضع الليلي'}
-$('#theme').onclick=()=>dark(!document.body.classList.contains('night'));$('#normal').onclick=()=>{size=23;adjust(0);dark(false)};
+$('#theme').onclick=()=>dark(!document.body.classList.contains('night'));$('#normal').onclick=()=>{dark(false)};
 let backNight=false;
 addEventListener('beforeprint',()=>{backNight=document.body.classList.contains('night');dark(false)});
 addEventListener('afterprint',()=>dark(backNight));
