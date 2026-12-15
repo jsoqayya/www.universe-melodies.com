@@ -1,0 +1,106 @@
+/* Match the opening pages of chapter 1. Keep print layout independent. */
+@media screen {
+  :root {
+    --font-base: 24px;
+    --leading: 1.93;
+    --reading-size: var(--chosen-size, var(--font-base));
+    --reading-width: calc(min(990px, 90vw) - 2 * clamp(1rem, 3.1vw, 2.6rem));
+    --verse-size: 1.2em;
+    --note-size: max(20px, var(--reading-size) * .9);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  @media (max-width: 1120px) {
+    :root { --font-base: 23px }
+  }
+  @media (max-width: 950px) {
+    :root { --reading-width: calc(92vw - 2.6rem) }
+  }
+  @media (max-width: 755px) {
+    :root { --font-base: 22px; --leading: 1.87 }
+  }
+  @media (max-width: 720px) {
+    :root { --reading-width: calc(94vw - 1.7rem) }
+  }
+  @media (max-width: 630px) {
+    :root { --verse-size: 1.13em }
+  }
+  @media (max-width: 520px) {
+    :root { --reading-width: calc(100vw - 2.48rem) }
+  }
+  @media (max-width: 490px) {
+    :root { --font-base: 21px }
+  }
+  @media (max-width: 360px) {
+    :root { --font-base: 20px }
+  }
+  :root[data-air="true"] { --leading: 2.25 }
+  :root[data-skin="paper"], :root:not([data-skin]) body:not(.night) {
+    --paper: #fffdf8;
+    --bg: #fffdf8;
+    --ink: #1f323b;
+    --navy: #103f47;
+    --teal: #103f47;
+  }
+  :root[data-skin="paper"] body { background-image: none }
+  :root { --sz: var(--reading-size) }
+  main .chapter { padding-inline: min(var(--gutter), (100% - var(--reading-width)) / 2) }
+  main .prose, main .reading, main .flow {
+    width: min(100%, var(--reading-width));
+    max-width: none;
+    padding-inline: 0;
+    margin-inline: auto;
+  }
+  main .prose, main .reading, main .flow .copy, main .overview > div {
+    font-size: var(--reading-size);
+    line-height: var(--leading);
+    text-align: start;
+    overflow-wrap: anywhere;
+  }
+  main .flow .copy p:not(.cue) { text-align: start }
+  main .prose p, main .reading p, main .copy p { text-wrap: wrap }
+  main .sect0 #t0-2 p { font-size: 1em; line-height: inherit; color: var(--ink) }
+  main .prose h3, main .reading h3.head, main .reading .section-title,
+  main .flow .copy h3 {
+    font-family: var(--book, var(--main));
+    font-size: 1.32em;
+    line-height: 1.6;
+    font-weight: 700;
+  }
+  main .prose h4, main .reading h4:not(.section-title), main .flow .copy h4 {
+    font-size: 1.14em;
+    line-height: 1.7;
+  }
+  main .prose .poem { font-size: 1.1em }
+  main .prose blockquote:has(> .aya), main .reading blockquote:has(> .aya) {
+    font-size: var(--reading-size);
+  }
+  main .prose blockquote > .aya, main .reading blockquote > .aya, main .flow .copy .verse {
+    font-size: var(--verse-size);
+    line-height: 2.08;
+  }
+  main .prose p .aya, main .reading p .aya, main .flow .inlinev {
+    font-size: 1.09em;
+    line-height: 2;
+  }
+  main .reading blockquote small, main .flow .verse small,
+  main .prose .source, main .reading .quote b, main .reading .panel strong {
+    font-size: max(15px, var(--reading-size) * .7);
+    line-height: 1.9;
+  }
+  #notes li, #notes .endgroup li, #notes.appendix li {
+    font-size: var(--note-size);
+    line-height: 1.88;
+  }
+  #excerpt, #noteContents { font-size: var(--reading-size); line-height: var(--leading) }
+  #notes .links a, #notes .ref, #notes .ext, #excerpt .ref, #excerpt .ext, #noteContents .links a {
+    font-size: max(14px, var(--reading-size) * .65);
+    overflow-wrap: anywhere;
+  }
+  main .nref, main .mark { font-size: max(13px, var(--reading-size) * .62) }
+  @media (max-width: 520px) {
+    main .prose h3, main .reading h3.head, main .reading .section-title, main .flow .copy h3 {
+      font-size: max(25.28px, 1.2em);
+    }
+  }
+}
