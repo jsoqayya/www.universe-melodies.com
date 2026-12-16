@@ -255,3 +255,24 @@ dialog [role=status]{min-height:32px;margin-top:8px;text-align:center}
  .hero h1 img{width:37vw}
 }
 .book-name{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* غلاف الكتاب */
+#cover-open{display:block;cursor:zoom-in;border-radius:7px}
+#cover-open span{display:flex;align-items:center;justify-content:center;gap:8px;color:#125951;font:700 15px/1.5 ui,Tahoma,sans-serif;min-height:44px;margin-top:12px}
+#cover-open:hover span,#cover-open:focus-visible span{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){.book figure{max-width:clamp(218px,66vw,278px);margin-bottom:16px}}
+html.cover-visible{overflow:hidden}
+#cover-view{position:fixed;inset:0;margin:0;padding:0;border:0;border-radius:0;width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;overflow:hidden;background:#020913}
+#cover-view:not([open]){display:none}
+#cover-view::backdrop{background:#020913}
+.cover-stage{display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;height:100%;width:100%}
+.cover-stage:focus-visible{outline-offset:-3px}
+.cover-stage img{flex:none;width:min(100%,62.6953125vh);width:min(100%,62.6953125dvh);max-width:none;height:auto;aspect-ratio:642/1024;display:block;margin:auto;cursor:zoom-in;user-select:none}
+#cover-view.magnified img{width:min(200%,125.390625vh);width:min(200%,125.390625dvh);cursor:zoom-out}
+#cover-view.magnified .plus{display:none}
+#cover-view button{position:absolute;top:max(12px,env(safe-area-inset-top));width:46px;height:46px;border:1px solid #ecd39b91;color:#fff1cf;background:#030e21e6;box-shadow:0 2px 14px #0004}
+#cover-close{right:max(14px,env(safe-area-inset-right))}
+#cover-zoom{left:max(14px,env(safe-area-inset-left))}
+#cover-view button:hover{color:#ffda91;background:#122d42}
+#cover-view button svg{width:24px;height:24px}
+@media print{#cover-view,#cover-open span{display:none!important}html.cover-visible{overflow:visible}}
