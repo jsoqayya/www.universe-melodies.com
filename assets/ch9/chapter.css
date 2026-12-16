@@ -1,0 +1,122 @@
+/* ترانيم الكون | المنظور العلمي للكون الواعي */
+:root{--accent-star:#a87334;--slip:#f2f6f7;--echo:#eff5f0}
+:root[data-skin=night]{--accent-star:#e4b979;--slip:#17323a;--echo:#173733}
+#contents .subs a,.tocrow a,.appendix li>div,#excerpt,.reflinks a{min-width:0;overflow-wrap:anywhere}
+#contents .subs a:hover,.copy a.source:hover{text-decoration:underline;text-underline-offset:5px}
+#contents .branch{min-width:40px;min-height:40px}
+#contents .tocrow small{margin-block:0 .24em}
+#contents .tocrow bdi,#contents .subs bdi,.part h2 bdi,.copy h3 bdi,.copy h4 bdi{
+ font-size:.8em;font-family:Georgia,serif;line-height:1.55;unicode-bidi:isolate
+}
+#contents input{font-size:16px}
+#notes .reflinks a,#excerpt .reflinks a{max-width:100%}
+.reflinks .backref[aria-current=location]{color:var(--paper);background:var(--accent)}
+.reflinks>span{display:flex;flex-wrap:wrap;gap:.45em;max-width:100%}
+.reflinks>span:empty{display:none}
+#notes span[lang=en],#excerpt span[lang=en]{
+ display:block;color:var(--annotation);margin-top:.4em;font:400 .78em/1.63 Georgia,serif;
+ overflow-wrap:anywhere;unicode-bidi:isolate
+}
+#excerpt .reflinks a:not(.backref){display:inline-block}
+.title-art .art,.frontispiece .art{isolation:isolate}
+.frontispiece .art{outline:1px solid var(--frame);outline-offset:4px;box-shadow:0 12px 30px -23px #103d4eaa}
+.art .full{z-index:1}
+.part .kicker{color:var(--inkgold)}
+.part .seal svg{color:var(--linegold);margin:0;width:34px;height:34px}
+.part .seal{margin-bottom:13px}
+#chapter-map:focus:not(:focus-visible){outline:none}
+.copy .q .ayat{display:block}
+.copy .q a.source{display:inline-block}
+.copy .verselink{display:flex;align-items:baseline;gap:.15em;justify-content:center}
+.copy .verselink a.source{margin-inline:0}
+.copy .detail{border-inline-start:2px solid var(--greenline);margin-block:.65em;padding:.1em .82em .11em .28em}
+.copy .detail>strong{color:var(--verdigris);display:block;text-wrap:pretty;margin-bottom:.02em}
+.copy .detail>strong bdi{font-size:.77em}
+.copy .detail.reflection{background:var(--memo-paper);border-color:var(--linegold);border-radius:16px 3px 3px 16px;padding:.66em 1em;color:var(--memo-ink)}
+.copy .detail.reflection strong{color:var(--inkgold)}
+.copy .strophe{margin:1em auto 1.17em;background:var(--slip);padding:.65em 1em .65em .8em;border-radius:4px 18px;color:var(--deep)}
+.copy .strophe p{margin:0;position:relative;padding-inline-start:1em}
+.copy .strophe:not(.lyric,.final-lines) p:before{content:"";position:absolute;inset-inline-start:.13em;top:.82em;transform:rotate(45deg);background:var(--linegold);width:.29em;height:.29em}
+.copy .lyric,.copy .final-lines{background:transparent;border-radius:0;padding:.6em .2em;border-block:1px solid var(--border)}
+main .copy .lyric p,main .copy .final-lines p{padding:0;text-wrap:balance;font-weight:700;text-align:center!important}
+.copy .final-lines{background:var(--echo);border-color:var(--greenline);border-radius:21px 5px;padding:1.05em .7em .4em;margin-top:1.6em}
+.copy .final-lines p.signed{border-bottom:0!important;margin-bottom:0!important;margin-top:.7em!important}
+.copy .personal p{margin-bottom:.49em}
+.copy .personal p:last-child{margin-bottom:0}
+.copy .personal.closing-memory{background:var(--memo-paper);color:var(--memo-ink);padding:.82em 1.02em;border-radius:20px 4px;margin-block:1em}
+.copy h3.h+.h{margin-block-start:.34em}
+.copy h3.h+h3.h{margin-top:1em}
+.copy .first-question{color:var(--deep);font-weight:700}
+.copy .first-question+.first-question{margin-top:-.43em}
+.copy .quiet{color:var(--inkgold);font-weight:700}
+.copy .english{direction:ltr;text-align:left;line-height:1.52}
+.copy .english .nref{direction:rtl}
+.copy .c.passage p{margin:.36em 0}
+.copy .art-note figcaption b{display:block;margin-bottom:.21em}
+#notes li,#excerpt{overflow-wrap:anywhere}
+.copy .nref,.overview .nref{white-space:nowrap;unicode-bidi:isolate}
+@media screen{
+ .frontispiece{margin:27px auto 1.36em;width:calc(100% - 14px)}
+ .bookhead h1 span{white-space:nowrap}
+ .frontispiece .art{border-radius:clamp(16px,2.4vw,27px) 5px clamp(36px,6vw,67px) 5px}
+ .copy .art-note{overflow:hidden}
+ .copy .art-note .art:focus-visible{outline-offset:-4px}
+ .art:hover .full{transform:scale(1.06)}
+ #notes li .reflinks a,.reflinks a{min-height:32px}
+ #notes li .backref,#excerpt .backref{padding-inline:.75em}
+ #notes span[lang=en],#excerpt span[lang=en]{font-size:max(16px,.78em)}
+ .openings button:hover{color:var(--deep)}
+ #part-3 .copy .detail>strong{color:var(--sea)}
+ .part .plate .full{left:auto;right:13px;bottom:12px}
+ .openings .start{color:#fffcf2}
+ .openings .start:hover,.openings .start:focus-visible{background:#166a63;color:white}
+ .seal:before,.seal:after{width:4px;height:4px}
+ .title-art .art img,.frontispiece .art img{object-fit:cover}
+ @media(max-width:755px){
+  .frontispiece{margin:20px auto 1em}
+  .part .plate .full{bottom:8px;right:8px}
+  .copy .detail{padding-inline:.68em .02em}
+  .part .seal{margin-bottom:9px}
+  #chapter-map{line-height:1.6}
+  .copy .strophe{padding:.51em .59em}
+  .copy .v,.copy .personal.closing-memory{padding:.63em .7em}
+  .copy .c{padding-inline:.7em .55em}
+  .copy .art-note figcaption{line-height:1.83}
+  #contents .subs{padding-inline:7px}
+  #contents .subs .level-h4{padding-inline-start:1em}
+  .part h2 bdi{font-size:.72em}
+ }
+ @media(max-width:530px){
+  .bookhead h1 span{display:block}
+  .bookhead h1{line-height:1.32}
+  .bookhead .byline{margin:8px auto 19px}
+  .openings a,.openings button{padding-inline:7px;gap:6px}
+  .openings .start{padding-inline:13px}
+  .overview>div{padding-inline:.05em}
+  .part .kicker{margin-bottom:9px}
+  .copy .detail.reflection{padding:.56em .7em}
+  .copy .q .ayat{font-size:1.12em}
+  #notes li{padding-inline:.03em}
+  .notemenu a{font-size:15px;min-height:36px}
+  .part .seal svg{width:28px;height:28px}
+ }
+ @media(max-width:370px){
+  .openings .ico{width:15px;height:15px}
+  .openings a,.openings button{padding-inline:5px;gap:4px}
+  .openings .start{padding-inline:8px}
+ }
+}
+@media print{
+ .print-nav a{line-height:1.46;font-size:12pt}
+ .bookhead .plate{max-width:126mm}
+ .frontispiece{outline:0;margin:6mm auto}
+ .part,.copy .detail,.copy .strophe,.copy .personal,.copy .c{break-inside:avoid}
+ .copy .cue,.copy p:has(+blockquote),.copy p:has(+.q),.copy p:has(+.strophe){break-after:avoid}
+ .copy .personal,.copy .c,.copy .q{box-decoration-break:clone;-webkit-box-decoration-break:clone}
+ .appendix span[lang=en]{font-size:10pt}
+ .copy .nref{font-size:9pt}
+ .copy .strophe{padding:.43em .7em}
+ #notes li .backref{display:none}
+ .copy .lyric p,.copy .final-lines p{text-align:center}
+}
+
