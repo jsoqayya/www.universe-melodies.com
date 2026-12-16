@@ -1,0 +1,21 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+<title id="title">الإنسان الكوني، ترانيم الكون</title>
+<defs>
+ <linearGradient id="edge" x2="95%" y2="35%">
+  <stop stop-color="#65bde8"/><stop offset=".43" stop-color="#fff3cd"/><stop offset=".76" stop-color="#ffc56c"/><stop offset="1" stop-color="#f8d694"/>
+ </linearGradient>
+ <radialGradient id="skin" cx=".51" cy=".35" r=".7">
+  <stop stop-color="#164784"/><stop offset=".72" stop-color="#0a2144"/><stop offset="1" stop-color="#08172c"/>
+ </radialGradient>
+ <path id="arm" d="M50 48C40 46 44 31 64 30C81 29 91 39 85 51C91 31 52 34 50 48Z"/>
+</defs>
+<circle cx="64" cy="64" r="63.5" fill="#061324"/>
+<path d="M27 109C45 91 33 76 26 65C15 45 21 22 41 16C58 10 82 14 92 26C101 37 103 52 102 59C100 63 102 64 104 69L108 76Q111 81 104 81Q101 81 102 85Q103 88 100.2 89.4Q102 92 99.3 93.6Q96 95 97 99Q98 108 88 107Q76 105 74 105Q70 105 68 111L65 118" fill="url(#skin)" stroke="url(#edge)" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#ffd68a" transform="rotate(-26 57 45)">
+ <use href="#arm"/><use href="#arm" transform="rotate(180 57 45)"/>
+ <path d="M57 38Q58 44 63 45Q58 46 57 52Q56 46 51 45Q56 44 57 38" fill="#fff4cc" transform="rotate(26 57 45)"/>
+</g>
+<path d="M85 62Q92 59 98 57Q94 61 95 64Q90 65 85 62M73 67l1.5 4.5L79 73l-4.5 1.5L73 79l-1.5-4.5L67 73l4.5-1.5Z" fill="#ffe4a8"/>
+<path d="M34 83Q50 68 66 66Q85 63 97 44" stroke="#88cdfd" stroke-width="1.5" fill="none"/>
+<g fill="#f3f8ff"><circle cx="41" cy="33" r="1.7"/><circle cx="79" cy="52" r="1.6"/><circle cx="54" cy="81" r="1.7"/><circle cx="45" cy="94" r="1"/><circle cx="49" cy="23" r="1.1"/></g>
+</svg>
