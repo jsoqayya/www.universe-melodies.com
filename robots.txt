@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /$
+Allow: /favicon-96.png
+Allow: /favicon.ico
+Allow: /apple-touch-icon.png
+Allow: /assets/home/
