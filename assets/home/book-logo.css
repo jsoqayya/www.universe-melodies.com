@@ -1,0 +1,139 @@
+/* ترانيم الكون | شعار الغلاف في صفحات الكتاب */
+a.tc-logo {
+  box-sizing: border-box;
+  width: 108px;
+  min-height: 44px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  padding: 3px 6px;
+  border: 0;
+  border-radius: 9px;
+  line-height: 0;
+  background: #030e1f;
+  box-shadow: inset 0 0 0 1px #d5ab6240;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+a.tc-logo > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 263 / 134;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: contain;
+}
+a.tc-logo:hover { background-color: #0c2240; }
+a.tc-logo:focus-visible, a.tc-lang:focus-visible {
+  outline: 3px solid #c18b3b;
+  outline-offset: 3px;
+}
+a.tc-logo.tc-ornament, footer a.tc-logo.tc-foot {
+  display: flex;
+  width: 124px;
+  margin: 0 auto 18px;
+}
+.booktitle a.tc-logo, .titleplate a.tc-logo {
+  width: clamp(88px, 9.5vw, 142px);
+  background: transparent;
+  box-shadow: none;
+  filter: drop-shadow(0 1px 5px #01081799);
+  margin-bottom: 0;
+  padding: 0;
+}
+.titleplate a.tc-logo { margin-bottom: clamp(5px, 1.25vw, 18px); }
+a.tc-logo.tc-legacy-foot { width: 126px; margin-bottom: 16px; }
+.navbar .nav-brand {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: clamp(12px, 2vw, 28px);
+}
+.navbar .container { padding-block: 8px; }
+.navbar .nav-menu { align-items: center; }
+.navbar.tc-nav { padding-block: 0; }
+.tc-nav .container { padding-inline: 20px; }
+.tc-strip {
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 10px clamp(8px, 3vw, 32px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+a.tc-lang {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 22px;
+  background: #102b46;
+  border: 1px solid #b78a50;
+  text-decoration: none;
+  color: #ffdda0;
+  font: 600 15px/1.5 Tahoma,Arial,sans-serif;
+  white-space: nowrap;
+}
+a.tc-lang:hover { color: #fff5e3; background: #18395a; }
+@media (max-width: 960px) {
+  a.tc-logo { width: 98px; }
+  .navbar .nav-menu { gap: 16px; }
+  .tc-nav .nav-menu { font-size: 15px; }
+}
+@media (max-width: 768px) {
+  .tc-nav .nav-menu {
+    position: absolute;
+    top: 100%;
+    right: 12px;
+    padding: 18px;
+    background: #16213e;
+    border-radius: 0 0 12px 12px;
+  }
+  .tc-nav .nav-menu a { color: white; }
+}
+@media (max-width: 755px) {
+  /* Keep long links in older pages from widening the mobile navigation. */
+  .navbar ~ * p a[href^="http"] { overflow-wrap: anywhere; }
+  .tc-strip ~ .container, .navbar ~ section .container { overflow-wrap: anywhere; }
+  .tc-strip ~ * .flex.justify-between.border-t,
+  .tc-strip ~ * .chapter-navigation { flex-wrap: wrap; gap: 12px; }
+  .tc-strip ~ * .flex.justify-between.border-t > *,
+  .tc-strip ~ * .grid > * { min-width: 0; max-width: 100%; }
+  .tc-strip ~ * .chapter-navigation .nav-btn { flex-basis: 145px; box-sizing: border-box; max-width: 100%; }
+  .tc-strip ~ * table { display: block; max-width: 100%; overflow-x: auto; overflow-wrap: normal; }
+  html[dir="ltr"] body:has(> .tc-strip) { padding-inline: 8px; }
+  html[dir="ltr"] .tc-strip ~ .container { padding-inline: 16px; }
+  .navbar ~ section .container > div:has(img[src$="author-photo.jpg"]) > div { min-width: 0 !important; flex-basis: 260px !important; }
+  .navbar ~ section .container > div:has(img[src$="author-photo.jpg"]) { padding-inline: 16px !important; }
+  .navbar ~ .about-book .book-intro { grid-template-columns: minmax(0, 1fr) !important; }
+  .navbar ~ .about-book .book-3d { max-width: 100%; }
+  .navbar ~ section .container img[src$="author-photo.jpg"] { max-width: 100%; height: auto !important; }
+  .navbar ~ section .container [style*="minmax(280px"],
+  .navbar ~ .about-book .book-description [style*="minmax(250px"] { grid-template-columns: 1fr !important; }
+  a.tc-logo { width: 90px; padding: 3px 5px; }
+  .navbar .container { min-height: 66px; }
+  a.tc-lang { font-size: 14px; padding-inline: 13px; }
+  a.tc-logo.tc-ornament, footer a.tc-logo.tc-foot { width: 102px; margin-bottom: 12px; }
+  .booktitle a.tc-logo, .titleplate a.tc-logo { width: 88px; margin-bottom: 6px; }
+}
+@media (max-width: 390px) {
+  a.tc-logo.brand { width: 80px; padding-inline: 3px; }
+  .tc-strip { padding-inline: 4px; }
+}
+@media print {
+  .tc-strip { display: none; }
+  a.tc-logo.tc-ornament { width: 74pt; }
+}
