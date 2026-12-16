@@ -83,3 +83,57 @@
     status.textContent = ok ? 'تم نسخ الرابط' : 'حدّد الرابط وانسخه من الحقل أعلاه';
   });
 })();
+
+(() => {
+  const opener = document.getElementById('cover-open');
+  const viewer = document.getElementById('cover-view');
+  if (!opener || !viewer?.showModal) return; // The image link works without the dialog.
+  const stage = viewer.querySelector('.cover-stage');
+  const image = stage.querySelector('img');
+  const zoom = document.getElementById('cover-zoom');
+  const root = document.documentElement;
+  let ownsFullscreen = false;
+  opener.setAttribute('aria-haspopup', 'dialog');
+
+  function setZoom(large, x = .5, y = .5) {
+    viewer.classList.toggle('magnified', large);
+    zoom.title = large ? 'عرض الغلاف كاملًا' : 'تكبير التفاصيل';
+    zoom.setAttribute('aria-label', zoom.title);
+    stage.scrollLeft = image.offsetWidth * x - stage.clientWidth / 2;
+    stage.scrollTop = image.offsetHeight * y - stage.clientHeight / 2;
+  }
+  opener.addEventListener('click', async event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    image.src = opener.href;
+    // Enter fullscreen first so that the dialog stays above the page.
+    if (!document.fullscreenElement && document.fullscreenEnabled && root.requestFullscreen) {
+      try {
+        await root.requestFullscreen();
+        ownsFullscreen = document.fullscreenElement === root;
+      } catch {
+        // The dialog still fills the browser window.
+      }
+    }
+    viewer.showModal();
+    root.classList.add('cover-visible');
+    setZoom(false);
+  });
+  const toggle = () => setZoom(!viewer.classList.contains('magnified'));
+  zoom.addEventListener('click', toggle);
+  image.addEventListener('click', event => {
+    const r = image.getBoundingClientRect();
+    setZoom(!viewer.classList.contains('magnified'), (event.clientX - r.left) / r.width, (event.clientY - r.top) / r.height);
+  });
+  stage.addEventListener('click', event => { if (event.target === stage) viewer.close(); });
+  document.getElementById('cover-close').addEventListener('click', () => viewer.close());
+  document.addEventListener('fullscreenchange', () => {
+    if (ownsFullscreen && !document.fullscreenElement && viewer.open) viewer.close();
+  });
+  viewer.addEventListener('close', () => {
+    root.classList.remove('cover-visible');
+    if (ownsFullscreen && document.fullscreenElement === root) document.exitFullscreen().catch(() => {});
+    ownsFullscreen = false;
+    opener.focus({preventScroll:true});
+  });
+})();
