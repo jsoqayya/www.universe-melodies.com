@@ -1,446 +1,505 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!doctype html>
+<html lang="ar" dir="rtl" data-skin="paper" data-font="naskh">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ترانيم الختام لسيمفونية الوجود الواعي</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-color: #fdfbf7; /* لون كريمي هادئ للقراءة */
-            --text-color: #2c3e50;
-            --accent-color: #2980b9;
-            --verse-bg: #f4f8fb;
-            --verse-border: #bdc3c7;
-        }
-
-        body {
-            font-family: 'Amiri', serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 2;
-            margin: 0;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            background: #fff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-        }
-
-        h1 {
-            font-family: 'Cairo', sans-serif;
-            color: var(--accent-color);
-            text-align: center;
-            font-size: 2.2rem;
-            margin-bottom: 1.5rem;
-            border-bottom: 2px solid #eee;
-            padding-bottom: 20px;
-        }
-
-        h2 {
-            font-family: 'Cairo', sans-serif;
-            color: #2c3e50;
-            margin-top: 2.5rem;
-            margin-bottom: 1rem;
-            font-size: 1.6rem;
-            border-right: 4px solid var(--accent-color);
-            padding-right: 15px;
-        }
-
-        p {
-            margin-bottom: 1.2rem;
-            font-size: 1.2rem;
-            text-align: justify;
-        }
-
-        .verse-container {
-            background-color: var(--verse-bg);
-            border-right: 4px solid var(--accent-color);
-            padding: 20px;
-            margin: 25px 0;
-            border-radius: 4px;
-            text-align: center;
-        }
-
-        .verse-text {
-            font-family: 'Amiri', serif;
-            font-size: 1.4rem;
-            color: #2c3e50;
-            margin-bottom: 5px;
-            font-weight: bold;
-        }
-
-        .verse-ref {
-            font-size: 0.9rem;
-            color: #7f8c8d;
-        }
-
-        .quote {
-            font-style: italic;
-            color: #555;
-            border-left: none;
-            border-right: 3px solid #ddd;
-            padding-right: 15px;
-            margin: 20px 0;
-        }
-
-        .list-section {
-            background: #fcfcfc;
-            padding: 20px;
-            border-radius: 8px;
-            border: 1px solid #eee;
-            margin: 20px 0;
-        }
-
-        .list-item {
-            margin-bottom: 15px;
-        }
-        
-        .list-title {
-            font-family: 'Cairo', sans-serif;
-            font-weight: bold;
-            color: var(--accent-color);
-            display: block;
-            margin-bottom: 5px;
-        }
-
-        .conclusion {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #eee;
-            text-align: center;
-        }
-
-        .final-prayer {
-            text-align: center;
-            font-weight: bold;
-            margin-top: 30px;
-            color: var(--accent-color);
-        }
-
-        /* صناديق ملونة للنصوص المميزة */
-        .highlight-box {
-            padding: 20px;
-            border-radius: 10px;
-            margin: 25px 0;
-            border-right: 5px solid;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-        }
-
-        .highlight-blue {
-            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
-            border-right-color: #2196f3;
-        }
-
-        .highlight-green {
-            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
-            border-right-color: #4caf50;
-        }
-
-        .highlight-purple {
-            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
-            border-right-color: #9c27b0;
-        }
-
-        .highlight-amber {
-            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
-            border-right-color: #ff9800;
-        }
-
-        .highlight-teal {
-            background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%);
-            border-right-color: #009688;
-        }
-
-        .highlight-rose {
-            background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 100%);
-            border-right-color: #e91e63;
-        }
-
-        /* زر العودة للرئيسية */
-        .home-button {
-            display: inline-block;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 15px 40px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-family: 'Cairo', sans-serif;
-            font-weight: bold;
-            font-size: 1.1rem;
-            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
-            transition: all 0.3s ease;
-            margin: 20px 10px;
-        }
-
-        .home-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
-        }
-
-        .contents-button {
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-        }
-
-        .button-container {
-            text-align: center;
-            margin: 40px 0;
-            padding: 30px;
-            background: #f8f9fa;
-            border-radius: 15px;
-        }
-
-        @media (max-width: 600px) {
-            .container {
-                padding: 20px;
-            }
-            h1 {
-                font-size: 1.8rem;
-            }
-            p {
-                font-size: 1.1rem;
-            }
-            .home-button {
-                padding: 12px 25px;
-                font-size: 1rem;
-                margin: 10px 5px;
-            }
-        }
-    </style>
-<link rel="stylesheet" href="/assets/home/book-logo.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ترانيم الختام لسيمفونية الوجود الواعي | ترانيم الكون | الفصل السادس عشر | الدكتور جميل السقيا</title><meta name="author" content="الدكتور جميل السقيا"><meta name="theme-color" content="#143742">
+<meta name="description" content="عشر سنوات منذ أن وقفت أمام آية سورة الإسراء. وفي ختام «ترانيم الكون» أعود إلى الحديقة وإلى النجمة التي حدّثتك عنها في الفصل الأوّل.">
+<link rel="canonical" href="https://www.universe-melodies.com/conclusion">
+<link rel="alternate" hreflang="ar" href="https://www.universe-melodies.com/conclusion">
+<link rel="alternate" hreflang="en" href="https://www.universe-melodies.com/en/conclusion">
+<link rel="prev" href="/chapter15">
+<meta property="og:locale" content="ar_AR"><meta property="og:type" content="article"><meta property="og:site_name" content="ترانيم الكون">
+<meta property="og:title" content="ترانيم الختام لسيمفونية الوجود الواعي | ترانيم الكون"><meta property="og:url" content="https://www.universe-melodies.com/conclusion">
+<meta property="og:description" content="عشر سنوات منذ أن وقفت أمام آية سورة الإسراء. وفي ختام «ترانيم الكون» أعود إلى الحديقة وإلى النجمة التي حدّثتك عنها في الفصل الأوّل.">
+<meta property="og:image" content="https://www.universe-melodies.com/assets/conclusion/share.jpg">
+<meta property="og:image:alt" content="من طرف الحديقة تبدو القرية والوادي والجبل تحت سماء مرصّعة بالنجوم، ويتطلّع الرجل إلى النجمة فوق الأفق.">
+<link rel="preload" as="font" href="/assets/ch1/fonts/naskh.woff2" crossorigin="" type="font/woff2">
+<link rel="preload" as="font" href="/assets/ch1/fonts/amiri.woff2" crossorigin="" type="font/woff2">
+<link rel="stylesheet" href="/assets/ch6/chapter.css">
+<link rel="stylesheet" href="/assets/reading-ar.css" media="screen"><link rel="preload" as="font" href="/assets/ch1/fonts/naskh-bold.woff2" crossorigin="" type="font/woff2">
+<link rel="preload" as="font" href="/assets/ch6/fonts/quran.woff2" crossorigin="" type="font/woff2">
+<link rel="stylesheet" href="/assets/ch6/reading.css">
+<link rel="stylesheet" href="/assets/ch7/chapter.css">
+<link rel="stylesheet" href="/assets/ch15/chapter.css"><noscript><style>#comments,.tools button,.openings button,.art .full,.journal-open{display:none!important}.art{cursor:default}@media screen{.print-nav{display:block;margin:1.7em auto;width:min(100%,var(--read-col))}.print-nav a{display:block;border-top:1px solid var(--border);font-size:.86em;padding:.28em 0}}</style></noscript><link rel="stylesheet" href="/assets/home/book-logo.css">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/home/reflections.css"><link rel="stylesheet" href="/assets/conclusion/coda.css">
 </head>
-<body>
-    <div class="tc-strip"><a class="tc-logo" href="/" aria-label="ترانيم الكون، الصفحة الرئيسية"><img src="/assets/home/logo.svg" width="263" height="134" alt="ترانيم الكون"></a><a class="tc-lang" lang="en" hreflang="en" href="en/conclusion.html">English</a></div>
+<body><svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="rosette" viewBox="0 0 40 40"><path d="M20 1L25 8H32V15L39 20L32 25V32H25L20 39L15 32H8V25L1 20L8 15V8H15Z" fill="currentColor" stroke="currentColor"></path><path d="M20 6L24 16L34 20L24 24L20 34L16 24L6 20L16 16Z" fill="#fff4ce"></path><circle cx="20" cy="20" r="4" fill="#276459"></circle></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"></path></symbol><symbol id="i-contents" viewBox="0 0 24 24"><path d="M16 5H3m13 7H3m13 7H3"></path><path d="M20 5h1m-1 7h1m-1 7h1" stroke-width="2.8"></path></symbol><symbol id="i-notes" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14M6 9l2 .4M6 13l2 .4m8-4L18 9m-2 4.4 2-.4"></path></symbol><symbol id="i-reader" viewBox="0 0 24 24"><path d="M3 6h9m4 0h5M3 12h3m4 0h11M3 18h10m4 0h4"></path><circle cx="14" cy="6" r="2"></circle><circle cx="8" cy="12" r="2"></circle><circle cx="15" cy="18" r="2"></circle></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="m3 21 4-1L21 6l-3-3L4 17l-1 4Zm12-15 3 3M11 21h10"></path></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"></path></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"></path></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"></circle><path d="m15.5 15.5 5 5"></path></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"></path></symbol><symbol id="i-print" viewBox="0 0 24 24"><path d="M6 7V3h12v4M6 17H3V8h18v9h-3M6 14h12v7H6ZM17 11h1"></path></symbol><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"></path></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12l-5-5m5 5 5-5M4 15v5h16v-5"></path></symbol><symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"></circle><path d="m16 16 5 5M7 10h6m-3-3v6"></path></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"></path></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"></path></symbol></defs></svg><a class="skip" href="#intro">انتقل إلى المتن</a>
+<header class="bar"><div class="bar-inner tc-reader-nav"><a class="tc-logo brand" href="/" aria-label="ترانيم الكون، الصفحة الرئيسية"><img src="/assets/home/logo.svg" width="263" height="134" alt="ترانيم الكون"></a><div class="tc-destinations" role="group" aria-label="تصفّح الكتاب"><a class="tc-home" href="/"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2.7 10.5 8-7a2 2 0 0 1 2.6 0l8 7M5 9v10a2 2 0 0 0 2 2h3v-7h4v7h3a2 2 0 0 0 2-2V9"></path></svg>الرئيسية</a><a class="tc-book" href="/contents"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14M5 9l3 .5M16 9.5l3-.5"></path></svg>فهرس الكتاب</a></div><span class="live" id="current">الفصل السادس عشر</span>
+<nav aria-label="أدوات القراءة" class="tools"><button data-dialog="contents" aria-label="فهرس الفصل والبحث" title="فهرس الفصل والبحث" class="tool contents-btn tc-chapter" aria-haspopup="dialog" aria-controls="contents"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-contents"></use></svg><span>فهرس الفصل</span></button><a href="#notes" aria-label="الحواشي" title="الحواشي" class="tool "><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-notes"></use></svg><span>الحواشي</span></a><button data-dialog="diary" aria-label="دفتر التأمّل" title="دفتر التأمّل" class="tool jbtn"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-pen"></use></svg><span>دفتر التأمّل</span></button><button data-dialog="settings" aria-label="ضبط القراءة" title="ضبط القراءة" class="tool settings-btn"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-reader"></use></svg><span>ضبط القراءة</span></button></nav></div><div class="track" aria-hidden="true"><div id="progress"></div></div></header>
 
 
-    <div class="container">
-        <!-- أزرار التنقل في الأعلى -->
-        <div class="button-container">
-            <a href="index.html" class="home-button">🏠 العودة للصفحة الرئيسية</a>
-            <a href="contents.html" class="home-button contents-button">📚 جدول المحتويات</a>
-        </div>
 
-        <h1>الفصل السادس عشر: ترانيم الختام لسيمفونية الوجود الواعي</h1>
+<main id="main">
+<div class="bookhead" id="cover" data-current="الفصل السادس عشر">
+<div class="titlecopy"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><div class="partno"><span>الفصل السادس عشر</span></div>
+<h1><span>ترانيم الختام</span> <span>لسيمفونية الوجود الواعي</span></h1>
+<p class="byline">الدكتور جميل السقيا</p></div>
+<figure class="plate title-art" data-plate="0" id="cover-art"><button type="button" class="art zoomable cover-view" data-art="ليلةٌ في الحديقة" aria-label="تكبير لوحة ليلةٌ في الحديقة" aria-haspopup="dialog"><img src="/assets/conclusion/night.webp" width="1024" height="1536" srcset="/assets/conclusion/night-sm.webp 550w, /assets/conclusion/night.webp 1024w" sizes="(max-width:710px) min(75vw,32vh), (max-width:980px) 41vw, 438px" data-preview="/assets/conclusion/night-sm.webp" loading="eager" fetchpriority="high" decoding="async" alt="رجل يتأمّل نجمةً لامعة من حديقة على سفح الجبل. يمرّ الدرب تحت شجرة زيتون، وتضيء نوافذ البيوت اليمنيّة في ليل الشتاء." draggable="false"><span class="full"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-expand"></use></svg></span></button><figcaption class="plate-signature"><span>ليلةٌ في الحديقة</span></figcaption></figure>
+<div class="welcome"><span id="toc" aria-hidden="true"></span>
+<nav class="openings" aria-label="روابط الفصل"><a href="#intro" class="start">ابدأ القراءة<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"></path></svg></a><button type="button" data-dialog="contents" id="chapter-map" aria-haspopup="dialog"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-contents"></use></svg>فهرس الفصل</button><button type="button" data-dialog="album" aria-haspopup="dialog"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="m3 16 6-6 7 8M14 15l3-3 4 4"></path><circle cx="15.3" cy="8.5" r="1.2"></circle></svg>معرض الصور</button></nav>
+<a id="resume" class="resume" hidden=""></a></div>
+</div>
+<nav class="print-nav" aria-label="فهرس الفصل عند الطباعة"><p>ترانيم الختام</p><a href="#intro"><span>عشر سنوات!</span><b></b></a><a href="#symphony"><span>سيمفونية لا نسمعها</span><b></b></a><a href="#faith"><span>بين الإيمان والعلم… تقارب عجيب</span><b></b></a><a href="#pulse"><span>نبض الكون وترانيمه</span><b></b></a><a href="#signs"><span>بين آيات القرآن ونظريات العلم</span><b></b></a><a href="#journey"><span>رحلة البحث والتحقق</span><b></b></a><a href="#horizons"><span>آفاق البحث والاستكشاف</span><b></b></a><a href="#future"><span>رؤية للمستقبل</span><b></b></a><a href="#steps"><span>الخطوات القادمة</span><b></b></a><a href="#human"><span>الإنسان والكون الواعي</span><b></b></a><a href="#return"><span>العودة إلى الله</span><b></b></a><a href="#conclusion"><span>ختام الختام لهذه الترانيم</span><b></b></a><a href="#notes"><span>الحواشي والمصادر</span><b></b></a><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg></nav>
+<div class="flow chapter-body"><details id="contents-outline" class="overview" data-current="مخطّط الخاتمة"><summary>مخطّط الخاتمة <span>· الصفحات في أصل الكتاب</span></summary><div id="outline-index"><a href="#intro" class="olink"><span class="txt">عشر سنوات!</span><b>٧٥١</b></a><a href="#symphony" class="olink"><span class="txt">سيمفونية لا نسمعها</span><b>٧٥١</b></a><a href="#faith" class="olink"><span class="txt">بين الإيمان والعلم… تقارب عجيب</span><b>٧٥٣</b></a><a href="#pulse" class="olink"><span class="txt">نبض الكون وترانيمه</span><b>٧٥٥</b></a><a href="#signs" class="olink"><span class="txt">بين آيات القرآن ونظريات العلم</span><b>٧٥٦</b></a><a href="#journey" class="olink"><span class="txt">رحلة البحث والتحقق</span><b>٧٥٨</b></a><a href="#horizons" class="olink"><span class="txt">آفاق البحث والاستكشاف</span><b>٧٥٩</b></a><a href="#future" class="olink"><span class="txt">رؤية للمستقبل</span><b>٧٦٠</b></a><a href="#steps" class="olink"><span class="txt">الخطوات القادمة</span><b>٧٦٢</b></a><a href="#human" class="olink"><span class="txt">الإنسان والكون الواعي</span><b>٧٦٣</b></a><a href="#return" class="olink"><span class="txt">العودة إلى الله</span><b>٧٦٤</b></a><a href="#conclusion" class="olink"><span class="txt">ختام الختام لهذه الترانيم</span><b>٧٦٦</b></a></div></details>
+<section class="movement" id="intro" data-current="عشر سنوات!" aria-labelledby="p1001"><span class="legacy" id="sec0" aria-hidden="true"></span><span class="legacy" id="topic1" aria-hidden="true"></span><span class="legacy" id="s0" aria-hidden="true"></span><span class="legacy" id="part-1" aria-hidden="true"></span><span class="legacy" id="contents-461" aria-hidden="true"></span><div class="copy" data-section="intro">
+<p data-num="1001" class="opening-line" id="p1001"><span class="txt">عشر سنوات!</span></p>
+<p data-num="1002" class="p" id="p1002"><span class="txt">لم أتوقّع أن تمرّ بهذا الثقل والخفّة معًا. عشر سنوات منذ أن وقفت أمام آية سورة الإسراء</span></p>
+<div data-num="1003" class="q" id="p1003"><span class="txt"><span class="ayat">﴿تُسَبِّحُ لَهُ السَّمَاوَاتُ السَّبْعُ وَالْأَرْضُ وَمَن فِيهِنَّ ۚ وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ وَلَٰكِن لَّا تَفْقَهُونَ تَسْبِيحَهُمْ﴾</span><a class="nref" id="r1-1" href="#n1" title="الحاشية ١" aria-label="الحاشية ١" role="doc-noteref" aria-haspopup="dialog">١</a></span></div>
+<p data-num="1004" class="p" id="p1004"><span class="txt">وشعرتُ وكأنّ شيئًا في داخلي انفتح فجأة.</span></p>
+<p data-num="1005" class="p" id="p1005"><span class="txt">لم يخطر ببالي، حتى في أجمل أحلامي، أن تصبح تلك التأملات المتناثرة كتابًا كاملًا. كانت مجرّد خاطر طرأ عليّ. ووجدتني أتساءل…</span></p>
+<p data-num="1006" class="question" id="p1006"><span class="txt">هل حقًّا كلّ شيء في هذا الكون يسبّح بحمد الله؟</span></p>
+<p data-num="1007" class="p" id="p1007"><span class="txt">الآية الكريمة كانت أشبه بنافذة انفتحت في جدار مظلم، فانهمر منها ضوء لم أكن أتوقّعه. دروب من المعرفة لم أعرف بوجودها، أبواب من التأمّل ظننت أن العقل البشري عاجز عن اقتحامها.</span></p>
+<p data-num="1008" class="p" id="p1008"><span class="txt">وها أنا أجد نفسي اليوم… أكتب خاتمة لرحلة ربما تكون أطول من عمر الكتاب نفسه.</span></p>
+</div></section>
+<section class="movement" id="symphony" data-current="سيمفونية لا نسمعها" aria-labelledby="heading-symphony"><header class="part is-simple"><span class="legacy" id="sec1" aria-hidden="true"></span><span class="legacy" id="topic2" aria-hidden="true"></span><span class="legacy" id="s2" aria-hidden="true"></span><span class="legacy" id="part-2" aria-hidden="true"></span><span class="legacy" id="contents-462" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-symphony" data-num="1009"><span class="txt">سيمفونية لا نسمعها</span></h2></div></header><div class="copy" data-section="symphony">
+<p data-num="1010" class="p" id="p1010"><span class="txt">أتراني أبالغ لو قلت إن الكون يعزف سيمفونية؟ سيمفونية غاية في الإتقان والإبداع، تكاد تخترق القلوب بعظمتها؟</span></p>
+<p data-num="1011" class="p" id="p1011"><span class="txt">المشكلة أننا، في زحمة حياتنا وضوضاء انشغالاتنا المحمومة، بالكاد نسمع همسًا خافتًا منها. وكأننا نقف وسط مهرجان موسيقي عظيم وقد سددنا آذاننا بأصابعنا، فلا نسمع سوى صدى باهت من الألحان المتناغمة.</span></p>
+<p data-num="1012" class="tint personal memoir" id="p1012"><span class="txt">ذات صباح باكر، والندى ما زال يتلألأ على الأوراق، وقفت في شرفة منزلي أتأمّل قطرات الندى على بتلات زهرة صغيرة. خطر لي سؤال غريب. هل هذه القطرات البلورية واعية؟ هل تدرك جمال تكوينها؟ هل تتحسّس عذوبة وجودها؟</span></p>
+<p data-num="1013" class="tint personal memoir" id="p1013"><span class="txt">سؤال قد يبدو سخيفًا للوهلة الأولى، لكنه ألحّ عليّ حتى صار هاجسًا. دفعني للتنقيب في كتب الفيزياء الحديثة… وما وجدته هنالك فاق توقّعاتي!</span></p>
+<p data-num="1014" class="p" id="p1014"><span class="txt">سهلٌ عليّ أن أسأل كيف تكوّنت قطرة الندى. أمّا أن أسأل عمّا تحسّه القطرة نفسها، فذاك سؤال آخر. وأنا حين أقرأ الآية لا أستثني قطرة الندى من عموم قوله تعالى <span class="ayat">﴿وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ﴾</span><a class="nref" id="r1-2" href="#n1" title="الحاشية ١" aria-label="الحاشية ١" role="doc-noteref" aria-haspopup="dialog">١</a>. أفأكون حين أتأمّل جمالها وأسبّح الله قد غفلت عن تسبيحها هي؟</span></p>
+<p data-num="1015" class="question" id="p1015"><span class="txt">هكذا أرى الكون بعد هذه الرحلة، كيانًا حيًّا يسبّح بحمد خالقه، وأرى في تسبيح كلّ مخلوق وجهًا من الإدراك يليق به. أمّا كيف تُسبّح قطرة الندى، فما زلت أنظر إليها وأعجب.</span></p>
+<p data-num="1016" class="p" id="p1016"><span class="txt">وهذا ما أردت أن أفعله في هذا الكتاب. أن أزيل بعض الغشاوات، وأفتح النوافذ المغلقة في النفوس، لنتأمّل، ولو للحظة، مشهدًا بديعًا من تناغم الكون بكل مكوّناته. من الذرّة الصغيرة إلى المجرّة العظيمة، ومن الخليّة الدقيقة إلى الكائن المعقّد، ومن البحار الهادرة إلى الجبال الشامخة… كلّها تشترك في ترتيل قصيدة الوجود. كلّها تنبض بإيقاع واحد، متناغم، متكامل، يتّجه بكلّيّته نحو المبدع الخالق جلّ وعلا.</span></p>
+</div></section>
+<section class="movement" id="faith" data-current="بين الإيمان والعلم… تقارب عجيب" aria-labelledby="heading-faith"><header class="part is-simple"><span class="legacy" id="sec2" aria-hidden="true"></span><span class="legacy" id="topic3" aria-hidden="true"></span><span class="legacy" id="s5" aria-hidden="true"></span><span class="legacy" id="part-3" aria-hidden="true"></span><span class="legacy" id="contents-463" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-faith" data-num="1017"><span class="txt">بين الإيمان والعلم… تقارب عجيب</span></h2></div></header><div class="copy" data-section="faith">
+<p data-num="1018" class="p" id="p1018"><span class="txt">عجيب هذا التناغم بين ما يهمس به العلم اليوم وما صدح به القرآن منذ أربعة عشر قرنًا!</span></p>
+<p data-num="1019" class="tint personal memoir" id="p1019"><span class="txt">أتذكّر مساءً… كنت أجلس مع أحد زملائي تحت سماء مليئة بالنجوم. قال لي فجأةً «أتدري أن نظريات الفيزياء الحديثة تقترب شيئًا فشيئًا من التصوّر القرآني للكون؟»</span></p>
+<p data-num="1020" class="tint personal memoir" id="p1020"><span class="txt">توقّفت عن مراقبة النجوم ونظرت إليه… كان جادًّا تمامًا.</span></p>
+<p data-num="1021" class="tint personal memoir" id="p1021"><span class="txt">استيقظت ذات فجر على فكرة أدهشتني. ماذا لو كان الوعي البشري مجرّد شظيّة صغيرة من وعي كونيّ أكبر؟ وعي يشمل كلّ الوجود؟ وماذا لو كان هذا الوعي هو المادة الأولية للكون، وليس العكس؟</span></p>
+<p data-num="1022" class="p" id="p1022"><span class="txt">وما أكثر ما يطرأ على المرء من أسئلة كهذه، وهو يتتبّع ذلك التحوّل العجيب الذي شهدته الفيزياء في القرن العشرين! كلّما توغّلنا في عالم الذرّة، انكشف لنا من أمرها ما لم يخطر لنا ونحن ننظر إلى الأشياء من حولنا.</span></p>
+<p data-num="1023" class="p" id="p1023"><span class="txt">وجدتُ في رحلتي مع هذا الكتاب أنّي كلّما تأمّلت في مخلوق استعصى عليّ أن أحصر الإدراك في الصورة التي أعرفها من نفسي.</span></p>
+<p data-num="1024" class="p" id="p1024"><span class="txt">هذا الحجر الصلب الذي يبدو جامدًا… وهذا النبات الذي ينمو متّجهًا نحو الشمس… والنملة الصغيرة التي تعرف طريقها إلى مستعمرتها… والنجم البعيد الذي يرسل إشعاعه عبر الفضاء السحيق. ما أبعد ما بين النملة وذلك النجم! ومع هذا فقد جمعتهما آية واحدة، وكلٌّ منهما يسبّح بحمد الله.</span></p>
+<p data-num="1025" class="p" id="p1025"><span class="txt">وحين قرأت عن التشابك الكمّي، خُيّل إليّ الكون كلّه كائنًا واحدًا متناغمًا، تتّصل أجزاؤه بعضها ببعض في شبكة معقّدة من العلاقات. وتساءلت إلى أيّ مدى تصدق هذه الصورة التي ارتسمت في ذهني. وكان لي في ذلك حديث مع أحد الفيزيائيين سأرويه لك.</span></p>
+<p data-num="1026" class="p" id="p1026"><span class="txt">وقد أردت، وأنا أتحدّث عن تناغم الكون وتسبيحه، أن أتحدّث كذلك عن التناغم الذي أجده بين الإيمان والعلم، بين الوحي والعقل، بين الدين والحداثة.</span></p>
+<p data-num="1027" class="p" id="p1027"><span class="txt">ومن الناس من يرى في كلّ تقدّم علمي انتصارًا للمادّية على حساب الإيمان. وما أدري كيف يكون علمي بشيء من دقائق الخلق حجابًا بيني وبين خالقه! إنّ العلم الحقيقي، كلّما تعمّق واتّسع، أظهر لنا المزيد من آيات الإبداع في الخلق، والمزيد من دلائل القصد والتصميم في الكون.</span></p>
+<p data-num="1028" class="p" id="p1028"><span class="txt">خذ مثلًا حركة الأجرام في السماء. كم أدهشني أن يستطيع الإنسان، بقوانين الحركة والجاذبية التي وضعها نيوتن، أن يحسب أين يكون جرم في وقت معلوم! ثمّ إذا به، حين ينزل إلى عالم الذرّة، يجد نفسه أمام مسائل من نوع آخر. يحسب بدقّة احتمال أن يُسجَّل إلكترون هنا أو هناك، وقد لا يملك أن يُعيّن أين سيقع هذا الإلكترون بعينه.<a class="nref" id="r2-1" href="#n2" title="الحاشية ٢" aria-label="الحاشية ٢" role="doc-noteref" aria-haspopup="dialog">٢</a></span></p>
+<p data-num="1029" class="p" id="p1029"><span class="txt">ولعلّ أكثر ما يستوقف القارئ في حديث الفيزيائيين عن هذا العالم كلمة «المراقب». يتبادر إلى الذهن إنسان يرقب ما يجري أمامه. فماذا جرى في التجربة؟</span></p>
+<p data-num="1030" class="p" id="p1030"><span class="txt">مرّت إلكترونات في جهاز يتيح لها مسارين، وظهر لتداخل الموجات أثر يمكن قياسه. وحين غيّر الباحثون حساسيّة الكاشف الذي يميّز أحد المسارين من الآخر، تغيّر وضوح ذلك الأثر. انظر كم تصنع الصلة بين جهاز القياس وما نقيسه! وما احتاج الباحثون، ليدرسوا هذا الأثر، إلى أن يُدخلوا وعي الإنسان في التجربة.<a class="nref" id="r3-1" href="#n3" title="الحاشية ٣" aria-label="الحاشية ٣" role="doc-noteref" aria-haspopup="dialog">٣</a></span></p>
+<p data-num="1031" class="p" id="p1031"><span class="txt">وماذا عن ذلك السؤال الذي خطر لي ذات فجر؟ أيكون الوعي نفسه من النسيج الأساسي للوجود؟ أهو ثمرة ما يجري في الدماغ من تفاعلات، أم أنّ في تصوّرنا للمادّة نفسها ما يحتاج إلى مراجعة؟</span></p>
+<p data-num="1032" class="p" id="p1032"><span class="txt">تأمّلت في أقوال فلاسفة يرون للوعي أصلًا في أبسط مكوّنات الطبيعة، وآخرين يبدؤون بالكون كلّه ويفترضون له وعيًا يفسّرون به وعينا نحن. وأبعد من ذلك قول من يرى المادّة نفسها تجلّيًا للوعي. وبين هذه المذاهب الفلسفية فروق بعيدة، ولم تفصل بينها تجربة الإلكترون.<a class="nref" id="r4-1" href="#n4" title="الحاشية ٤" aria-label="الحاشية ٤" role="doc-noteref" aria-haspopup="dialog">٤</a><a class="nref" id="r5-1" href="#n5" title="الحاشية ٥" aria-label="الحاشية ٥" role="doc-noteref" aria-haspopup="dialog">٥</a></span></p>
+<p data-num="1033" class="p" id="p1033"><span class="txt">أمّا أنا فحين أقرأ القرآن أجدني أمام كونٍ مسخّر لله، يسبّح بحمده، ويسير وفق إرادته ومشيئته. أرى في كلّ شيء منه أثرًا لحكمة الخالق وقدرته. وأحسب أنّ هذا أبعد ما يكون عن صورة الآلة الصمّاء التي تسير وفق قوانين عمياء.</span></p>
+</div></section>
+<section class="movement" id="pulse" data-current="نبض الكون وترانيمه" aria-labelledby="heading-pulse"><header class="part is-simple"><span class="legacy" id="sec3" aria-hidden="true"></span><span class="legacy" id="topic4" aria-hidden="true"></span><span class="legacy" id="s13" aria-hidden="true"></span><span class="legacy" id="part-4" aria-hidden="true"></span><span class="legacy" id="contents-464" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-pulse" data-num="1034"><span class="txt">نبض الكون وترانيمه</span></h2></div></header><div class="copy" data-section="pulse">
+<p data-num="1035" class="p" id="p1035"><span class="txt">للكون نبض، هكذا أحسّ به. يتنفّس ويتحرّك ويستمع ويستجيب، وربما أكثر ممّا نتصوّر.</span></p>
+<p data-num="1036" class="tint personal memoir" id="p1036"><span class="txt">ذات مرّة، في زيارة إلى متنزّه طبيعي، جلست وحيدًا تحت شجرة باسقة. أغمضت عينيّ، وحاولت أن أستمع بكلّ كياني.</span></p>
+<p data-num="1037" class="tint personal memoir" id="p1037"><span class="txt">فجأة، شعرت بنبض غريب يسري في الهواء من حولي. وكأنّ الشجرة تتنفّس، والأرض تهمس، والنسيم يحكي.</span></p>
+<p data-num="1038" class="tint personal memoir" id="p1038"><span class="txt">شعور لا أستطيع وصفه، لكنه ملأني بيقين أنّ الكون الصامت ظاهريًّا يعجّ في باطنه بحياة وحركة ووعي.</span></p>
+<p data-num="1039" class="tint personal memoir" id="p1039"><span class="txt">حدّثتُ زوجتي ذات مساء عن فكرة الوعي في كلّ شيء، فابتسمت ابتسامة… فيها شكّ وإعجاب في آنٍ واحد.</span></p>
+<p data-num="1040" class="tint personal memoir" id="p1040"><span class="txt">قالت «أتظنّ أن الحجر يعي وجوده؟»</span></p>
+<p data-num="1041" class="tint personal memoir" id="p1041"><span class="txt">تأمّلت سؤالها لحظات، ثم قلت «أظنّ أن فيه شكلًا من أشكال الوعي لا نستطيع إدراكه بحواسّنا المحدودة. أليس الحجر مكوّنًا من ذرّات؟ وفي قلب كلّ ذرّة عالم متحرّك من الجسيمات دون الذرّية التي تكشف فيزياء الكم عن سلوكها الغريب؟»</span></p>
+<p data-num="1042" class="p" id="p1042"><span class="txt">وأنا أكتب هذه السطور أعود إلى أوّل كلمة في جوابي لها… «أظنّ». ولو أن سؤالها كان «أتظنّ أن الحجر يسبّح بحمد الله؟» ما احتجت في جوابي إلى هذه الكلمة.</span></p>
+<p data-num="1043" class="p" id="p1043"><span class="txt">أقرأ في كتاب الله، في حديثه عن الحجارة، <span class="ayat">﴿وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ﴾</span><a class="nref" id="r6-1" href="#n6" title="الحاشية ٦" aria-label="الحاشية ٦" role="doc-noteref" aria-haspopup="dialog">٦</a>. وأقرأ ما رواه جابر بن سمرة رضي الله عنه عن رسول الله ﷺ</span></p>
+<p data-num="1044" class="tint quoted" id="p1044"><span class="txt">«إنّي لأعرف حجرًا بمكّة كان يسلّم عليّ قبل أن أُبعث، إنّي لأعرفه الآن».<a class="nref" id="r7-1" href="#n7" title="الحاشية ٧" aria-label="الحاشية ٧" role="doc-noteref" aria-haspopup="dialog">٧</a></span></p>
+<p data-num="1045" class="p" id="p1045"><span class="txt">ما أعجب هذه الكلمة «إنّي لأعرفه الآن»! حجر بعينه، من بين حجارة مكّة، يعرفه رسول الله ﷺ. فأمّا كيف كان يسلّم، وأيّ إدراك أوتيه، فما في وصف ذرّات الحجر، مهما دقّ، جوابٌ عن سؤال زوجتي.</span></p>
+<p data-num="1046" class="p" id="p1046"><span class="txt">ذلك النبض الحيّ الذي يسري في عروق الكون، من أصغر ذرّة إلى أكبر مجرّة، هو أعمق ما شغلني في هذا الكتاب. فيه سرّ صلة المخلوق بخالقه، وفيه شيء من سرّ الغاية من وجودنا.</span></p>
+<p data-num="1047" class="question" id="p1047"><span class="txt">وما الذي يجمعني بالشجرة التي جلستُ في ظلّها، وبالحجر الذي سألتني عنه زوجتي؟ تجمعنا العبوديّة لله. أفقه ما أقول حين أسبّح بحمده، ولا أفقه تسبيحهما، وربّي وربّهما يسمعنا جميعًا.</span></p>
+</div></section>
+<section class="movement" id="signs" data-current="بين آيات القرآن ونظريات العلم" aria-labelledby="heading-signs"><header class="part is-simple"><span class="legacy" id="sec4" aria-hidden="true"></span><span class="legacy" id="topic5" aria-hidden="true"></span><span class="legacy" id="s16" aria-hidden="true"></span><span class="legacy" id="part-5" aria-hidden="true"></span><span class="legacy" id="contents-465" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-signs" data-num="1048"><span class="txt">بين آيات القرآن ونظريات العلم</span></h2></div></header><div class="copy" data-section="signs">
+<p data-num="1049" class="p" id="p1049"><span class="txt">أكثر ما أدهشني في رحلتي البحثيّة ما كنت ألمحه من توافق بين ما يكشفه العلم الحديث وما أخبرنا به القرآن الكريم. وربّما قطع بي الخيال، في لحظة الدهشة، مسافات شاسعة.</span></p>
+<p data-num="1050" class="tint personal memoir" id="p1050"><span class="txt">كنت أحاور فيزيائيًّا ذات يوم حول «التشابك الكمّي»، فسألته «أليس غريبًا أن تتفاعل جسيمات تفصل بينها عوالم وأكوان؟»</span></p>
+<p data-num="1051" class="tint personal memoir" id="p1051"><span class="txt">أجابني بما لم أتوقّع «ما نكتشفه اليوم يجعلني أتساءل… ما إذا كان الكون كلّه جسمًا واحدًا متشابكًا، وأنّ الانفصال الظاهري بين مكوّناته مجرّد وهم؟»</span></p>
+<p data-num="1052" class="p" id="p1052"><span class="txt">توقّفت كثيرًا عند إجابته هذه…</span></p>
+<p data-num="1053" class="p" id="p1053"><span class="txt">وأقف اليوم عند كلمة قالها في أوّل جوابه، «أتساءل». أمّا تلك العوالم والأكوان فمن سعة الخيال في سؤالي أنا. فكم كانت المسافة في إحدى التجارب التي أثارت كلّ هذا العجب؟</span></p>
+<p data-num="1054" class="p" id="p1054"><span class="txt">في تجربة نُشرت سنة ٢٠١٧ أرسل باحثون من قمر صناعي أزواجًا من الفوتونات المتشابكة. اتّجه أحد الفوتونين إلى محطّة أرضيّة، واتّجه قرينه إلى محطّة أخرى تبعد عنها ١٢٠٣ كيلومترات. وفي كلّ محطّة سجّلوا نتائج قياس استقطاب الضوء.<a class="nref" id="r8-1" href="#n8" title="الحاشية ٨" aria-label="الحاشية ٨" role="doc-noteref" aria-haspopup="dialog">٨</a></span></p>
+<p data-num="1055" class="p" id="p1055"><span class="txt">تخيّل أنّك تقف في إحدى المحطّتين، وأنا في الأخرى. تنظر في سجلّك فلا تجد فيه رسالة منّي، ولا أستطيع، بما أختاره هنا، أن أكتب لك كلمة واحدة هناك. فإذا جمعنا السجلّين وقارنّا نتائج القياسات، بدت المفاجأة. كان الارتباط بين النتائج أقوى ممّا يمكن تفسيره بافتراض أنّ كلّ فوتون يحمل منذ انطلاقه أجوبةً جاهزة تحدّد نتيجة كلّ قياس عليه، بمعزل عمّا يجري في المحطّة الأخرى.<a class="nref" id="r9-1" href="#n9" title="الحاشية ٩" aria-label="الحاشية ٩" role="doc-noteref" aria-haspopup="dialog">٩</a></span></p>
+<p data-num="1056" class="p" id="p1056"><span class="txt">وأعود إلى سؤال صاحبي عن الكون بأسره. أيمكن أن يكون لهذا الترابط شأن أوسع ممّا شهدناه في هذه التجربة؟ وهنا يبدأ من جديد مجال التساؤل.</span></p>
+<p data-num="1057" class="p" id="p1057"><span class="txt">ولك أن تنتقل من هاتين المحطّتين البعيدتين إلى ورقتين في نبتة واحدة. تُجرح إحداهما، فكيف يبلغ الخبرُ الورقةَ الأخرى وهي سليمة؟</span></p>
+<p data-num="1058" class="p" id="p1058"><span class="txt">تتبّع الباحثون أثر الجرح، فرأوا كيف تنطلق من موضع الإصابة إشارة كيميائيّة تحملها مادّة الغلوتامات، وكيف تنتقل موجة من ارتفاع تركيز الكالسيوم داخل الخلايا إلى أجزاء بعيدة من النبات، فتستثير فيها استجابات دفاعيّة.<a class="nref" id="r10-1" href="#n10" title="الحاشية ١٠" aria-label="الحاشية ١٠" role="doc-noteref" aria-haspopup="dialog">١٠</a></span></p>
+<p data-num="1059" class="p" id="p1059"><span class="txt">وحين أصف ما تصنعه الخلية بأنّه يشبه اتّخاذ القرار، فإنّما يدهشني هذا الاختيار الدقيق للاستجابة من بين استجابات عدّة. وكلّما عرفتُ شيئًا من كيمياء ذلك التواصل ازددت عجبًا من تناغم الخلايا في عملها. كأنّها فرقة موسيقية، يؤدّي كلّ عازف فيها دوره بإتقان، ضمن نسيج متكامل من الألحان والأنغام.</span></p>
+<p data-num="1060" class="p" id="p1060"><span class="txt">وإذا رفعتُ رأسي من تلك النبتة إلى الشمس، تذكّرت ما قرأتُه عن دقّة الموازين التي تقوم بها النجوم. ماذا لو اختلفت قوّة الجاذبية، أو تغيّرت سرعة التفاعلات النووية في باطن النجم؟ أكان له أن يضيء كلّ هذا العمر؟</span></p>
+<p data-num="1061" class="p" id="p1061"><span class="txt">هذا بعض ما يدرسه الفيزيائيون في نماذجهم. ومن عجيب ما فيها أنّ الاندماج النوويّ يمكن أن يستمرّ في نجومٍ عند قيم مختلفة لبعض الثوابت. ثمّ إنّ بين أن يُضيء نجم، وأن تقوم حوله حياة كحياتنا، مسائل أخرى كثيرة.<a class="nref" id="r11-1" href="#n11" title="الحاشية ١١" aria-label="الحاشية ١١" role="doc-noteref" aria-haspopup="dialog">١١</a></span></p>
+<p data-num="1062" class="p" id="p1062"><span class="txt">وحين أتأمّل ما اجتمع لهذه الأرض حتّى نبتت عليها الزهرة، ووقف على مقربة منها إنسان يتأمّل نداها، أقرأ قول الله تعالى</span></p>
+<div data-num="1063" class="q" id="p1063"><span class="txt"><span class="ayat">﴿إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ﴾</span><a class="nref" id="r12-1" href="#n12" title="الحاشية ١٢" aria-label="الحاشية ١٢" role="doc-noteref" aria-haspopup="dialog">١٢</a></span></div>
+<p data-num="1064" class="p" id="p1064"><span class="txt">هذا بعض ما حاولت أن أتلمّسه في الكتاب من مواطن اللقاء. يخبرني القرآن بسجود الشجر والشمس والقمر والنجوم، ويضرب لي المثل بالجبل، كيف كان يخشع ويتصدّع من خشية الله لو أُنزل عليه القرآن.<a class="nref" id="r13-1" href="#n13" title="الحاشية ١٣" aria-label="الحاشية ١٣" role="doc-noteref" aria-haspopup="dialog">١٣</a><a class="nref" id="r14-1" href="#n14" title="الحاشية ١٤" aria-label="الحاشية ١٤" role="doc-noteref" aria-haspopup="dialog">١٤</a> ثمّ يأخذ العلم بيدي إلى شيء من دقائق صنع الله فيها، فأزداد تعظيمًا لصانعها.</span></p>
+</div></section>
+<section class="movement" id="journey" data-current="رحلة البحث والتحقق" aria-labelledby="heading-journey"><header class="part is-simple"><span class="legacy" id="sec5" aria-hidden="true"></span><span class="legacy" id="topic6" aria-hidden="true"></span><span class="legacy" id="s21" aria-hidden="true"></span><span class="legacy" id="part-6" aria-hidden="true"></span><span class="legacy" id="contents-466" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-journey" data-num="1065"><span class="txt">رحلة البحث والتحقق</span></h2></div></header><div class="copy" data-section="journey">
+<p data-num="1066" class="p" id="p1066"><span class="txt">حدّثتك في مقدّمة الكتاب عن ليالٍ طويلة قضيتها أمام شاشة الحاسوب، أتصفّح عشرات المواقع والأبحاث، وأنتقل بين المصادر كالنحلة بين الأزهار. من عالم الفيزياء إلى عالم الأحياء، ومن دقائق ما تصنعه الخلية إلى ما استنبطه علماء الفلك من خصائص الكون وقوانينه.</span></p>
+<p data-num="1067" class="tint personal memoir" id="p1067"><span class="txt">كم مرّة ألقيت بأوراقي جانبًا، وقلت لنفسي «هذا البحث أكبر منّي!»</span></p>
+<p data-num="1068" class="p" id="p1068"><span class="txt">لكنّ شوقي لاكتشاف المزيد عن هذا الكون العجيب وتسبيحه كان يدفعني إلى المواصلة.</span></p>
+<p data-num="1069" class="p" id="p1069"><span class="txt">ولعلّ أصعب ما في البحث أن تعثر على عبارة توافق ما في نفسك كلّ الموافقة، ثمّ تسأل، بعد أن يهدأ فرحك بها، أقالها صاحبها هكذا؟ وفيمَ قالها؟ وإذا كانت نتيجة تجربة، فما الذي قاسه الباحث، وأين ينتهي كلامه ويبدأ كلامي أنا؟</span></p>
+<p data-num="1070" class="p" id="p1070"><span class="txt">ما أشدّ حاجتي إلى هذه الأسئلة في كتاب أحببت فكرته قبل أن أكتب أوّل سطر فيه! أردت أن أستقصي ما استطعت، وأن أعرض الرأي والرأي المخالف له بأمانة، وألّا أطوّع العلم لخدمة فكرة مسبقة. وأنا موقن بأنّ الحقيقة التي نصل إليها بالنظر الصحيح لا تناقض ما جاء به الوحي. وقد قال ابن رشد في «فصل المقال»</span></p>
+<p data-num="1071" class="tint quoted" id="p1071"><span class="txt">«فإنّ الحقّ لا يضادّ الحقّ، بل يوافقه ويشهد له».<a class="nref" id="r15-1" href="#n15" title="الحاشية ١٥" aria-label="الحاشية ١٥" role="doc-noteref" aria-haspopup="dialog">١٥</a></span></p>
+<p data-num="1072" class="p" id="p1072"><span class="txt">وأين قولي أنا من الحقّ الذي لا يتطرّق إليه الخطأ؟ قد أُخطئ في فهم ما أقرأ، وقد أُخطئ في الصّلة التي ألمحها بين أمرين. ولعلّ قارئًا من أهل الاختصاص يرى في هذه الصفحات ما فاتني، فيدلّني عليه.</span></p>
+<p data-num="1073" class="p" id="p1073"><span class="txt">وحرصت، في الوقت نفسه، على أن أخاطب القلب كما أخاطب العقل. فالعلم الحقيقي لا يقتل الشِّعر والإحساس بالجمال، بل يزيده عمقًا ورسوخًا، ويفتح أمامه آفاقًا أوسع وأرحب.</span></p>
+</div></section>
+<section class="movement" id="horizons" data-current="آفاق البحث والاستكشاف" aria-labelledby="heading-horizons"><header class="part is-simple"><span class="legacy" id="sec6" aria-hidden="true"></span><span class="legacy" id="topic7" aria-hidden="true"></span><span class="legacy" id="s23" aria-hidden="true"></span><span class="legacy" id="part-7" aria-hidden="true"></span><span class="legacy" id="contents-467" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-horizons" data-num="1074"><span class="txt">آفاق البحث والاستكشاف</span></h2></div></header><div class="copy" data-section="horizons">
+<p data-num="1075" class="p" id="p1075"><span class="txt">رغم ما استعرضته في هذا الكتاب من أفكار ونظريّات، أدرك أنّ الرحلة لا تزال في بدايتها، وأنّ الطريق لا يزال طويلًا.</span></p>
+<p data-num="1076" class="p" id="p1076"><span class="txt">كيف يتفاعل وعينا البشري مع هذا الكون الواسع الذي نعيش فيه؟ وهل في وسع الإنسان أن ينمّي من قدراته ما يجعله يستشعر تسبيح الكائنات من حوله، أو يسمعه؟</span></p>
+<p data-num="1077" class="tint personal memoir" id="p1077"><span class="txt">حين كنت على متن طائرة ذات يوم، وهي تخترق طبقات السحاب، نظرت من النافذة متأمّلًا ذلك البحر الأبيض من الغيوم، وتساءلت «هل لهذه الغيوم وعي خاصّ بها؟ هل تشعر بلمسات الطائرة وهي تشقّ طريقها عبرها؟»</span></p>
+<p data-num="1078" class="p" id="p1078"><span class="txt">سؤال قد يبدو ساذجًا أو شاعريًّا. أستطيع أن أصف لك ما تصنعه الطائرة في الهواء الذي تشقّه، فبأيّ شيء أستدلّ على أنّ الغيمة أحسّت بمرورها؟ حتّى القول بأنّ للوعي جذورًا في أبسط مكوّنات الطبيعة يُبقي لنا السؤال عن الغيمة كلّها.<a class="nref" id="r4-2" href="#n4" title="الحاشية ٤" aria-label="الحاشية ٤" role="doc-noteref" aria-haspopup="dialog">٤</a></span></p>
+<p data-num="1079" class="p" id="p1079"><span class="txt">كيف يمكن للإنسان أن يتواصل مع الكون ويستمع إلى ترانيمه؟ وكيف يمكن للعلم أن يطوّر أدواته ومفاهيمه لاستكشاف أعماق الوعي وأسراره؟ وكيف نحقّق انسجامًا أكبر مع الكون وقوانينه، بدلًا من الصراع المستمرّ معه؟</span></p>
+<p data-num="1080" class="p" id="p1080"><span class="txt">هذه الأسئلة وغيرها تفتح الباب أمام أجيال قادمة من الباحثين والعلماء والمفكّرين. وأملي أن يكون هذا الكتاب شعلة تضيء لهم بعض الطريق، وتلهمهم مواصلة البحث والاستقصاء.</span></p>
+</div></section>
+<section class="movement" id="future" data-current="رؤية للمستقبل" aria-labelledby="heading-future"><header class="part is-simple"><span class="legacy" id="sec7" aria-hidden="true"></span><span class="legacy" id="topic8" aria-hidden="true"></span><span class="legacy" id="s26" aria-hidden="true"></span><span class="legacy" id="part-8" aria-hidden="true"></span><span class="legacy" id="contents-468" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-future" data-num="1081"><span class="txt">رؤية للمستقبل</span></h2></div></header><div class="copy" data-section="future">
+<p data-num="1082" class="tint personal memoir" id="p1082"><span class="txt">وقفت ذات مساء على شاطئ البحر… أتأمّل الأمواج وهي تتلاطم، والنجوم وهي تتلألأ في صفحة السماء الصافية… وتساءلت «ما الذي ينتظر البشرية في المستقبل؟ كيف ستتطوّر علاقة الإنسان بالكون الواعي في العقود والقرون القادمة؟»</span></p>
+<p data-num="1083" class="p" id="p1083"><span class="txt">أرى أمامي مفترق طرق حاسمًا. إمّا أن تستمرّ البشرية في طريق الانفصال والاغتراب، معتبرةً نفسها سيّدة الطبيعة ومالكة الكون، مُصعِّدةً من حربها الهوجاء على البيئة والمحيط الحيوي.</span></p>
+<p data-num="1084" class="p" id="p1084"><span class="txt">وإمّا أن تختار طريق الانسجام والتناغم، مدركةً أنّها جزء من كلّ أكبر، وأنّ سعادتها وبقاءها مرتبطان ارتباطًا وثيقًا بسلامة الأرض التي تعيش عليها.</span></p>
+<p data-num="1085" class="p" id="p1085"><span class="txt">ولقد لاحظت في السنوات الأخيرة بوادر أمل في اختيار الطريق الثاني. يزداد إدراكنا لأهمّية الحفاظ على البيئة، ويتجدّد اهتمامنا بما في تراثنا من حكمة، وبما تذكّرنا به آيات الله من أنّ لنا ولسائر المخلوقات ربًّا واحدًا نعبده ونسبّح بحمده.</span></p>
+<p data-num="1086" class="p" id="p1086"><span class="txt">والذي يبعث في نفسي الأمل أن يتّسع الحوار بين أهل العلم وأهل الفكر والإيمان، وأن تجد أسئلة الروح مكانها إلى جانب ما تثيره الفيزياء من أسئلة عن المادّة والوجود.</span></p>
+<p data-num="1087" class="p" id="p1087"><span class="txt">أرأيت هذا البحر الذي وقفت على شاطئه؟ إنّ الذي يدرس ما يفسد ماءه يستطيع أن يدلّني على مصدر التلوّث، وقد يقدر على إزالته. فمن ذا الذي يمنعني، إذا خلوتُ بالشاطئ ولم يرني أحد، أن أكون أنا سببًا في أذى البحر؟</span></p>
+<p data-num="1088" class="p" id="p1088"><span class="txt">وأرى أنّ هذا الحوار سيتعمّق ويتّسع في المستقبل. وربما نشهد في العقود القادمة ثورة معرفيّة تغيّر فهمنا للوعي والمادّة والحياة، وتفتح أمامنا آفاقًا جديدة من المعرفة والإدراك.</span></p>
+</div></section>
+<section class="movement" id="steps" data-current="الخطوات القادمة" aria-labelledby="heading-steps"><header class="part is-simple"><span class="legacy" id="sec8" aria-hidden="true"></span><span class="legacy" id="topic9" aria-hidden="true"></span><span class="legacy" id="s29" aria-hidden="true"></span><span class="legacy" id="part-9" aria-hidden="true"></span><span class="legacy" id="contents-469" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-steps" data-num="1089"><span class="txt">الخطوات القادمة</span></h2></div></header><div class="copy" data-section="steps">
+<p data-num="1090" class="p" id="p1090"><span class="txt">فماذا نستشرف من هذه الآفاق؟ أرى أمام الباحثين مجالات واعدة لعلّها تعمّق فهمنا لهذا الكون وترانيمه.</span></p>
+<h3 data-num="1091" class="h" id="p1091"><span class="txt"><span class="overline">أوّلًا  ·  </span>فيزياء الوعي</span></h3>
+<p data-num="1092" class="p" id="p1092"><span class="txt">كيف نفهم العلاقة بين الوعي والمادّة؟ وحين يختار الباحث أن يقيس خاصيّة دون أخرى، فما الذي يرجع في النتيجة إلى الطريقة التي أعدّ بها جهازه؟ وأين نبحث عن أثرٍ للوعي نفسه، إن كان له أثر يمكن قياسه؟</span></p>
+<h3 data-num="1093" class="h" id="p1093"><span class="txt"><span class="overline">ثانيًا  ·  </span>علم الأعصاب الكمّي</span></h3>
+<p data-num="1094" class="p" id="p1094"><span class="txt">هل للظواهر الكمّية دور في نشأة الوعي والإدراك في الدماغ؟ بحث رائع… لكنه معقّد جدًّا!</span></p>
+<p data-num="1095" class="p" id="p1095"><span class="txt">وهنا أعود، بحكم عملي في التخدير، إلى سؤال تناولته في أوّل هذا الكتاب. كيف يغيب وعي الإنسان تحت تأثير المخدّر، وكيف يعود إليه؟</span></p>
+<p data-num="1096" class="p" id="p1096"><span class="txt">في تجربة على جرذان، قاس باحثون الزمن الذي يستغرقه الحيوان، تحت تأثير مخدّر الأيزوفلوران، حتّى يفقد قدرته على أن يعدّل وضع جسمه إذا وُضع على ظهره. وطال هذا الزمن في المتوسّط بعد إعطائه دواءً يثبّت الأُنيبيبات الدقيقة داخل الخلايا.<a class="nref" id="r16-1" href="#n16" title="الحاشية ١٦" aria-label="الحاشية ١٦" role="doc-noteref" aria-haspopup="dialog">١٦</a></span></p>
+<p data-num="1097" class="p" id="p1097"><span class="txt">أستطيع أن أحدّد بالثواني متى عجز الحيوان عن تعديل وضعه. أفأستطيع بالدقّة نفسها أن أحدّد متى غاب عنه الإحساس بما حوله؟ ثمّ كيف نختبر إن كان لظاهرة كمّيّة في تلك الأُنيبيبات أثر في شيء من هذا؟</span></p>
+<h3 data-num="1098" class="h" id="p1098"><span class="txt"><span class="overline">ثالثًا  ·  </span>اللغة الكونيّة</span></h3>
+<p data-num="1099" class="p" id="p1099"><span class="txt">هل للذرّات لغة؟ هل للنجوم حديث؟ أسئلة تبدو خياليّة، لكنّها قد تكون مفتاح المستقبل. نحن نقرأ في ضوء النجم شيئًا من قصّته، ونعرف منه بعض العناصر التي يتكوّن منها.<a class="nref" id="r17-1" href="#n17" title="الحاشية ١٧" aria-label="الحاشية ١٧" role="doc-noteref" aria-haspopup="dialog">١٧</a> فمتى تكون «اللغة» اسمًا لما نقرؤه نحن في الأثر، ومتى يكون ثَمّ تواصل بين مخلوق وآخر؟</span></p>
+<h3 data-num="1100" class="h" id="p1100"><span class="txt"><span class="overline">رابعًا  ·  </span>التفسير العلمي للنصوص القرآنيّة</span></h3>
+<p data-num="1101" class="p" id="p1101"><span class="txt">قد تفتح لي مسألة في علم الأحياء أو فيزياء الكمّ بابًا من التدبّر حين أعود إلى الآية. وأوّل ما أسأل عنه عندئذٍ ما يحتمله لسان العرب، وما يدلّ عليه سياق الآية، وما قاله أهل التفسير فيها. فلو تغيّر غدًا فهمنا للتشابك الكمّي، فأيّ شيء يتغيّر في قول الله تعالى <span class="ayat">﴿وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ﴾</span>؟<a class="nref" id="r1-3" href="#n1" title="الحاشية ١" aria-label="الحاشية ١" role="doc-noteref" aria-haspopup="dialog">١</a></span></p>
+<h3 data-num="1102" class="h" id="p1102"><span class="txt"><span class="overline">خامسًا  ·  </span>التطبيقات العمليّة للوعي الكوني</span></h3>
+<p data-num="1103" class="p" id="p1103"><span class="txt">وماذا نصنع بهذه المعرفة في حياتنا اليومية؟ ليتنا نتتبّع أثر هذا الشعور بصُحبة المخلوقات في سلوكنا. كيف نعامل الحيوان؟ وماذا نصنع بالماء الذي بين أيدينا؟ وأيّ أثر نتركه في المكان الذي ننزل فيه ثمّ نرحل عنه؟</span></p>
+</div></section>
+<section class="movement" id="human" data-current="الإنسان والكون الواعي" aria-labelledby="heading-human"><header class="part is-simple"><span class="legacy" id="sec9" aria-hidden="true"></span><span class="legacy" id="topic10" aria-hidden="true"></span><span class="legacy" id="s35" aria-hidden="true"></span><span class="legacy" id="part-10" aria-hidden="true"></span><span class="legacy" id="contents-470" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-human" data-num="1104"><span class="txt">الإنسان والكون الواعي</span></h2></div></header><div class="copy" data-section="human">
+<p data-num="1105" class="p" id="p1105"><span class="txt">وفي صميم هذه الرؤية، ما موقع الإنسان؟</span></p>
+<p data-num="1106" class="p" id="p1106"><span class="txt">أوضحت في ثنايا هذا الكتاب أنّ للإنسان مكانة خاصّة في هذا الكون المسبّح. ولطالما استوقفتني قدرته على أن ينضمّ بوعي وإرادة إلى هذه السيمفونيّة، وأن يشذّ عنها وهو يعلم. وهذه الحرّيّة مناط التكليف والابتلاء.</span></p>
+<p data-num="1107" class="p" id="p1107"><span class="txt">وحين أقرأ آية الأمانة، أجد السماوات والأرض والجبال، وقد طال حديثنا عن تسبيحها وقنوتها، حاضرةً في آية تحدّثني عن نفسي.</span></p>
+<div data-num="1108" class="q" id="p1108"><span class="txt"><span class="ayat">﴿إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَن يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنسَانُ ۖ إِنَّهُ كَانَ ظَلُومًا جَهُولًا﴾</span><a class="nref" id="r18-1" href="#n18" title="الحاشية ١٨" aria-label="الحاشية ١٨" role="doc-noteref" aria-haspopup="dialog">١٨</a></span></div>
+<p data-num="1109" class="question" id="p1109"><span class="txt">كم يسهل عليّ أن أتحدّث عن الجبال التي أشفقَتْ من حمل الأمانة! فكيف بي أنا وقد حملتُها؟</span></p>
+<p data-num="1110" class="p" id="p1110"><span class="txt">وأتأمّل كثيرًا في معنى قوله تعالى <span class="ayat">﴿إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً﴾</span><a class="nref" id="r19-1" href="#n19" title="الحاشية ١٩" aria-label="الحاشية ١٩" role="doc-noteref" aria-haspopup="dialog">١٩</a>. وأرى أنّ هذا المعنى أعمق بكثير ممّا هو شائع. فالذي استخلفه الله في الأرض يحمل أمانةً، وقد وهبه من المعرفة والقدرة ما يمكّنه من عمارتها وإصلاحها.</span></p>
+<p data-num="1111" class="p" id="p1111"><span class="txt">وإذا كان للإنسان أن يتقدّم في هذه السيمفونيّة، فليتقدّم في رعاية ما استؤمن عليه. إنّ الشجرة التي جلستُ في ظلّها لا تنتظرني حتّى أعلّمها كيف تسبّح. وأنا الذي أملك أن أسقيها أو أن أقطعها.</span></p>
+<p data-num="1112" class="p" id="p1112"><span class="txt">لكنّ الإنسان في غفلته وانغماسه في المادّيات كثيرًا ما ينسى هذه الأمانة، ويستخدم قدراته في الإفساد بدل الإصلاح، وفي التدمير بدل البناء.</span></p>
+<p data-num="1113" class="p" id="p1113"><span class="txt">ولعلّ لهذه الغفلة نصيبًا من الأزمات البيئيّة والاجتماعيّة والروحيّة التي يعاني منها العالم اليوم. حين ينسى الإنسان انتماءه إلى هذا الخلق الكبير، يصبح كائنًا مغتربًا، مقطوع الجذور، يعيش في صراع مستمرّ مع الطبيعة ومع نفسه ومع الآخرين.</span></p>
+<p data-num="1114" class="p" id="p1114"><span class="txt">وأحسب أنّ أوّل الشفاء من هذا الاغتراب أن يستعيد الإنسان وعيه بأنّه جزء من هذا الكون، ينتمي إليه، وتجمعه بسائر المخلوقات عبوديّة الله.</span></p>
+<p data-num="1115" class="p" id="p1115"><span class="txt">ذلك جوهر الرسالة التي حاولت أن أقدّمها في هذا الكتاب. أن يستشعر الإنسان هذه الصحبة، وأن ينضمّ بوعي وإرادة إلى سيمفونيّة التسبيح الكوني.</span></p>
+</div></section>
+<section class="movement" id="return" data-current="العودة إلى الله" aria-labelledby="heading-return"><header class="part is-simple"><span class="legacy" id="sec10" aria-hidden="true"></span><span class="legacy" id="topic11" aria-hidden="true"></span><span class="legacy" id="s38" aria-hidden="true"></span><span class="legacy" id="part-11" aria-hidden="true"></span><span class="legacy" id="contents-471" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-return" data-num="1116"><span class="txt">العودة إلى الله</span></h2></div></header><div class="copy" data-section="return">
+<p data-num="1117" class="p" id="p1117"><span class="txt">ومن هنا أعود إلى أوّل الطريق، إلى الله سبحانه وتعالى، الخالق الواحد الأحد. خلقنا بإرادته وقدرته، ووهبنا ما نعي به من أمر هذا الكون، وإليه نرجع. <span class="ayat">﴿كَمَا بَدَأَكُمْ تَعُودُونَ﴾</span><a class="nref" id="r20-1" href="#n20" title="الحاشية ٢٠" aria-label="الحاشية ٢٠" role="doc-noteref" aria-haspopup="dialog">٢٠</a></span></p>
+<div data-num="1118" class="q" id="p1118"><span class="txt"><span class="ayat">﴿هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ ۖ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ﴾</span><a class="nref" id="r21-1" href="#n21" title="الحاشية ٢١" aria-label="الحاشية ٢١" role="doc-noteref" aria-haspopup="dialog">٢١</a></span></div>
+<p data-num="1119" class="p" id="p1119"><span class="txt">وفي دعاء النبيّ ﷺ عند النوم ما يفسّر هذه الأسماء الأربعة</span></p>
+<p data-num="1120" class="tint quoted" id="p1120"><span class="txt">«اللهمّ أنت الأوّل فليس قبلك شيء، وأنت الآخر فليس بعدك شيء، وأنت الظاهر فليس فوقك شيء، وأنت الباطن فليس دونك شيء».<a class="nref" id="r22-1" href="#n22" title="الحاشية ٢٢" aria-label="الحاشية ٢٢" role="doc-noteref" aria-haspopup="dialog">٢٢</a></span></p>
+<p data-num="1121" class="p" id="p1121"><span class="txt">ما أوسع ما يتناوله هذا الدعاء، وما أقربه من الإنسان! يردّد هذه الكلمات وهو يضع رأسه على وسادته، ويُسلم نفسه للنوم.</span></p>
+<p data-num="1122" class="p" id="p1122"><span class="txt">لعلّ أعظم غاية للإنسان، وأسمى مقصد له في هذه الحياة، أن يدرك بكلّ كيانه أنّه لله، وأنّ قيامه بالله، وأنّ مرجعه إليه. وأن يعيش حياته كلّها في ضوء هذه الحقيقة، فيكون عبدًا لله حقًّا، قائمًا بأمانته في الأرض.</span></p>
+<p data-num="1123" class="p" id="p1123"><span class="txt">ويا لعجب هذه العبوديّة! بها يتحرّر الإنسان من عبوديّة أهوائه وشهواته، وبها يخرج من سجن الأنا، فتتّسع روحه لصحبة هذا الخلق العظيم، ويجد له صوتًا في جوقة المسبّحين.</span></p>
+<p data-num="1124" class="tint personal memoir" id="p1124"><span class="txt">أذكر موقفًا غريبًا حصل معي في ليلة شتاء باردة. خرجت أمشي وحيدًا في حديقة قريبة من منزلي… كان الصمت مطبقًا والسكون مهيمنًا.</span></p>
+<p data-num="1125" class="tint personal memoir" id="p1125"><span class="txt">وقفت محدّقًا في السماء الصافية، وفجأة، انتابني شعور غريب بالفناء. شعور بأنّني عابر في هذه الدنيا، ما أقصر مقامي فيها!</span></p>
+<p data-num="1126" class="tint personal memoir" id="p1126"><span class="txt">كان شعورًا مربكًا ومقلقًا في البداية، ثمّ تحوّل تدريجيًّا إلى إحساس عميق بالسكينة والطمأنينة. وكأنّي أدركت للحظة أنّني لست منفصلًا عن هذا الكلّ، بل أنا جزء منه، وأنّه ليس هناك ما يدعو للخوف من «الفناء»، لأنّه في الحقيقة «عودة» و«اتصال».</span></p>
+<p data-num="1127" class="p" id="p1127"><span class="txt">كنتُ وحدي في الحديقة. أمّا في العبوديّة لله، فقد شاركتني الأرض التي كنت أمشي عليها والسماء التي رفعتُ بصري إليها. وما أصدق ما نردّده حين نفقد عزيزًا علينا <span class="ayat">﴿إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ﴾</span><a class="nref" id="r23-1" href="#n23" title="الحاشية ٢٣" aria-label="الحاشية ٢٣" role="doc-noteref" aria-haspopup="dialog">٢٣</a>.</span></p>
+<p data-num="1128" class="p" id="p1128"><span class="txt">أعود إلى الله عبدًا كما خلقني، وأتقرّب إليه بما يحبّ. هذا ما أعنيه بالعودة والاتصال. وفي الحديث القدسيّ يقول الله تعالى</span></p>
+<p data-num="1129" class="tint quoted" id="p1129"><span class="txt">«وما تقرّب إليّ عبدي بشيء أحبّ إليّ ممّا افترضتُ عليه، وما يزال عبدي يتقرّب إليّ بالنوافل حتّى أحبّه».<a class="nref" id="r24-1" href="#n24" title="الحاشية ٢٤" aria-label="الحاشية ٢٤" role="doc-noteref" aria-haspopup="dialog">٢٤</a></span></p>
+<p data-num="1130" class="p" id="p1130"><span class="txt">وبهذا القرب يجد الإنسان سعادته التي ينشدها، ويمضي في الأرض مستخلفًا فيها، مسبّحًا بحمد ربّه كما تسبّح السماوات والأرض ومن فيهنّ.</span></p>
+<p data-num="1131" class="question" id="p1131"><span class="txt">فما الذي اتّضح لي بعد عشر سنوات؟ وما الذي بقي من سؤالي الأوّل؟</span></p>
+<p data-num="1132" class="p" id="p1132"><span class="txt">أوقن أنّ كلّ شيء يسبّح بحمد الله. وأرى في هذا التسبيح ضربًا من الإدراك يليق بكلّ مخلوق، وهو ما عنيتُه، على امتداد الكتاب، بالكون الواعي.</span></p>
+<p data-num="1133" class="p" id="p1133"><span class="txt">وأمّا كيف تسبّح الشجرة التي آوتني إلى ظلّها، أو الحجر الذي سألتني عنه زوجتي، فلا أدري. وما زلتُ، وأنا طبيب التخدير، أسأل عن وعي الإنسان نفسه. كيف يغيب وكيف يعود؟ فكيف أحيط بما عند تلك الشجرة أو ذلك الحجر؟</span></p>
+</div></section>
+<section class="movement" id="conclusion" data-current="ختام الختام لهذه الترانيم" aria-labelledby="heading-conclusion"><header class="part is-simple illuminated"><span class="legacy" id="sec11" aria-hidden="true"></span><span class="legacy" id="topic12" aria-hidden="true"></span><span class="legacy" id="s42" aria-hidden="true"></span><span class="legacy" id="part-12" aria-hidden="true"></span><span class="legacy" id="contents-472" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg><h2 class="s" id="heading-conclusion" data-num="1134"><span class="txt">ختام الختام لهذه الترانيم</span></h2></div><figure class="plate landscape" data-plate="1" id="art-1"><button type="button" class="art zoomable" data-art="أتذكر تلك النجمة؟" aria-label="تكبير لوحة أتذكر تلك النجمة؟" aria-haspopup="dialog"><img src="/assets/conclusion/valley.webp" width="1774" height="887" srcset="/assets/conclusion/valley-sm.webp 860w, /assets/conclusion/valley.webp 1774w" sizes="(max-width:980px) 94vw, 940px" data-preview="/assets/conclusion/valley-sm.webp" loading="lazy" id="tc-scene-1" decoding="async" alt="من طرف الحديقة تبدو القرية والوادي والجبل تحت سماء مرصّعة بالنجوم، ويتطلّع الرجل إلى النجمة فوق الأفق." draggable="false"><span class="full"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-expand"></use></svg></span></button><figcaption class="plate-signature"><span>أتذكر تلك النجمة؟</span></figcaption></figure></header><div class="copy" data-section="conclusion">
+<p data-num="1135" class="p" id="p1135"><span class="txt">وهكذا أصل إلى ختام رحلتي في استكشاف ترانيم الكون وتسابيحه. رحلة بدأت كومضة فكر وأنا أتأمّل آية من كتاب الله، وامتدّت لتشمل آفاقًا واسعة من العلم والمعرفة والإيمان.</span></p>
+<p data-num="1136" class="p" id="p1136"><span class="txt">لا أدّعي أنّني بلغت الغاية أو أدركت النهاية. فالموضوع أعمق وأوسع من أن يحيط به كتاب أو يستوعبه عقل. ولكنّي حاولت أن أقدّم رؤية تجمع بين أصالة الوحي وحداثة العلم، وتربط بين تراث الماضي ومستقبل المعرفة.</span></p>
+<p data-num="1137" class="p" id="p1137"><span class="txt">أرجو أن أكون قد نجحت في نقل بعض نغمات هذه المعزوفة الكونيّة إلى قلبك وعقلك، أيّها القارئ العزيز. فإن كان لهذا الكتاب من فضل، فهو أنّه قد يجعلك تنصت، ولو للحظة، إلى ترانيم الكون من حولك، وتدرك أنّك لست غريبًا في هذا الوجود، وأنّك جزء أصيل منه، تنتمي إليه وينتمي إليك.</span></p>
+<p data-num="1138" class="p" id="p1138"><span class="txt">أتذكر تلك النجمة التي حدّثتك عنها في الفصل الأوّل؟ يومها سألتُ</span></p>
+<p data-num="1139" class="question" id="p1139"><span class="txt">أتراني، حين أسبّح الله إعجابًا بخلقها، أكون وحدي الذي يسبّح؟</span></p>
+<p data-num="1140" class="p" id="p1140"><span class="txt">وأنا أودّعك الآن أرجو، إذا وقعت عينك ذات ليلة على نجمة، أن تتذكّر أنّ لها هي أيضًا صلةً بخالقها. ولعلّك حينئذٍ، وقبل أن تصرف بصرك عنها، تقول من أعماق قلبك «سبحان الله».</span></p>
+<p data-num="1141" class="p" id="p1141"><span class="txt">الكون كلّه يسبّح بحمد ربّه، ويشهد بوحدانيّته وعظمته. فلتكن لك تسبيحتك في هذا الموكب الكونيّ المهيب، ولتكن عن وعي وإرادة.</span></p>
+<div data-num="1142" class="q" id="p1142"><span class="txt"><span class="ayat">﴿وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا﴾</span><a class="nref" id="r25-1" href="#n25" title="الحاشية ٢٥" aria-label="الحاشية ٢٥" role="doc-noteref" aria-haspopup="dialog">٢٥</a></span></div>
+<p data-num="1143" class="p" id="p1143"><span class="txt">ويبقى سؤالي للأجيال القادمة من الباحثين والمفكّرين. كيف يمكن للإنسان أن يطوّر قدراته الإدراكيّة والروحيّة ليزداد تناغمًا مع الكون الواعي، وانسجامًا مع سيمفونيّة الوجود الكبرى؟</span></p>
+<p data-num="1144" class="p" id="p1144"><span class="txt">وفي نهاية المطاف، أودّ أن أختم هذه الرحلة بكلمة شكر وامتنان.</span></p>
+<p data-num="1145" class="p" id="p1145"><span class="txt">الشكر أوّلًا وأخيرًا لله، الذي ألهمني هذه الفكرة وأعانني على تحويلها إلى كتاب. فلولا توفيقه وفضله ما كنت لأتمكّن من إنجاز هذا العمل.</span></p>
+<p data-num="1146" class="p" id="p1146"><span class="txt">والشكر موصول لكلّ من أسهم في إخراج هذا الكتاب إلى النور، من باحثين وعلماء ومفكّرين استنرت بأفكارهم واستفدت من جهودهم، ولكلّ صديق ومعلّم وزميل شجّعني ودعمني في هذه الرحلة.</span></p>
+<p data-num="1147" class="p" id="p1147"><span class="txt">والشكر لك، أيّها القارئ الكريم، إذ منحتني من وقتك وانتباهك، وشاركتني هذه الرحلة الفكريّة المثيرة. أرجو أن تكون قد استمتعت بها كما استمتعت أنا، وأن تكون قد وجدت فيها ما يثري معرفتك، ويعمّق إيمانك، ويوسّع آفاق وعيك.</span></p>
+<p data-num="1148" class="p" id="p1148"><span class="txt">وأخيرًا، أرجو أن يكون هذا الكتاب مساهمة متواضعة في إثراء المعرفة الإنسانيّة، وخطوة صغيرة على طريق الحقيقة الشاسع. وأرجو أن يُلهم باحثين ومفكّرين آخرين مواصلة استكشاف هذا المجال الخصب، والغوص في أعماق الوعي الكوني، واكتشاف المزيد من أسراره وعجائبه.</span></p>
+<p data-num="1149" class="p" id="p1149"><span class="txt">وإلى لقاء قريب، في رحلات معرفيّة أخرى، وآفاق فكريّة جديدة، نستكشف فيها معًا المزيد من أسرار الوجود، ونتأمّل فيها المزيد من آيات الخالق في الآفاق وفي الأنفس.</span></p>
+<p data-num="1150" class="p" id="p1150"><span class="txt">قد يكون الكون أعظم من أن تحويه عقولنا، وأعمق من أن تدركه أفهامنا، ولكنّنا سنظلّ نسعى لاستكشاف أسراره، والإنصات لترانيمه، والمشاركة في تسبيحه.</span></p>
+<p data-num="1151" class="p" id="p1151"><span class="txt">ما أجمل أن نكون جزءًا من هذه الملحمة الكونيّة العظيمة، وما أروع أن ننضمّ إلى جوقة المسبّحين!</span></p>
+<p data-num="1152" class="p" id="p1152"><span class="txt">وأعود معك إلى الآية التي بدأتُ بها. وأحبّ أن نقرأها هذه المرّة إلى آخرها.</span></p>
+<div data-num="1153" class="q" id="p1153"><span class="txt"><span class="ayat">﴿تُسَبِّحُ لَهُ السَّمَاوَاتُ السَّبْعُ وَالْأَرْضُ وَمَن فِيهِنَّ ۚ وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ وَلَٰكِن لَّا تَفْقَهُونَ تَسْبِيحَهُمْ ۗ إِنَّهُ كَانَ حَلِيمًا غَفُورًا﴾</span><a class="nref" id="r1-4" href="#n1" title="الحاشية ١" aria-label="الحاشية ١" role="doc-noteref" aria-haspopup="dialog">١</a></span></div>
+<p data-num="1154" class="p" id="p1154"><span class="txt">عشر سنوات وأنا أُطيل الوقوف عند تسبيح الأشياء، وها أنا أقف عند هاتين الكلمتين في آخر الآية… <span class="ayat">﴿حَلِيمًا غَفُورًا﴾</span>. ما أحوجني، وقد فرغت من الكتابة عن تسبيح السماوات والأرض، إلى حلم الله عليّ ومغفرته لي كلّما غفلتُ أنا عن تسبيحه!</span></p>
+<p data-num="1155" class="p" id="p1155"><span class="txt">وختم الإمام البخاري صحيحه بحديث أبي هريرة رضي الله عنه، عن النبيّ ﷺ، وما أحبّ إليّ أن أختم به هذه الترانيم!</span></p>
+<p data-num="1156" class="tint quoted" id="p1156"><span class="txt">«كلمتان حبيبتان إلى الرحمن، خفيفتان على اللسان، ثقيلتان في الميزان، سبحان الله وبحمده، سبحان الله العظيم».<a class="nref" id="r26-1" href="#n26" title="الحاشية ٢٦" aria-label="الحاشية ٢٦" role="doc-noteref" aria-haspopup="dialog">٢٦</a></span></p>
+<p data-num="1157" class="p prayer" id="p1157"><span class="txt">اللهم اجعل هذا العمل خالصًا لوجهك الكريم، واجعله سببًا في اهتداء قلوب، وتنوير عقول، وتزكية نفوس.</span></p>
+<p data-num="1158" class="farewell" id="p1158"><span class="txt">وآخر دعوانا أن الحمد لله ربّ العالمين.</span></p>
+</div><div class="fin"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"/><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"/><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"/><circle r="23" stroke-width=".7" opacity=".8"/><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"/><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"/><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"/><g fill="currentColor"><circle cx="-71" cy="-6" r="1"/><circle cx="-48" cy="-10" r="1.25"/><circle cx="71" cy="6" r="1"/><circle cx="48" cy="10" r="1.25"/></g></g></svg></div></section>
+</div>
+<section id="notes" class="appendix" role="doc-endnotes" data-current="الحواشي والمصادر"><span class="legacy" id="sec12" aria-hidden="true"></span><div id="references"><h2 id="heading-notes"><span class="kicker">الفصل السادس عشر</span>الحواشي والمصادر</h2><p class="source-guide">اضغط على رقم الحاشية في المتن لتقرأها في موضعك. يفتح عنوان المصدر صفحته، وتعيدك روابط العودة إلى المواضع التي ورد فيها. تتيح بعض الدوريات ملخّص الدراسة فقط.</p><nav class="notemenu" aria-label="التنقّل بين الحواشي"><a href="#n1" aria-label="الحاشية ١">١</a><a href="#n11" aria-label="الحاشية ١١">١١</a><a href="#n21" aria-label="الحاشية ٢١">٢١</a><a href="#n26" aria-label="الحاشية ٢٦">٢٦</a></nav><ol>
+<li id="n1"><span class="refno">١</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya44.html" target="_blank" rel="noopener noreferrer">سورة الإسراء، الآية ٤٤</a><p>اقتُبس صدر الآية في المطلع حتّى «تسبيحهم»، ثمّ وردت كاملة في الختام. نصوص الآيات هنا وفق المصحف الإلكتروني بجامعة الملك سعود.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r1-1" aria-label="العودة إلى الموضع ١ للحاشية ١" title="العودة إلى الموضع ١ للحاشية ١">↩ عودة ١</a><a class="backref" href="#r1-2" aria-label="العودة إلى الموضع ٢ للحاشية ١" title="العودة إلى الموضع ٢ للحاشية ١">↩ عودة ٢</a><a class="backref" href="#r1-3" aria-label="العودة إلى الموضع ٣ للحاشية ١" title="العودة إلى الموضع ٣ للحاشية ١">↩ عودة ٣</a><a class="backref" href="#r1-4" aria-label="العودة إلى الموضع ٤ للحاشية ١" title="العودة إلى الموضع ٤ للحاشية ١">↩ عودة ٤</a></span></div></div></li>
+<li id="n2"><span class="refno">٢</span><div><a class="note-text name" href="https://www.feynmanlectures.caltech.edu/III_01.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">The Feynman Lectures on Physics · Quantum Behavior</a><div class="meta" lang="en" dir="ltr">R. P. Feynman, R. B. Leighton &amp; M. Sands · Vol. III, Ch. 1 · Caltech, online edition.</div><p>في خاتمة الفصل تمييز احتمال وصول الإلكترون من التنبؤ بموضع وصوله في المحاولة الواحدة.</p><div class="reflinks"><bdi dir="ltr">feynmanlectures.caltech.edu</bdi><span><a class="backref" href="#r2-1" aria-label="العودة إلى الموضع ١ للحاشية ٢" title="العودة إلى الموضع ١ للحاشية ٢">↩ عودة</a></span></div></div></li>
+<li id="n3"><span class="refno">٣</span><div><a class="note-text name" href="https://doi.org/10.1038/36057" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Dephasing in electron interference by a ‘which-path’ detector</a><div class="meta" lang="en" dir="ltr">E. Buks, R. Schuster, M. Heiblum, D. Mahalu &amp; V. Umansky · Nature 391, 871–874 (1998) · DOI 10.1038/36057.</div><p>تغيّر وضوح التداخل بتغيير حساسيّة كاشف المسار في جهاز ذي مسارين.</p><div class="reflinks"><bdi dir="ltr">doi.org</bdi><span><a class="backref" href="#r3-1" aria-label="العودة إلى الموضع ١ للحاشية ٣" title="العودة إلى الموضع ١ للحاشية ٣">↩ عودة</a></span></div></div></li>
+<li id="n4"><span class="refno">٤</span><div><a class="note-text name" href="https://plato.stanford.edu/entries/panpsychism/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Panpsychism</a><div class="meta" lang="en" dir="ltr">P. Goff, W. Seager &amp; S. Allen-Hermanson · Stanford Encyclopedia of Philosophy · Revision of 13 May 2022.</div><p>عرضٌ فلسفيّ للقول بأصالة الوعي وشيوعه في الطبيعة، والفرق بين البدء بمكوّناتها والبدء بالكون كلّه.</p><div class="reflinks"><bdi dir="ltr">plato.stanford.edu</bdi><span><a class="backref" href="#r4-1" aria-label="العودة إلى الموضع ١ للحاشية ٤" title="العودة إلى الموضع ١ للحاشية ٤">↩ عودة ١</a><a class="backref" href="#r4-2" aria-label="العودة إلى الموضع ٢ للحاشية ٤" title="العودة إلى الموضع ٢ للحاشية ٤">↩ عودة ٢</a></span></div></div></li>
+<li id="n5"><span class="refno">٥</span><div><a class="note-text name" href="https://plato.stanford.edu/entries/idealism/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Idealism</a><div class="meta" lang="en" dir="ltr">P. Guyer &amp; R.-P. Horstmann · Stanford Encyclopedia of Philosophy, introductory discussion.</div><p>في صدر المقال تمييز المثاليّة الميتافيزيقيّة، بمذاهبها، من المثاليّة المتعلّقة بمعرفة الأشياء.</p><div class="reflinks"><bdi dir="ltr">plato.stanford.edu</bdi><span><a class="backref" href="#r5-1" aria-label="العودة إلى الموضع ١ للحاشية ٥" title="العودة إلى الموضع ١ للحاشية ٥">↩ عودة</a></span></div></div></li>
+<li id="n6"><span class="refno">٦</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya74.html" target="_blank" rel="noopener noreferrer">سورة البقرة، الآية ٧٤</a><p>من قول الله تعالى في الحجارة بعد وصف قسوة القلوب.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r6-1" aria-label="العودة إلى الموضع ١ للحاشية ٦" title="العودة إلى الموضع ١ للحاشية ٦">↩ عودة</a></span></div></div></li>
+<li id="n7"><span class="refno">٧</span><div><a class="note-text name" href="https://sunnah.com/muslim:2277" target="_blank" rel="noopener noreferrer">صحيح مسلم، كتاب الفضائل، حديث ٢٢٧٧</a><p>من حديث جابر بن سمرة، باب فضل نسب النبي ﷺ وتسليم الحجر عليه قبل النبوّة.</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r7-1" aria-label="العودة إلى الموضع ١ للحاشية ٧" title="العودة إلى الموضع ١ للحاشية ٧">↩ عودة</a></span></div></div></li>
+<li id="n8"><span class="refno">٨</span><div><a class="note-text name" href="https://doi.org/10.1126/science.aan3211" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Satellite-based entanglement distribution over 1200 kilometers</a><div class="meta" lang="en" dir="ltr">J. Yin et al. · Science 356 (6343), 1140–1144 (2017) · DOI 10.1126/science.aan3211.</div><p>فصلت بين محطّتَي الاستقبال الأرضيّتين مسافة ١٢٠٣ كم. سجّل الباحثون انتهاكًا لإحدى متباينات بِل في قياسات فوتونين متشابكين.</p><div class="reflinks"><bdi dir="ltr">doi.org</bdi><span><a class="backref" href="#r8-1" aria-label="العودة إلى الموضع ١ للحاشية ٨" title="العودة إلى الموضع ١ للحاشية ٨">↩ عودة</a></span></div></div></li>
+<li id="n9"><span class="refno">٩</span><div><a class="note-text name" href="https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/mitsts_042j_f20_lecnote_bellsinequality.pdf#page=14" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Bell’s Inequality and Quantum Entanglement</a><div class="meta" lang="en" dir="ltr">D. Kaiser · MIT OpenCourseWare, 8.225 / STS.042, Fall 2020, p. 14.</div><p>تُبيّن مقارنة إعدادات الكواشف ونتائجها في الجانبين طبيعة الارتباط. صورة الأجوبة الجاهزة تبسيط لفكرة المتغيّرات الخفيّة المحليّة مع استقلال اختيار القياس. لا يمكن استغلال التشابك وحده لإرسال معلومة أسرع من الضوء.</p><div class="reflinks"><bdi dir="ltr">ocw.mit.edu</bdi><span><a class="backref" href="#r9-1" aria-label="العودة إلى الموضع ١ للحاشية ٩" title="العودة إلى الموضع ١ للحاشية ٩">↩ عودة</a></span></div></div></li>
+<li id="n10"><span class="refno">١٠</span><div><a class="note-text name" href="https://doi.org/10.1126/science.aat7744" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Glutamate triggers long-distance, calcium-based plant defense signaling</a><div class="meta" lang="en" dir="ltr">M. Toyota et al. · Science 361 (6407), 1112–1115 (2018) · DOI 10.1126/science.aat7744.</div><p>تتبّع الباحثون إشارة الجرح واستجابة الخلايا البعيدة في النبات. والمقصود بالتواصل هنا انتقال إشارة يمكن رصدها.</p><div class="reflinks"><bdi dir="ltr">doi.org</bdi><span><a class="backref" href="#r10-1" aria-label="العودة إلى الموضع ١ للحاشية ١٠" title="العودة إلى الموضع ١ للحاشية ١٠">↩ عودة</a></span></div></div></li>
+<li id="n11"><span class="refno">١١</span><div><a class="note-text name" href="https://arxiv.org/abs/0807.3697" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Stars in other universes: stellar structure with different fundamental constants</a><div class="meta" lang="en" dir="ltr">F. C. Adams · Journal of Cosmology and Astroparticle Physics 08 (2008), 010 · DOI 10.1088/1475-7516/2008/08/010.</div><p>غيّر آدامز في نموذجه ثابت الجاذبيّة وثابت البنية الدقيقة ومعاملًا للتفاعلات النوويّة، وبحث عن القيم التي تسمح باستمرار الاندماج النجميّ. لا يقيس النموذج احتمال نشوء الحياة.</p><div class="reflinks"><bdi dir="ltr">arxiv.org</bdi><span><a class="backref" href="#r11-1" aria-label="العودة إلى الموضع ١ للحاشية ١١" title="العودة إلى الموضع ١ للحاشية ١١">↩ عودة</a></span></div></div></li>
+<li id="n12"><span class="refno">١٢</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya49.html" target="_blank" rel="noopener noreferrer">سورة القمر، الآية ٤٩</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r12-1" aria-label="العودة إلى الموضع ١ للحاشية ١٢" title="العودة إلى الموضع ١ للحاشية ١٢">↩ عودة</a></span></div></div></li>
+<li id="n13"><span class="refno">١٣</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya18.html" target="_blank" rel="noopener noreferrer">سورة الحج، الآية ١٨</a><p>في الآية ذكر سجود الشمس والقمر والنجوم والجبال والشجر والدوابّ وكثير من الناس.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r13-1" aria-label="العودة إلى الموضع ١ للحاشية ١٣" title="العودة إلى الموضع ١ للحاشية ١٣">↩ عودة</a></span></div></div></li>
+<li id="n14"><span class="refno">١٤</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya21.html" target="_blank" rel="noopener noreferrer">سورة الحشر، الآية ٢١</a><p>جاء ذكر خشوع الجبل وتصدّعه في المثل المعلّق على إنزال القرآن عليه.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r14-1" aria-label="العودة إلى الموضع ١ للحاشية ١٤" title="العودة إلى الموضع ١ للحاشية ١٤">↩ عودة</a></span></div></div></li>
+<li id="n15"><span class="refno">١٥</span><div><a class="note-text name" href="https://qurangallery.com/maktabah/book/12727" target="_blank" rel="noopener noreferrer">ابن رشد الحفيد، فصل المقال، ص ٣١–٣٢</a><p>بحسب ترقيم النصّ الإلكتروني في مكتبة «<bdi dir="ltr">Quran Gallery</bdi>»، في الفقرة التي تبدأ بعبارة «وإذا كانت هذه الشريعة». يتحدّث ابن رشد عن النظر البرهاني وما ورد به الشرع.</p><div class="reflinks"><bdi dir="ltr">qurangallery.com</bdi><span><a class="backref" href="#r15-1" aria-label="العودة إلى الموضع ١ للحاشية ١٥" title="العودة إلى الموضع ١ للحاشية ١٥">↩ عودة</a></span></div></div></li>
+<li id="n16"><span class="refno">١٦</span><div><a class="note-text name" href="https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats</a><div class="meta" lang="en" dir="ltr">S. Khan et al. · eNeuro 11 (8), ENEURO.0291-24.2024 (2024) · DOI 10.1523/ENEURO.0291-24.2024.</div><p>قورنت أزمنة فقد منعكس الاستقامة في ثمانية جرذان ذكور قبل إعطاء إيبوتيلون ب وبعده، تحت أيزوفلوران بتركيز ٤٪. طال الزمن لدى سبعة منها، وبلغ متوسّط الفرق ٦٩ ثانية. انظر الشكل ١ والجدول ١. هذا مؤشّر سلوكيّ، ولا تثبت النتيجة آليّة كمّيّة للوعي.</p><div class="reflinks"><bdi dir="ltr">eneuro.org</bdi><span><a class="backref" href="#r16-1" aria-label="العودة إلى الموضع ١ للحاشية ١٦" title="العودة إلى الموضع ١ للحاشية ١٦">↩ عودة</a></span></div></div></li>
+<li id="n17"><span class="refno">١٧</span><div><a class="note-text name" href="https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Spectroscopy 101 – How Absorption and Emission Spectra Work</a><div class="meta" lang="en" dir="ltr">NASA Science · James Webb Space Telescope · Spectroscopy 101.</div><p>يمكن الاستدلال بخطوط الامتصاص في ضوء النجم على وجود عناصر محدّدة في غلافه.</p><div class="reflinks"><bdi dir="ltr">science.nasa.gov</bdi><span><a class="backref" href="#r17-1" aria-label="العودة إلى الموضع ١ للحاشية ١٧" title="العودة إلى الموضع ١ للحاشية ١٧">↩ عودة</a></span></div></div></li>
+<li id="n18"><span class="refno">١٨</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya72.html" target="_blank" rel="noopener noreferrer">سورة الأحزاب، الآية ٧٢</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r18-1" aria-label="العودة إلى الموضع ١ للحاشية ١٨" title="العودة إلى الموضع ١ للحاشية ١٨">↩ عودة</a></span></div></div></li>
+<li id="n19"><span class="refno">١٩</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya30.html" target="_blank" rel="noopener noreferrer">سورة البقرة، الآية ٣٠</a><p>من خطاب الله للملائكة في مطلع الآية.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r19-1" aria-label="العودة إلى الموضع ١ للحاشية ١٩" title="العودة إلى الموضع ١ للحاشية ١٩">↩ عودة</a></span></div></div></li>
+<li id="n20"><span class="refno">٢٠</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya29.html" target="_blank" rel="noopener noreferrer">سورة الأعراف، الآية ٢٩</a><p>خاتمة الآية. سُبقت بالأمر بالقسط وإخلاص الدين لله.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r20-1" aria-label="العودة إلى الموضع ١ للحاشية ٢٠" title="العودة إلى الموضع ١ للحاشية ٢٠">↩ عودة</a></span></div></div></li>
+<li id="n21"><span class="refno">٢١</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya3.html" target="_blank" rel="noopener noreferrer">سورة الحديد، الآية ٣</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r21-1" aria-label="العودة إلى الموضع ١ للحاشية ٢١" title="العودة إلى الموضع ١ للحاشية ٢١">↩ عودة</a></span></div></div></li>
+<li id="n22"><span class="refno">٢٢</span><div><a class="note-text name" href="https://sunnah.com/muslim:2713a" target="_blank" rel="noopener noreferrer">صحيح مسلم، كتاب الذكر والدعاء والتوبة والاستغفار، حديث ٢٧١٣</a><p>باب ما يقول عند النوم وأخذ المضجع، من حديث أبي هريرة. المقتبس من دعاء أطول، ويليه الدعاء بقضاء الدَّين والغنى عن الفقر.</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r22-1" aria-label="العودة إلى الموضع ١ للحاشية ٢٢" title="العودة إلى الموضع ١ للحاشية ٢٢">↩ عودة</a></span></div></div></li>
+<li id="n23"><span class="refno">٢٣</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya156.html" target="_blank" rel="noopener noreferrer">سورة البقرة، الآية ١٥٦</a><p>مما يقوله الصابرون إذا أصابتهم مصيبة.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r23-1" aria-label="العودة إلى الموضع ١ للحاشية ٢٣" title="العودة إلى الموضع ١ للحاشية ٢٣">↩ عودة</a></span></div></div></li>
+<li id="n24"><span class="refno">٢٤</span><div><a class="note-text name" href="https://sunnah.com/bukhari:6502" target="_blank" rel="noopener noreferrer">صحيح البخاري، كتاب الرقاق، حديث ٦٥٠٢</a><p>باب التواضع، من حديث أبي هريرة عن النبي ﷺ فيما يرويه عن ربّه عزّ وجلّ. اقتُبس منه موضع التقرّب بالفرائض والنوافل.</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r24-1" aria-label="العودة إلى الموضع ١ للحاشية ٢٤" title="العودة إلى الموضع ١ للحاشية ٢٤">↩ عودة</a></span></div></div></li>
+<li id="n25"><span class="refno">٢٥</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html" target="_blank" rel="noopener noreferrer">سورة الأحزاب، الآية ٤٢</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r25-1" aria-label="العودة إلى الموضع ١ للحاشية ٢٥" title="العودة إلى الموضع ١ للحاشية ٢٥">↩ عودة</a></span></div></div></li>
+<li id="n26"><span class="refno">٢٦</span><div><a class="note-text name" href="https://sunnah.com/bukhari:7563" target="_blank" rel="noopener noreferrer">صحيح البخاري، كتاب التوحيد، حديث ٧٥٦٣</a><p>آخر حديث في الصحيح، من رواية أبي هريرة، في باب قول الله تعالى «ونضع الموازين القسط ليوم القيامة».</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r26-1" aria-label="العودة إلى الموضع ١ للحاشية ٢٦" title="العودة إلى الموضع ١ للحاشية ٢٦">↩ عودة</a></span></div></div></li>
+</ol></div></section></main>
 
-        <p>عشر سنوات! لم أتوقع أن تمر بهذا الثقل والخفة معاً. عشر سنوات منذ أن وقفت أمام آية سورة الإسراء:</p>
 
-        <div class="verse-container">
-            <div class="verse-text">﴿تُسَبِّحُ لَهُ السَّمَاوَاتُ السَّبْعُ وَالْأَرْضُ وَمَن فِيهِنَّ ۚ وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ وَلَٰكِن لَّا تَفْقَهُونَ تَسْبِيحَهُمْ﴾</div>
-        </div>
 
-        <p>وشعرت وكأن شيئاً في داخلي انفتح فجأة. لم يخطر ببالي - حتى في أجمل أحلامي - أن تصبح تلك التأملات المتناثرة كتاباً كاملاً. كانت مجرد خاطر طرأ عليّ وتساءلت.</p>
+<div class="tc-ending" dir="rtl">
+ <nav class="tc-pager" aria-label="تصفّح الكتاب">
+  <a href="/chapter15" rel="prev"><span class="tc-page-arrow"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></span><span class="tc-page-copy"><span class="tc-page-label">الفصل السابق</span><span class="tc-page-title">ترانيم الشفاء ونبضات التسبيح</span></span></a>
+  <a href="/introduction"><span class="tc-page-arrow"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></span><span class="tc-page-copy"><span class="tc-page-label">العودة إلى البداية</span><span class="tc-page-title">ترانيم الابتداء</span></span></a>
+ </nav>
+ <section id="comments" aria-labelledby="tc-reflect-title">
+  <div class="tc-reflect-intro">
+   <svg class="tc-feather" aria-hidden="true" focusable="false" viewBox="0 0 230 124" fill="none" width="230" height="124">
+ <g stroke="currentColor" stroke-width=".8">
+  <ellipse cx="96" cy="66" rx="104" ry="33" transform="rotate(16 96 66)" opacity=".41"></ellipse>
+  <ellipse cx="106" cy="55" rx="116" ry="37" transform="rotate(-25 106 55)" opacity=".26"></ellipse>
+  <circle cx="102" cy="61" r="49" opacity=".38" stroke-dasharray="1.6 4"></circle>
+  <circle cx="102" cy="61" r="43" opacity=".25"></circle>
+ </g>
+ <g fill="currentColor">
+  <path d="M131 15c-7 22-7 34-16 45l-10 4 7 1c-6 7-9 10-20 13l6 1c-6 5-13 7-22 8 14-21 26-36 40-51-17 15-31 31-43 49-2-9 2-17 6-24l2 6 1-12c6-10 12-15 19-21l-1 8 4-11c8-6 18-12 27-16Z"></path>
+  <path d="M61 101c12-25 34-50 53-63C91 60 77 80 65 101Z"></path>
+  <path d="M57 21c.6 6 1.8 7.4 8 8-6 .5-7.5 2-8 8-.8-6-2-7.5-8-8 6-.7 7.3-2 8-8M153 61c.6 8 2 9 9 10-7 1-8 2-9 10-1-8-2-9-9-10 7-1 8.5-2 9-10M189 35c.4 4 1 5 5 5-4 .6-4.6 1-5 5-.5-4-1-4.4-5-5 4-.4 4.5-1 5-5"></path>
+  <circle cx="31" cy="63" r="2.5"></circle><circle cx="149" cy="25" r="1.7"></circle><circle cx="127" cy="103" r="1.6"></circle><circle cx="181" cy="99" r="2.5"></circle>
+ </g>
+ <path d="M56 105c-24 6-17 10 1 6s48-12 48-8-23 8-15 9 36-6 55-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path>
+</svg>
+   <h2 id="tc-reflect-title">دفتر التأمّلات</h2>
+   <p>ما الذي بقي معك من هذه الرحلة؟</p>
+  </div>
+  <div class="write-end" id="commentBox"><button type="button" data-dialog="diary" aria-haspopup="dialog">دوّن تأمّلاتك</button>
+  <p id="commentStatus">يحفظ المتصفّح ما تكتبه على هذا الجهاز، ويمكنك تنزيله في ملفّ نصّي.</p></div>
+ </section>
+</div><footer><nav class="booklinks" aria-label="تصفّح الكتاب"><a href="/">الرئيسية</a><a href="/introduction">المقدمة</a><a href="/contents#chapter-16">فهرس الكتاب</a><button type="button" data-dialog="album">معرض الصور</button><a href="/about">عن المؤلف</a><a href="/en/conclusion" lang="en" dir="ltr" hreflang="en">English</a></nav><a class="tc-logo tc-foot" href="/" aria-label="ترانيم الكون، الصفحة الرئيسية"><img src="/assets/home/logo.svg" width="263" height="134" alt="ترانيم الكون"></a><a href="#cover">العودة إلى بداية الفصل <svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-up"></use></svg></a></footer><a class="top" href="#cover" aria-label="إلى بداية الفصل" hidden=""><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-up"></use></svg></a>
+<dialog id="contents" aria-labelledby="contents-title"><div class="modhead"><h2 id="contents-title">فهرس الفصل السادس عشر</h2><button data-close="" aria-label="إغلاق"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div>
+<div class="find"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-search"></use></svg><input id="q" type="search" placeholder="ابحث في نص الفصل وحواشيه" aria-label="البحث في الفصل" autocomplete="off" enterkeyhint="search" spellcheck="false"></div>
+<div id="matches" hidden=""><p aria-live="polite" id="total"></p><div id="hits"></div></div>
+<nav class="booklinks" aria-label="تصفّح الكتاب"><a href="/">الرئيسية</a><a href="/introduction">المقدمة</a><a href="/contents#chapter-16">فهرس الكتاب</a><button type="button" data-dialog="album">معرض الصور</button><a href="/about">عن المؤلف</a><a href="/en/conclusion" lang="en" dir="ltr" hreflang="en">English</a></nav><nav id="list" aria-label="فهرس الفصل"><a class="toc-home" href="#cover"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-home"></use></svg>غلاف الفصل</a>
+<div class="item"><div class="tocrow"><a href="#contents-outline">مخطّط الخاتمة</a></div></div><div class="item"><div class="tocrow"><a href="#intro">عشر سنوات!</a></div></div><div class="item"><div class="tocrow"><a href="#symphony">سيمفونية لا نسمعها</a></div></div><div class="item"><div class="tocrow"><a href="#faith">بين الإيمان والعلم… تقارب عجيب</a></div></div><div class="item"><div class="tocrow"><a href="#pulse">نبض الكون وترانيمه</a></div></div><div class="item"><div class="tocrow"><a href="#signs">بين آيات القرآن ونظريات العلم</a></div></div><div class="item"><div class="tocrow"><a href="#journey">رحلة البحث والتحقق</a></div></div><div class="item"><div class="tocrow"><a href="#horizons">آفاق البحث والاستكشاف</a></div></div><div class="item"><div class="tocrow"><a href="#future">رؤية للمستقبل</a></div></div><div class="item"><div class="tocrow"><a href="#steps">الخطوات القادمة</a><button type="button" class="branch" aria-controls="subs-steps" aria-label="عناوين الخطوات القادمة" aria-expanded="false"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-down"></use></svg></button></div><div class="subs" id="subs-steps" hidden><a href="#p1091" class="level-h3">أوّلًا  ·  فيزياء الوعي</a><a href="#p1093" class="level-h3">ثانيًا  ·  علم الأعصاب الكمّي</a><a href="#p1098" class="level-h3">ثالثًا  ·  اللغة الكونيّة</a><a href="#p1100" class="level-h3">رابعًا  ·  التفسير العلمي للنصوص القرآنيّة</a><a href="#p1102" class="level-h3">خامسًا  ·  التطبيقات العمليّة للوعي الكوني</a></div></div><div class="item"><div class="tocrow"><a href="#human">الإنسان والكون الواعي</a></div></div><div class="item"><div class="tocrow"><a href="#return">العودة إلى الله</a></div></div><div class="item"><div class="tocrow"><a href="#conclusion">ختام الختام لهذه الترانيم</a></div></div><div class="item"><div class="tocrow"><a href="#notes">الحواشي والمصادر</a></div></div><div class="item"><div class="tocrow"><a href="#comments">دفتر التأمّلات</a></div></div></nav></dialog><dialog id="album" aria-labelledby="galleryTitle"><div class="modhead"><h2 id="galleryTitle">لوحتا الختام</h2><button data-close="" aria-label="إغلاق"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div><p class="gallery-label">من ليلة الشتاء إلى وداع القارئ</p><div id="panels"></div></dialog><dialog id="settings" aria-labelledby="settings-title"><div class="modhead"><h2 id="settings-title">ضبط القراءة</h2><button data-close="" aria-label="إغلاق"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div>
+<div class="pref"><span>حجم الخط</span><div class="sz"><button id="plus" aria-label="تكبير الخط"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-plus"></use></svg></button><output id="size" aria-live="polite">١٠٠٪</output><button id="minus" aria-label="تصغير الخط"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-minus"></use></svg></button></div></div>
+<div class="pref"><span>لون الصفحة</span><div class="colors"><button data-skin="paper">عاجي</button><button data-skin="day">أبيض</button><button data-skin="night">ليلي</button></div></div>
+<div class="pref"><span>خط المتن</span><div class="fonts"><button data-font="naskh">نسخ</button><button data-font="amiri">أميري</button></div></div>
+<div class="pref actions"><button id="print"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-print"></use></svg>طباعة الفصل</button><button id="reset">إعدادات البداية</button></div></dialog><dialog id="diary" aria-labelledby="journal-title"><div class="modhead"><h2 id="journal-title">دفتر التأمّل</h2><button data-close="" aria-label="إغلاق"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div><div class="journalbody"><p id="journal-hint">اكتب ما استوقفك في الفصل. يمكنك تنزيل ما كتبت في ملف نصّي.</p>
+<textarea aria-label="تأمّلاتي" placeholder="من تأمّلاتي في ترانيم الختام…" rows="9" id="memo"></textarea>
+<div class="actions"><button id="save" class="solid"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-download"></use></svg>تنزيل التأمّلات</button><span id="memostate" aria-live="polite"></span></div></div></dialog><dialog id="footnote" aria-labelledby="footnote-title"><div class="modhead"><h2 id="footnote-title">الحاشية</h2><button data-close="" aria-label="إغلاق"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div><div id="excerpt"></div><div class="actions"><button class="solid" data-close="">متابعة القراءة</button><a id="nlink" href="#notes">موضعها في الحواشي</a></div></dialog><dialog id="viewer" aria-label="عرض الصورة"><div class="viewtools"><button data-close="" aria-label="إغلاق الصورة"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg>إغلاق</button><strong id="picturePosition" aria-live="polite"></strong><button id="zoom"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-zoom"></use></svg><span>تكبير</span></button></div><div id="viewport"><img id="big" alt=""></div><div id="detail-caption" hidden=""></div><nav class="pictureNav" aria-label="التنقّل بين الصور"><button id="prevImage">السابقة</button><button id="allImages">كلّ الصور</button><button id="inBook">موضعها في الفصل</button><button id="nextImage">التالية</button></nav></dialog>
+<script src="/assets/conclusion/reader.js"></script><script src="/assets/reading-ar.js"></script>
+<script type="text/plain" id="font-licence">
+Noto Arabic fonts. Copyright 2010, 2012–2020 Google Inc. and 2015–2020 Google LLC. SIL Open Font License 1.1.
+PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting --
+ in part or in whole --
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
 
-        <div class="highlight-box highlight-blue">
-            <p>الآية الكريمة كانت أشبه بنافذة انفتحت في جدار مظلم، فانهمر منها ضوء لم أكن أتوقعه. دروب من المعرفة لم أعرف بوجودها، أبواب من التأمل ظننت أن العقل البشري عاجز عن اقتحامها. وها أنا أجد نفسي اليوم... أكتب خاتمة لرحلة ربما تكون أطول من عمر الكتاب نفسه.</p>
-        </div>
 
-        <h2>سيمفونية لا نسمعها</h2>
-        <p>أتراني أبالغ لو قلت إن الكون يعزف سيمفونية؟ سيمفونية غاية في الإتقان والإبداع، تكاد تخترق القلوب بعظمتها؟ المشكلة أننا - في زحمة حياتنا وضوضاء انشغالاتنا المحمومة - بالكاد نسمع همساً خافتاً منها. وكأننا نقف وسط مهرجان موسيقي عظيم وقد سددنا آذاننا بأصابعنا، فلا نسمع سوى صدى باهت من الألحان المتناغمة.</p>
 
-        <div class="highlight-box highlight-green">
-            <p><strong>هذا ما أردت فعله في هذا الكتاب:</strong> أن أجعلك تحس به وتفهمه... إزالة بعض الغشاوات، فتح النوافذ المغلقة في النفوس، جعلنا نتأمل - ولو للحظة - مشهداً بديعاً من تناغم الكون بكل مكوناته.</p>
-        </div>
+Amiri
+Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).
 
-        <p>ذات صباح باكر - والندى ما زال يتلألأ على الأوراق - وقفت في شرفة منزلي أتأمل قطرات الندى على بتلات زهرة صغيرة. خطر لي سؤال غريب: هل هذه القطرات البلورية واعية؟ هل تدرك جمال تكوينها؟ هل تتحسس عذوبة وجودها؟</p>
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org/
 
-        <p>سؤال قد يبدو سخيفاً للوهلة الأولى، لكنه ألحّ عليّ حتى صار هاجساً. دفعني للتنقيب في كتب الفيزياء الحديثة... وما وجدته هناك فاق توقعاتي!</p>
 
-        <div class="highlight-box highlight-purple">
-            <p><strong>الوعي - كما يبدو لي الآن، وبعد كل هذا البحث - ليس مجرد ظاهرة عارضة نشأت بالصدفة في خلايا دماغنا.</strong> الوعي هو جوهر الوجود ونسيجه الأساس. نعم! الكون ليس مادة صماء جوفاء. الكون كيان حي، واعٍ، حساس، مدرك. يتفاعل بذكاء مع محيطه، ويشهد في كل لحظة بوحدانية خالقه وعظمته.</p>
-        </div>
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
 
-        <div class="highlight-box highlight-amber">
-            <p>أردت من خلال هذا الكتاب أن أزيل الغشاوات... أن أفتح القلوب والأبصار على مشهد بديع. <strong>من الذرة الصغيرة إلى المجرة العظيمة، من الخلية الدقيقة إلى الكائن المعقد، من البحار الهادرة إلى الجبال الشامخة...</strong> كلها تشترك في ترتيل قصيدة الوجود. كلها تنبض بإيقاع واحد. متناغم. متكامل. يتجه بكليته نحو المبدع الخالق جلَّ وعلا.</p>
-        </div>
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
 
-        <h2>بين الإيمان والعلم... تقارب عجيب</h2>
-        <p>عجيب هذا التناغم بين ما يهمس به العلم اليوم وما صدح به القرآن منذ أربعة عشر قرناً! أتذكر مساء... كنت أجلس مع أحد زملائي تحت سماء مليئة بالنجوم. قال لي فجأة: "أتدري أن نظريات الفيزياء الحديثة تقترب شيئاً فشيئاً من التصور القرآني للكون؟". توقفت عن مراقبة النجوم ونظرت إليه... كان جاداً تماماً.</p>
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
 
-        <p>التحول في القرن العشرين كان جذرياً في الفيزياء. من النموذج الميكانيكي الذي ساد في عصر نيوتن، إلى النموذج الكمي الذي كشف ستار الغيب عن كون أكثر تعقيداً وغموضاً وروعة مما تصورنا. كون لا تحكمه الحتمية الصلبة، بل الاحتمالات والإمكانات المتعددة.</p>
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
 
-        <p>استيقظت ذات فجر على فكرة أدهشتني: ماذا لو كان الوعي البشري مجرد شظية صغيرة من وعي كوني أكبر؟ وعي يشمل كل الوجود؟ وماذا لو كان هذا الوعي هو المادة الأولية للكون، وليس العكس؟</p>
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
 
-        <p>يتجلى في الحجر الصلب الذي يبدو جامداً... وفي النبات الذي ينمو متجهاً نحو الشمس... وفي النملة الصغيرة التي تعرف طريقها إلى مستعمرتها... وفي النجم البعيد الذي يرسل إشعاعه عبر الفضاء السحيق. كلها تعبيرات مختلفة عن وعي واحد يسري في كل شيء. كلها تسبيحات متنوعة للخالق العظيم.</p>
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
 
-        <p>وكما تحدثنا في فصول الكتاب، فإن فيزياء الكم كشفت عن عالم مذهل من التشابك الكوني. جسيمات تظل مترابطة ومتفاعلة، حتى لو فصلت بينها ملايين السنين الضوئية! هذا يشير إلى أن الانفصال الذي نشعر به في عالمنا المادي مجرد وهم. الحقيقة العميقة للوجود هي الوحدة والترابط. كأن الكون كله كائن واحد متناغم، تتصل أجزاؤه بعضها ببعض في شبكة معقدة من العلاقات والتفاعلات.</p>
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
 
-        <p>ما أردت إثباته من خلال هذا الكتاب ليس فقط تناغم الكون وتسبيحه، بل أيضاً التناغم العميق بين الإيمان والعلم... بين الوحي والعقل... بين الدين والحداثة.</p>
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
 
-        <p>ساد في القرون الأخيرة اعتقاد خاطئ: أن العلم والدين متناقضان، وأن كل تقدم علمي انتصار للمادية على حساب الإيمان. اعتقاد خاطئ تماماً! العلم الحقيقي، كلما تعمق واتسع، أظهر لنا المزيد من آيات الإبداع في الخلق، والمزيد من دلائل القصد والتصميم في الكون.</p>
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
 
-        <p>أكبر دليل على ذلك ما شهده القرن العشرون من تحول جذري في الفيزياء. من النموذج الميكانيكي الصارم الذي ساد في عصر نيوتن، إلى النموذج الكمي الغامض الذي كشف لنا عن كون أكثر تعقيداً وغموضاً وروعة مما تصورنا. كون لا تحكمه الحتمية الصارمة، بل الاحتمالات والإمكانات. كون لا ينفصل فيه المراقب عن الظاهرة المرصودة، بل يؤثر فيها بمجرد مراقبته لها.</p>
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
 
-        <p>هذا التحول الكبير في النظرة العلمية للكون كشف لنا عن أبعاد جديدة في فهم الوعي ودوره في الوجود. بينما كان الوعي في النموذج المادي الكلاسيكي مجرد ظاهرة ثانوية تنتج عن تفاعلات كيميائية في الدماغ، أصبح في النموذج الكمي الجديد أكثر جوهرية وأساسية. بل إن بعض النظريات العلمية المعاصرة تذهب إلى أن الوعي ربما يكون هو النسيج الأساسي للوجود، وأن المادة نفسها ليست إلا تجلياً لهذا الوعي الكوني الشامل.</p>
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
 
-        <p>وهذا يتطابق تماماً مع الرؤية القرآنية التي تخبرنا أن الكون كله مسخر لله، يسبح بحمده، ويسير وفق إرادته ومشيئته. رؤية تضع الوعي والإرادة في قلب الوجود، وليس على هامشه.</p>
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
 
-        <h2>نبض الكون وترانيمه</h2>
-        <p>الكون في جوهره واعٍ ومدرك. يتنفس ويتحرك ويستمع ويستجيب. وربما أكثر مما نتصور. ذات مرة، في زيارة إلى متنزه طبيعي، جلست وحيداً تحت شجرة باسقة. أغمضت عيني، وحاولت أن أستمع بكل كياني. فجأة، شعرت بنبض غريب يسري في الهواء من حولي. وكأن الشجرة تتنفس، والأرض تهمس، والنسيم يحكي. شعور لا أستطيع وصفه، لكنه ملأني بيقين أن الكون الصامت ظاهرياً يعج في باطنه بحياة وحركة ووعي.</p>
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
 
-        <div class="quote">
-            حدثت زوجتي ذات مساء عن فكرة الوعي في كل شيء، فابتسمت ابتسامة... فيها شك وإعجاب في آن واحد.<br>
-            قالت: "أتظن أن الحجر يعي وجوده؟"<br>
-            تأملت سؤالها لحظات، ثم قلت: "أظن أن فيه شكلاً من أشكال الوعي لا نستطيع إدراكه بحواسنا المحدودة. أليس الحجر مكوناً من ذرات؟ وفي قلب كل ذرة عالم متحرك من الجسيمات دون الذرية التي تكشف فيزياء الكم عن سلوكها الغريب؟"
-        </div>
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
 
-        <p>إن أعمق ما استكشفناه في هذا الكتاب هو ذلك النبض الحي الذي يسري في عروق الكون، من أصغر ذرة إلى أكبر مجرة. نبض يحمل في طياته أسرار الخلق، وأسرار العلاقة بين الخالق والمخلوق، وأسرار الغاية من الوجود. اكتشفنا أن الكون، في أعماقه، واعٍ ومدرك. يستمع ويستجيب، يتفاعل ويتواصل. وهذا الوعي الكوني ليس منفصلاً عن وعينا البشري، بل متصل به، متضمن فيه. كأننا قطرات من بحر الوعي الإلهي اللامتناهي، ننفصل عنه لحظياً لنعود إليه في النهاية.</p>
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
 
-        <h2>بين آيات القرآن ونظريات العلم</h2>
-        <p>أكثر ما أدهشني في رحلتي البحثية هو التوافق المذهل بين ما يكشفه العلم الحديث وما أخبرنا به القرآن الكريم. فها هي فيزياء الكم تكشف عن عالم عجيب من التشابك الكوني، حيث تظل الجسيمات متصلة ومؤثرة في بعضها رغم المسافات الشاسعة، وكأنها تتخاطب بلغة خفية.</p>
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
 
-        <div class="quote">
-            كنت أحاور فيزيائياً ذات يوم حول "التشابك الكمي"، فسألته: "أليس غريباً أن تتفاعل جسيمات تفصل بينها عوالم وأكوان؟"<br>
-            أجابني بما لم أتوقع: "ما نكتشفه اليوم يجعلني أتساءل... ما إذا كان الكون كله جسماً واحداً متشابكاً، وأن الانفصال الظاهري بين مكوناته مجرد وهم؟"<br>
-            توقفت كثيراً عند إجابته هذه...
-        </div>
-
-        <p>استطعنا في هذا الكتاب أن نُظهر التوافق العميق والمدهش بين الرؤية القرآنية للكون وبين ما توصلت إليه النظريات العلمية الحديثة. كشفت فيزياء الكم عن عالم غريب من التشابك الكوني، حيث تتصل الجسيمات بعضها ببعض عبر مسافات شاسعة، وتتأثر ببعضها البعض بشكل فوري يتجاوز حدود الزمان والمكان، كأنها تنتمي لكينونة واحدة متكاملة.</p>
-
-        <p>وأظهرت الدراسات البيولوجية الحديثة أن الخلايا الحية تملك نوعاً من الذكاء والإدراك، تستطيع من خلاله أن تستشعر محيطها وتتفاعل معه. بل إن الخلايا تتواصل فيما بينها بلغة معقدة، وتعمل بتناغم وانسجام يشبه عمل الأوركسترا الموسيقية. وكشفت النظريات الكونية الحديثة عن كون متوازن بدقة مذهلة، كأنه مصمم خصيصاً لاستضافة الحياة والوعي.</p>
-
-        <p>كل هذه الاكتشافات والنظريات العلمية الحديثة تتقاطع بشكل عجيب مع رؤية القرآن الكريم للكون، ذلك الكتاب الذي يخبرنا أن الجمادات تسبح، وأن الأشجار تسجد، وأن الجبال تخشع، وأن الشمس والقمر والنجوم وكل ما في الكون يسير وفق نظام إلهي محكم، وينطق بوحدانية الخالق وعظمته.</p>
-
-        <h2>رحلة البحث والتحقق</h2>
-        <p>لم تكن رحلة تأليف هذا الكتاب سهلة أو يسيرة. أخذت مني سنوات من البحث والتنقيب. أذكر ليالي طويلة قضيتها أمام شاشة الحاسوب... أتصفح عشرات المواقع والأبحاث... أطالع ما وصل إليه الفيزيائيون في أحدث نظرياتهم... وأستوعب ما اكتشفه علماء الأحياء في سلوك الخلايا... وما استنبطه علماء الفلك من خصائص الكون وقوانينه.</p>
-
-        <p>كنت أنتقل بين المصادر المتعددة كالنحلة بين الأزهار، أرتشف رحيق المعرفة من هنا وهناك، وأحاول جاهداً أن أنسج من تلك المعلومات المتناثرة نسيجاً متكاملاً، يربط بين آيات القرآن ومعطيات العلم الحديث، بأمانة ودقة ودون تكلف.</p>
-
-        <p>كم مرة ألقيت بأوراقي جانباً، وقلت لنفسي: "هذا البحث أكبر مني"! لكن شوقي لاكتشاف المزيد عن هذا الكون العجيب وتسبيحه، كان يدفعني للمواصلة. لم أشأ أن أقدم للقارئ مجرد تأملات ذاتية أو انطباعات شخصية، بل أردت أن أقدم له صورة متكاملة، تستند إلى أسس علمية راسخة.</p>
-
-        <p>حرصت على الدقة في نقل الآراء والنظريات العلمية، وعلى الأمانة في نسبة الأقوال إلى أصحابها، وعلى الموضوعية في عرض وجهات النظر المختلفة. لم أسع إلى تطويع العلم لخدمة فكرة مسبقة، بل اتبعت المنهج العلمي في التفكير والاستقصاء، موقناً أن الحقيقة العلمية، إذا وصلنا إليها بنزاهة وتجرد، لا يمكن أن تتعارض مع الحقيقة الإيمانية، لأن مصدرهما واحد.</p>
-
-        <p>وفي الوقت نفسه، حرصت على أن أصيغ هذه المعلومات بأسلوب أدبي، يخاطب القلب كما يخاطب العقل، ويثير في النفس مشاعر الدهشة والإعجاب أمام عظمة الخلق وروعة الإبداع الإلهي. العلم الحقيقي لا يقتل الشعر والإحساس بالجمال، بل يزيده عمقاً ورسوخاً، ويفتح أمامه آفاقاً أوسع وأرحب.</p>
-
-        <h2>آفاق البحث والاستكشاف</h2>
-        <p>رغم ما استعرضته في هذا الكتاب من أفكار ونظريات ومفاهيم، أدرك أن الرحلة لا تزال في بدايتها، وأن الطريق لا يزال طويلاً مليئاً بالاكتشافات. ثمة أسئلة تلح على ذهني: كيف يمكن للوعي البشري أن يتفاعل مع الوعي الكوني الأوسع؟ هل يمكن للإنسان أن يطور قدراته الإدراكية ليستشعر ويسمع تسبيح الكائنات من حوله؟</p>
-        
-        <p>حين كنت على متن طائرة ذات يوم، وهي تخترق طبقات السحاب، نظرت من النافذة متأملاً ذلك البحر الأبيض من الغيوم، وتساءلت: "هل لهذه الغيوم وعي خاص بها؟ هل تشعر بلمسات الطائرة وهي تشق طريقها عبرها؟" سؤال قد يبدو ساذجاً أو شاعرياً، لكن نظريات الوعي الشامل تجعله سؤالاً علمياً صارماً يستحق البحث.</p>
-        
-        <p>هذه الأسئلة وغيرها تفتح الباب أمام أجيال قادمة من الباحثين والعلماء والمفكرين، ليواصلوا رحلة الاستكشاف والاكتشاف. وأملي أن يكون هذا الكتاب شعلة تضيء لهم بعض الطريق، وتلهمهم لمواصلة البحث والاستقصاء.</p>
-
-        <h2>رؤية للمستقبل</h2>
-        <p>وقفت ذات مساء على شاطئ البحر... أتأمل الأمواج وهي تتلاطم، والنجوم وهي تتلألأ في صفحة السماء الصافية... وتساءلت: "ما الذي ينتظر البشرية في المستقبل؟ كيف ستتطور علاقة الإنسان بالكون الواعي في العقود والقرون القادمة؟"</p>
-
-        <p>أرى أمامي مفترق طرق حاسم: إما أن تستمر البشرية في طريق الانفصال والاغتراب، معتبرة نفسها سيدة الطبيعة ومالكة الكون، ومصعدة من حربها الهوجاء على البيئة والمحيط الحيوي. وإما أن تختار طريق الانسجام والتناغم، مدركة أنها جزء من كل أكبر، وأن سعادتها وبقاءها مرتبطان ارتباطاً وثيقاً بسلامة الكون كله.</p>
-
-        <p>لاحظت في السنوات الأخيرة بوادر أمل في اختيار الطريق الثاني. صحوة معرفية وروحية تنمو في ثنايا المجتمعات العالمية، وإدراك متزايد بأهمية الحفاظ على البيئة، والعيش بانسجام مع الطبيعة. أكبر مؤشر على هذه الصحوة هو التقارب المتزايد بين العلم والروحانية، بين الفيزياء والميتافيزيقيا. أرى أن هذا التقارب سيتعمق ويتسع في المستقبل، وسيؤدي إلى فهم أعمق وأشمل للكون الواعي وعلاقته بالإنسان.</p>
-
-        <h2>الخطوات القادمة</h2>
-        <p>هناك العديد من المجالات البحثية الواعدة التي يمكن أن تتطور في المستقبل، وتسهم في تعميق فهمنا للوعي الكوني وترانيمه:</p>
-
-        <div class="list-section">
-            <div class="list-item">
-                <span class="list-title">أولاً: فيزياء الوعي</span>
-                تطوير نظريات علمية أكثر دقة وشمولية لفهم العلاقة بين الوعي والمادة، والدور الذي يلعبه الوعي في تشكيل الواقع المادي.
-            </div>
-            <div class="list-item">
-                <span class="list-title">ثانياً: علم الأعصاب الكمي</span>
-                استكشاف الظواهر الكمية في الدماغ البشري، وكيف تسهم في تشكيل الوعي والإدراك. بحث رائع... لكن معقد جداً!
-            </div>
-            <div class="list-item">
-                <span class="list-title">ثالثاً: اللغة الكونية</span>
-                فك شفرة اللغة التي يتواصل بها الكون، واكتشاف أنماط التواصل بين مختلف مستويات الوجود. هل للذرات لغة؟ هل للنجوم حديث؟ أسئلة تبدو خيالية، لكنها قد تكون مفتاح المستقبل.
-            </div>
-            <div class="list-item">
-                <span class="list-title">رابعاً: التفسير العلمي للنصوص القرآنية</span>
-                إعادة قراءة النصوص الدينية في ضوء اكتشافات الفيزياء الكمية والوعي، لاستخراج معانٍ أعمق وأشمل. مجال خصب جداً للبحث!
-            </div>
-            <div class="list-item">
-                <span class="list-title">خامساً: التطبيقات العملية للوعي الكوني</span>
-                تطوير تقنيات وممارسات تمكن الإنسان من الاستفادة من الوعي الكوني في حياته اليومية، وتحقيق انسجام أكبر مع الكون وقوانينه.
-            </div>
-        </div>
-
-        <h2>الإنسان والكون الواعي</h2>
-        <p>وفي صميم هذه الرؤية، ما موقع الإنسان؟ أوضحت في ثنايا الكتاب أن الإنسان يحتل مكانة خاصة في منظومة الوعي الكوني. ليس لتفوقه على سائر المخلوقات، بل لأنه يمتلك قدرة فريدة على الاختيار الواعي والإرادة الحرة. بينما تسبح جميع المخلوقات بحمد الله بفطرتها وطبيعتها الملهمة، يملك الإنسان وحده حرية الانضمام إلى هذه السيمفونية الكونية أو الشذوذ عنها.</p>
-
-        <p>أتأمل كثيراً في معنى أن الإنسان "خليفة الله في الأرض"... وأرى أن هذا المعنى أعمق بكثير مما هو شائع. الخليفة هو من يحمل أمانة من استخلفه، ويعمل وفق إرادته ومشيئته. وإذا كان الكون كله يسبح بحمد الله، فإن الإنسان مطالب بأن يكون قائداً لهذه السيمفونية، مدركاً لتناغمها، مساهماً في انسجامها، لا مخرباً لنظامها ومعطلاً لتناغمها.</p>
-
-        <p>لكن الإنسان في غفلته وانغماسه في الماديات، كثيراً ما ينسى هذه الأمانة، ويستخدم قدراته في الإفساد بدل الإصلاح. لعل هذه الغفلة سبب الأزمات البيئية والاجتماعية والروحية التي يعاني منها العالم اليوم. الشفاء من هذا الاغتراب يكمن في استعادة الإنسان لوعيه الكوني، وإدراكه أنه ليس منفصلاً عن الكون، بل هو جزء منه.</p>
-
-        <p>ومن هنا تكتمل دائرة الوجود، عائدة إلى نقطة البداية: الله سبحانه وتعالى، الخالق الواحد الأحد، مصدر كل وعي، ومبدأ كل وجود. كما بدأنا منه، فإليه نعود. وكما انبثق الكون من إرادته ووعيه، فإليه يرجع في نهاية المطاف.</p>
-        
-        <p>هذه الحقيقة العظمى يؤكدها القرآن الكريم في آيات عديدة، منها قوله تعالى: ﴿هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ﴾.</p>
-
-        <p>أذكر موقفاً غريباً حصل معي في ليلة شتاء باردة. خرجت أمشي وحيداً في حديقة قريبة من منزلي... كان الصمت مطبقاً والسكون مهيمناً. وقفت محدقاً في السماء الصافية، وفجأة، انتابني شعور غريب بالفناء. شعور بأنني لست سوى تموج عابر في محيط الوجود الأزلي. كان شعوراً مربكاً ومقلقاً في البداية، ثم تحول تدريجياً إلى إحساس عميق بالسكينة والطمأنينة. وكأنني أدركت للحظة أنني لست منفصلاً عن هذا الكل، بل أنا جزء منه، وأنه ليس هناك ما يدعو للخوف من "الفناء"، لأنه في الحقيقة "عودة" و"اتصال".</p>
-
-        <p>لعل أعظم غاية للإنسان، وأسمى مقصد له في هذه الحياة، هو أن يدرك هذه الحقيقة بكل كيانه: أنه من الله، وإلى الله، وبالله. وأن يعيش حياته كلها في ضوء هذه الحقيقة، فيكون عبداً حقاً لله، وخليفته حقاً في الأرض. هذه العبودية الحقة هي تحرر حقيقي من عبودية الأهواء والشهوات، وانعتاق للروح من قيود المادة.</p>
-
-        <p>وبهذا الإدراك، وبهذا الانتماء، وبهذا الانسجام، يحقق الإنسان سعادته الحقيقية وكماله المنشود. فيكون إنساناً كاملاً، مستخلفاً في الأرض كما أراد الله له، مسبحاً بحمد ربه كما تسبح السماوات والأرض ومن فيهن.</p>
-
-        <h2>ختام الختام لهذه الترانيم</h2>
-        <p>وهكذا، أصل إلى ختام هذه الرحلة المعرفية... رحلة استكشاف ترانيم الكون وتسابيحه. رحلة بدأت كومضة فكر وانتهت ككتاب. لا أدعي أنني بلغت الغاية أو أدركت النهاية، فالموضوع أعمق وأوسع من أن يحيط به كتاب أو يستوعبه عقل. لكنني حاولت أن أقدم رؤية متكاملة تجمع بين أصالة الوحي وحداثة العلم.</p>
-
-        <p>أرجو أن أكون نجحت في نقل بعض نغمات هذه المعزوفة الكونية إلى قلبك وعقلك، أيها القارئ العزيز. فإن كان لهذا الكتاب من فضل، فهو أنه قد يجعلك تنصت، ولو للحظة، إلى ترانيم الكون من حولك، وتدرك أنك لست غريباً في هذا الوجود، بل أنت جزء أصيل منه، تنتمي إليه، وينتمي إليك.</p>
-
-        <p>وإذا كان ثمة رسالة أخيرة أود أن أتركها معك، فهي: استمع إلى ترانيم الكون من حولك، وأنصت إلى صوت الخالق في أعماق قلبك، وانضم بوعي وإرادة إلى سيمفونية التسبيح الكوني. الكون كله يسبح بحمد ربه، فلتكن نغمتك الخاصة في هذه السيمفونية العظيمة.</p>
-
-        <div class="conclusion">
-            <p><strong>وفي نهاية المطاف، أود أن أختم هذه الرحلة بكلمة شكر وامتنان:</strong></p>
-            <p>الشكر أولاً وأخيراً لله، الذي ألهمني هذه الفكرة، وأعانني على تحويلها إلى كتاب. فلولا توفيقه وفضله، ما كنت لأتمكن من إنجاز هذا العمل.</p>
-            <p>والشكر موصول لكل من ساهم في إخراج هذا الكتاب إلى النور، من باحثين وعلماء ومفكرين، استنرت بأفكارهم، واستفدت من جهودهم.</p>
-            <p>والشكر لك، أيها القارئ الكريم، الذي منحتني من وقتك وانتباهك، وشاركتني هذه الرحلة الفكرية المثيرة.</p>
-            <p>وإلى لقاء قريب، في رحلات معرفية أخرى، وآفاق فكرية جديدة، نستكشف فيها معاً المزيد من أسرار الوجود، ونتأمل فيها المزيد من آيات الخالق في الآفاق وفي الأنفس.</p>
-            <p>ما أجمل أن نكون جزءاً من هذه الملحمة الكونية العظيمة، وما أروع أن ننضم إلى جوقة المسبحين في موكب الوجود الخالد!</p>
-        </div>
-
-        <div class="verse-container" style="background-color: #fff8f0; border-color: #f39c12;">
-            <div class="verse-text">﴿تُسَبِّحُ لَهُ السَّمَاوَاتُ السَّبْعُ وَالْأَرْضُ وَمَن فِيهِنَّ ۚ وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ، وَلَٰكِن لَّا تَفْقَهُونَ تَسْبِيحَهُمْ ۗ إِنَّهُ كَانَ حَلِيمًا غَفُورًا﴾</div>
-            <div class="verse-ref">[الإسراء: 44]</div>
-        </div>
-
-        <div class="final-prayer">
-            اللهم اجعل هذا العمل خالصاً لوجهك الكريم، واجعله سبباً في اهتداء قلوب، وتنوير عقول، وتزكية نفوس.<br>
-            وآخر دعوانا أن الحمد لله رب العالمين.
-        </div>
-
-        <!-- أزرار التنقل في النهاية -->
-        <div class="button-container">
-            <a href="index.html" class="home-button">🏠 العودة للصفحة الرئيسية</a>
-            <a href="contents.html" class="home-button contents-button">📚 جدول المحتويات</a>
-            
-    <!-- قسم التعليقات الموحد -->
-    <div style="max-width: 900px; margin: 60px auto; padding: 30px; background: linear-gradient(135deg, rgba(139, 69, 255, 0.1), rgba(59, 130, 246, 0.1)); border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); direction: rtl;">
-        <h3 style="text-align: center; color: #8b45ff; font-size: 28px; margin-bottom: 20px; font-family: 'Amiri', serif;">
-            💬 شاركنا رأيك
-        </h3>
-        <textarea id="commentBox" placeholder="اكتب تعليقك هنا..." style="width: 100%; min-height: 150px; padding: 15px; border: 2px solid #8b45ff; border-radius: 12px; font-size: 16px; font-family: 'Tajawal', sans-serif; resize: vertical; direction: rtl; transition: all 0.3s;" onfocus="this.style.borderColor='#3b82f6'; this.style.boxShadow='0 0 15px rgba(139, 69, 255, 0.3)';" onblur="this.style.borderColor='#8b45ff'; this.style.boxShadow='none';"></textarea>
-        <button onclick="submitComment()" style="display: block; margin: 20px auto 0; padding: 12px 40px; background: linear-gradient(135deg, #8b45ff, #3b82f6); color: white; border: none; border-radius: 25px; font-size: 18px; font-weight: bold; cursor: pointer; transition: all 0.3s; font-family: 'Tajawal', sans-serif;" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 10px 25px rgba(139, 69, 255, 0.4)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
-            ✉️ أرسل تعليقك
-        </button>
-        <div id="commentStatus" style="margin-top: 15px; text-align: center; font-size: 16px; font-family: 'Tajawal', sans-serif;"></div>
-    </div>
-
-    <script>
-    function submitComment() {
-        const commentBox = document.getElementById('commentBox');
-        const statusDiv = document.getElementById('commentStatus');
-        const comment = commentBox.value.trim();
-        
-        if (comment === '') {
-            statusDiv.innerHTML = '<span style="color: #ef4444;">⚠️ الرجاء كتابة تعليق قبل الإرسال</span>';
-            setTimeout(() => { statusDiv.innerHTML = ''; }, 3000);
-            return;
-        }
-        
-        statusDiv.innerHTML = '<span style="color: #10b981;">✅ شكراً لك! تم استلام تعليقك بنجاح</span>';
-        commentBox.value = '';
-        
-        setTimeout(() => { statusDiv.innerHTML = ''; }, 4000);
-    }
-    </script>
-
-<a href="chapter15.html" class="home-button" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">📖 الفصل السابق</a>
-        </div>
-    </div>
-
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b5b2bec79dad64b',t:'MTc2NzAzMDk2MA=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
-</html>
+</script>
+</body></html>

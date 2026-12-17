@@ -85,7 +85,7 @@
     let total=0;
     list.forEach(it=>{
       let n=0;
-      const titleMatch=term && (numeric ? (it.i===Number(numeric[1])&&it.i>0&&it.i<=15) : matches(normalize(it.heading),terms));
+      const titleMatch=term && (numeric ? (it.i===Number(numeric[1])&&it.i>0&&it.i<list.length) : matches(normalize(it.heading),terms));
       if(titleMatch) total++;
       mark(it.label,titleMatch&&!numeric?terms:[]);
       mark(it.topic,titleMatch&&!numeric?terms:[]);

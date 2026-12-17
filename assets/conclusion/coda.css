@@ -1,0 +1,103 @@
+/* ترانيم الختام */
+.starlight{display:block;width:144px;margin:0 auto .32em;max-width:85%;color:var(--accent-star)}
+#cover .starlight{width:clamp(168px,17vw,224px);margin:0 auto .55em}
+#main #cover .title-art .art{aspect-ratio:2/3;border-radius:20% 20% 2.5% 2.5% / 10% 10% 1.67% 1.67%}
+#main #cover .title-art .art img{width:100%;height:100%;object-fit:contain;object-position:center}
+#cover .titlecopy h1 span+span{font-size:.54em;line-height:1.55}
+#cover .titlecopy .byline{margin:.75em auto 0}
+#main .movement{position:relative}
+#main #intro .copy p.opening-line{font:400 1.82em/1.49 var(--display);text-align:center;text-indent:0;color:var(--inkgold);margin:.35em auto .4em;break-after:avoid}
+#main .part.is-simple .illustitle h2{margin:auto;line-height:1.54;text-wrap:balance}
+#main #conclusion .part .landscape .art{border-radius:1em .2em;aspect-ratio:2/1}
+#main #conclusion .part .landscape img{object-fit:contain;aspect-ratio:2/1;width:100%;height:auto}
+#main #conclusion .copy p.prayer,#main #conclusion .copy p.farewell{font-family:var(--book);color:var(--deep);text-align:center;text-indent:0;text-wrap:balance;break-inside:avoid}
+#main #conclusion .copy p.prayer{margin:1.25em auto 0;padding:.82em 1em .36em;background:var(--memo-paper);border-radius:.7em .7em 0 0;border-top:1px solid var(--frame);break-after:avoid}
+#main #conclusion .copy p.farewell{margin:0 auto;padding:.28em .62em .69em;background:var(--memo-paper);border-radius:0 0 .58em .58em;border-bottom:1px solid var(--frame);font-family:var(--display);font-size:1.24em;color:var(--inkgold);line-height:1.7;break-after:avoid}
+#main .fin{margin:1em auto 1.8em;break-before:avoid}
+#main .fin .starlight{width:190px}
+#album #panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:22px;align-items:start;padding:1em 1.3em 1.4em}
+#album #panels .thumb:first-child img{aspect-ratio:2/3}
+#album #panels .thumb img{object-fit:contain}
+#album #panels .thumb{padding:0}
+#album #panels .thumb small{font-size:.82rem}
+#album #panels .thumb span{margin-bottom:0}
+#contents-outline .olink .txt{flex:1}
+#main #contents-outline .olink{display:flex;align-items:center;text-align:start;padding-inline:.3em}
+#comments .write-end{text-align:center;padding:0 1em 1.8em}
+#comments .write-end button{font:500 1.1rem/1.6 var(--ui);background:var(--deep);color:var(--paper);border-radius:3em;border:1px solid transparent;padding:.58em 2em;cursor:pointer}
+#comments .write-end button:focus-visible{outline:2px solid var(--frame);outline-offset:3px}
+#comments .write-end p{color:var(--deep);font:400 1.2rem/1.7 var(--book);margin:.9em auto 0}
+@media screen{
+ :root:not([data-skin=night]){--deep:#143b51;--inkgold:#88541d;--verdigris:#11635f;--frame:#ba9051;--memo-paper:#fff6e6}
+ :root[data-skin=paper] body{background-image:radial-gradient(ellipse at 74% 40%,#fff5dc88,transparent 58%),radial-gradient(ellipse at 14% 20%,#c9e6ef73,transparent 58%);background-attachment:fixed}
+ #main #cover.bookhead{max-width:1080px;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:0 2.4%;padding:clamp(32px,5.1vh,62px) 0}
+ #main #cover .title-art{width:min(94%,49vh,438px);margin:auto}
+ #main #cover .titlecopy h1{font-size:clamp(52px,min(6.6vw,10.6vh),89px);line-height:1.46}
+ #main #cover .titlecopy .partno{margin-bottom:.53em}
+ #main .part.is-simple .illustitle h2{font-size:clamp(32px,3.55vw,47px)}
+ #main .part .starlight{width:clamp(112px,12vw,160px);margin:0 auto .38em}
+ #main #intro .copy{margin-block-start:1.5em}
+ #main #conclusion .part .starlight{width:clamp(150px,17vw,215px)}
+ #main #cover .title-art .art:hover img{transform:none}
+ #main #cover .title-art .art{box-shadow:0 25px 48px -29px #08283ebe,0 0 0 4px var(--paper);outline:1px solid var(--frame);outline-offset:6px}
+ #main #cover .title-art .art:focus-visible{outline:3px solid var(--verdigris)}
+ @media(max-width:940px){
+  #main #cover .titlecopy h1{font-size:clamp(50px,7vw,65px)}
+  #main #cover .title-art{width:min(91%,46vh)}
+ }
+ @media(max-width:710px){
+  #main #cover.bookhead{padding:17px 0 9px;width:100%;gap:0}
+  #main #cover .starlight{width:clamp(110px,29vw,140px);margin:0 auto .25em}
+  #main #cover .titlecopy h1{font-size:clamp(42px,12vw,62px);line-height:1.35}
+  #main #cover .titlecopy .partno{margin-bottom:.25em}
+  #main #cover .titlecopy .byline{font-size:clamp(18px,4.7vw,22px);margin:.2em auto .94em}
+  #main #cover .title-art{width:min(75%,max(210px,35svh),380px);margin:3px auto 9px}
+  #main #cover .title-art .art{outline-offset:4px}
+  #main #cover .welcome .openings{margin-top:13px}
+  #main .part.is-simple .illustitle h2{font-size:clamp(27px,7.36vw,36px)}
+  #main .part .starlight{margin-bottom:.25em}
+  #main #contents-outline .olink{padding-inline:0}
+  #album #panels{grid-template-columns:minmax(0,1fr);padding:.55em .9em 1em;justify-items:center;gap:15px}
+  #album #panels .thumb:first-child{width:min(59%,26svh,227px)}
+  #album #panels .thumb small{margin-top:.31em}
+ }
+}
+@media print{
+ #main #cover.bookhead{padding:0;margin:0 auto;break-after:page}
+ #main #cover .title-art{width:95mm;max-width:100%;margin:7mm auto 0}
+ #main #cover .title-art .art{width:100%;height:auto}
+ #main #cover .title-art .art img{height:auto;max-height:none}
+ #main #cover .titlecopy .starlight{width:43mm;margin:0 auto 1mm}
+ #main #cover h1{font-size:34pt;line-height:1.28;margin:0}
+ #main #cover .byline{margin-top:2mm}
+ #main .movement:not(#intro):not(#conclusion),#main .movement:not(#intro):not(#conclusion) .part{break-before:auto;page-break-before:auto}
+ #main .part.is-simple{break-after:avoid;break-inside:avoid;page-break-after:avoid;margin:4mm auto 2mm}
+ #main .part .starlight,#main .fin .starlight{width:27mm;margin-bottom:1mm}
+ #main .part.is-simple .illustitle h2{font-size:20pt;line-height:1.38}
+ #main .print-nav a{line-height:1.5;padding:.075in .025in}
+ #main #conclusion .part .landscape{width:132mm;margin:4mm auto}
+ #main #conclusion .copy p.prayer{margin-top:.32em;padding:.35em}
+ #main #conclusion .copy p.farewell{padding:.32em}
+ .tc-ending{display:none!important}
+}
+.tc-ending .tc-pager a[href="/introduction"]{flex-direction:row-reverse;text-align:left;background:var(--tc-tint)}
+.tc-ending .tc-pager a[href="/introduction"] .tc-page-arrow{background:var(--tc-btn);color:white}
+.tc-ending .tc-pager a[href="/introduction"] svg{transform:rotate(180deg)}
+@media screen and (max-width:710px){
+ #main #cover .title-art{width:min(75%,max(200px,32svh),370px)}
+ #main #cover .titlecopy .byline{margin-bottom:.8em}
+}
+@media print{
+ @page{
+  @top-right{content:"ترانيم الكون    ·    الفصل السادس عشر";font:400 10pt TN;color:#915e28}
+  @top-left{content:"ترانيم الختام لسيمفونية الوجود الواعي";font:400 10pt TN;color:#285051}
+ }
+ @page:first{@top-right{content:none}@top-left{content:none}@bottom-center{content:none}}
+ #main .print-nav a{line-height:1.55;font-size:15pt;padding:2.55mm .55mm}
+ #main .print-nav p{margin-bottom:6mm}
+ #main .print-nav .starlight{width:37mm;margin:6mm auto 0}
+ #main .copy h3{break-after:avoid;break-inside:avoid}
+ #main .copy p.prayer,#main .copy p.farewell{background:#fffaee}
+ #main .copy p.prayer{border-top:1px solid #bc924f}
+ #main .copy p.farewell{border-bottom:1px solid #bc924f}
+}
