@@ -1,0 +1,125 @@
+/* The Arabic index supplies the grid, illustrations, controls and print styles. */
+@font-face{font-family:Blessing;src:url(../../ch1/fonts/naskh.woff2) format("woff2");unicode-range:U+FDFA;font-display:swap;size-adjust:126%}
+:root{--book:'Book Lora',Blessing,Georgia,serif}
+.copy{margin-inline-start:auto}
+.copy h1{font:400 clamp(2.5rem,3.76vw,4.05rem)/1.19 'Book Playfair',Georgia,serif;letter-spacing:-.027em;gap:clamp(10px,1.2vw,18px);padding:.08em 0 .22em;text-wrap:balance}
+.orn:first-child{transform:rotate(180deg)}
+.orn:last-child{transform:none}
+.orn::before{width:clamp(20px,3.25vw,60px)}
+.copy p{font-size:clamp(1.17rem,1.45vw,1.56rem);line-height:1.5;margin:3px auto 0;max-width:30em}
+.find input,.label,.read-link,.picker select{font-family:var(--sans)}
+#clear{margin:0 -9px 0 0}
+.tools #print+a{padding-inline:0 19px}
+#actions h2{font-size:clamp(1.6rem,2.05vw,2.18rem);letter-spacing:-.022em}
+.entry .tc-paint{border-radius:16px 0 0 16px}
+.fold[open] .tc-paint{border-bottom-left-radius:0}
+.text{margin-inline-end:177px;min-width:0}
+.label:after{background:linear-gradient(90deg,#c69c58,transparent)}
+.topic{font-size:clamp(1.38rem,1.76vw,1.85rem);line-height:1.37;letter-spacing:-.014em;hyphens:manual;overflow-wrap:anywhere}
+.line,.line.map summary{font:400 clamp(1.19rem,1.48vw,1.42rem)/1.57 var(--book)}
+.line.map summary{font-weight:700;justify-content:flex-start;color:#0b554f}
+.line.minor{font-size:clamp(1.125rem,1.39vw,1.34rem)}
+.line .go,.map .list,.picker .jump{transform:scaleX(-1)}
+.line .caption,.map ol a{overflow-wrap:anywhere;text-wrap:pretty}
+.line>a:before{margin-top:.57em}
+.minor>a:before{margin-top:.76em}
+.map li a{font-weight:400}
+#edition{width:min(475px,92%);padding:23px 26px 25px;max-height:90dvh;box-shadow:0 10px 70px #02152233}
+#edition form{color:var(--ochre);font-size:1rem;font-weight:700}
+#edition h2{color:var(--teal);font:700 1.35rem/1.43 var(--book);text-wrap:pretty;margin-block:6px 12px}
+#edition p{font-size:1.04rem;line-height:1.55}
+#edition button{font-size:1.7rem;color:var(--ink)}
+#edition a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:49px;padding:8px 12px;border-radius:10px;margin-top:12px;font-weight:700;color:var(--teal);background:white;border:1px solid #b1c7bb}
+#edition a:first-of-type{color:white;background:var(--teal);border-color:var(--teal);margin-top:21px}
+#edition a:hover{box-shadow:0 0 0 2px #cfa668}
+@media(min-width:961px) and (max-width:1250px){.bar nav,.base nav{gap:18px}.bar{gap:11px}.bar nav a{font-size:15px}.bar .tools{gap:12px}}
+@media(max-width:1130px){
+ .text{margin-inline-end:164px}.tools #print+a{padding-inline-end:12px}
+ .copy h1{font-size:clamp(2.35rem,4vw,2.84rem)}
+ .bar .tools{gap:8px}
+}
+@media(max-width:940px){
+ .copy h1{font-size:4.28vw}.copy p{font-size:1.12rem}
+ .text{margin-inline-end:151px}.topic{font-size:1.32rem}
+ #actions{gap:11px}#actions h2{font-size:1.52rem}
+}
+@media(max-width:760px){
+ .copy h1{font-size:4.4vw;gap:9px}.copy p{font-size:1.065rem;max-width:22em}
+ .orn::before{width:19px}
+ .find input{font-size:1rem}
+ .text{margin:0}.topic{font-size:1.26rem}
+ #actions h2{font-size:1.33rem}
+ .label{font-size:.9rem}
+ .entry .tc-paint{border-radius:13px 0 0 13px}
+ .line,.line.map summary{font-size:1.14rem}
+ .line.minor{font-size:1.075rem}
+ .map li a{padding-inline-start:1em}
+}
+@media(min-width:591px) and (max-width:700px){
+ .picker{padding:0;min-width:42px;justify-content:center}
+ .picker span,.picker .down{display:none}
+}
+@media(max-width:590px){
+ .copy h1,.copy p{width:79%;margin-inline:auto 0}
+ .copy h1{font-size:clamp(1.6rem,6.55vw,2.32rem);gap:6px;padding-bottom:.3em}
+ .copy p{font-size:clamp(.975rem,4.1vw,1.18rem);line-height:1.45;padding-inline:2px;max-width:none}
+ .orn::before{width:13px}.orn{gap:3px}
+ .banner::before{background:linear-gradient(270deg,#010e25c4,#07162788 53%,transparent 94%),linear-gradient(0deg,#010e22bc,transparent 55%)}
+ .find{gap:8px;padding-inline:11px}
+ .text{padding-bottom:46px}.label{font-size:.813rem;line-height:1.5}
+ .topic{font-size:clamp(1.08rem,4.55vw,1.25rem);line-height:1.35;margin-top:4px}
+ #actions{gap:6px}#actions h2{font-size:1.23rem}
+ #actions .options{gap:4px}
+ .line,.line.map summary{font-size:1.095rem;line-height:1.51}
+ .line.minor{font-size:1.04rem;line-height:1.55}
+ .base>.wrap.contact{flex-wrap:wrap;gap:3px 15px}
+ #finder{width:36px;height:36px}#finder .icon{width:18px}
+ #actions .rule{min-width:0}
+ .read-link{font-size:.84rem;gap:5px}
+ .entry .read-link{margin-inline-end:2px}
+ .label:after{max-width:12%;flex-shrink:1}
+ .fold .topline{min-width:0}.opener{grid-template-columns:var(--photo) minmax(0,1fr) var(--toggle)}
+}
+@media(max-width:440px){
+ #actions .options{gap:0}
+ #actions h2{font-size:1.13rem}
+ #actions:has(#finder:not([hidden])) h2{font-size:1.09rem}
+ #actions:has(#finder:not([hidden])) #all .icon{display:none}
+ .copy h1,.copy p{width:83%}
+ .copy h1{font-size:6.85vw}
+ .orn::before{width:10px}
+ .picker{min-width:37px}#all,#reset{padding-inline:8px;font-size:.82rem}
+}
+@media(max-width:365px){
+ .copy h1,.copy p{width:88%}.copy h1{font-size:7.1vw}
+ #actions,#actions:has(#finder:not([hidden])){gap:3px}
+ #actions h2,#actions:has(#finder:not([hidden])) h2{font-size:1.025rem}
+ #actions #all .icon{display:none}
+ .read-link{font-size:.79rem}
+ .tools #print+a{padding-inline-end:4px}
+ #edition{padding:14px 18px 18px}
+}
+@media(max-width:330px){
+ .tools #print+a{padding:0;border:0}.tools #print+a svg{display:none}
+ #actions h2 .star{display:none}
+ #actions .picker{min-width:32px}
+ .read-link .openbook{width:15px;height:15px}
+}
+@media print{
+ .banner .copy,.banner .copy h1,.banner .copy p{color:#111;width:100%;max-width:none;text-shadow:none}
+ .banner .copy h1{font-size:27pt}.banner .copy p{font-size:13pt}
+ .entry .text{margin:0;padding:8pt 0 0}.entry .topic{font-size:16pt}
+ .entry .label,.entry .line,.entry .map summary{font-size:12pt}.entry .line.minor{font-size:11pt}
+ .entry .map ol{display:block!important}.entry .map ol a{font-size:11pt;min-height:0;padding-block:0}
+ .entry .minor a{padding:0 0 0 12pt}.entry .map{break-inside:auto}
+ .entry .map li{break-inside:avoid}
+ #edition,.entry .map .down{display:none!important}
+}
+@media screen and (min-width:871px) and (max-width:1000px){
+ .masthead .wrap{width:95%;gap:9px}
+ .masthead .bar nav{gap:clamp(10px,1.55vw,15px)}
+ .masthead #nav a{font-size:.91rem}
+ .masthead .tools{gap:5px}
+ .masthead #print+a{padding-inline-end:7px;gap:6px}
+ .bar .brand img{width:91px}
+}
