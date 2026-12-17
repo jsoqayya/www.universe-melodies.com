@@ -1,0 +1,171 @@
+/* English edition. Retain the homepage grids, illustration, palette and breakpoints. */
+@font-face{font-family:'Book Lora';src:url(lora.woff) format('woff');font-display:swap}
+@font-face{font-family:'Book Lora';src:url(lora-bold.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:'Book DM';src:url(dm-sans.woff) format('woff');font-display:swap}
+@font-face{font-family:'Book DM';src:url(dm-sans-bold.woff) format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:'Book Playfair';src:url(playfair-display.woff) format('woff');font-display:swap}
+@font-face{font-family:'Book Playfair';src:url(playfair-display-italic.woff) format('woff');font-style:italic;font-display:swap}
+:root{--book:'Book Lora',Georgia,serif;--sans:'Book DM',Arial,sans-serif}
+body,.number,#cover-open span{font-family:var(--sans)}
+[lang=ar]{font-family:book,'Noto Naskh Arabic',serif}
+.tools a[lang=ar],.base nav a[lang=ar]{font-family:book,serif;font-size:1.22rem;line-height:1.45}
+#share:not([hidden])+a{padding-inline:0 21px}
+.skip{right:auto;left:5%}
+.hero-copy{margin-inline:0 3%;justify-self:end}
+.hero h1{font:400 clamp(5.3rem,6.6vw,7.45rem)/1.02 'Book Playfair',Georgia,serif;letter-spacing:-.035em;color:#f4ce8b;display:flex;flex-direction:column;align-items:center;text-rendering:optimizeLegibility;filter:drop-shadow(0 3px 12px #3a210e4a)}
+.hero h1 .name-line{display:block;padding:.04em .09em .11em;line-height:1.06}
+.hero h1 .name-line:first-child{font-size:1.06em;padding-bottom:.15em}
+.hero h1 .middle{display:flex;align-items:center;justify-content:center;gap:.36em;font:italic 400 .475em/1 'Book Playfair',Georgia,serif;letter-spacing:.003em;margin-top:-.02em}
+.middle::before,.middle::after{content:'';width:1.75em;height:1px;background:linear-gradient(90deg,#dda45800,#ffdb97)}
+.middle::after{transform:rotate(180deg)}
+.hero h1 .middle i{font-style:inherit;padding:.09em .16em .21em}
+.hero h1 .name-line:last-child{margin-top:-.14em}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+ .hero h1 .name-line,.hero h1 i{background:linear-gradient(117deg,#c98b50 1%,#ffda9b 20%,#ffeac8 35%,#e6a15e 54%,#ffe2a9 68%,#f6ce91 78%,#b77943 98%);background-clip:text;-webkit-background-clip:text;color:transparent}
+}
+@media (forced-colors:active){.hero h1 .name-line,.hero h1 i{background:none;color:CanvasText}}
+.subtitle{font-size:clamp(1.36rem,1.7vw,1.95rem);line-height:1.43;margin-top:clamp(12px,1.25vw,24px)}
+.subtitle span{display:block}
+.byline{font-size:clamp(1.2rem,1.51vw,1.72rem);margin-block:12px clamp(20px,2vw,36px)}
+.byline:before{transform:rotate(180deg)}
+.byline:after{transform:none}
+.actions a{font-size:clamp(1rem,1.1vw,1.25rem);padding-inline:clamp(15px,1.4vw,24px)}
+.actions .list,.read .icon.left,.toc-link .icon.left,.outro .icon.left,#paging svg{transform:scaleX(-1)}
+.section-title{font-size:clamp(1.9rem,2.4vw,2.65rem);line-height:1.34;letter-spacing:-.025em}
+.section-title .star{width:.72em;height:.72em}
+.chapter-card h3{font-size:clamp(1.28rem,1.5vw,1.67rem);line-height:1.32;letter-spacing:-.013em;margin:5px 0 10px;text-wrap:pretty}
+.chapter-card p{font-size:clamp(1.06rem,1.27vw,1.28rem);line-height:1.57;text-wrap:pretty}
+.blessing{font:1.35em/1 book,serif;vertical-align:-.05em}
+.book p{font-size:clamp(1.18rem,1.5vw,1.45rem);line-height:1.74;text-wrap:pretty}
+.book .standfirst{font-size:clamp(1.38rem,1.8vw,1.8rem);line-height:1.5}
+.book figure{width:100%}
+.book figure img{border-radius:3px 7px 7px 3px}
+.book summary{font-size:clamp(1.25rem,1.6vw,1.55rem);line-height:1.45;padding-block:15px}
+.points h4{font-size:clamp(1.23rem,1.54vw,1.44rem);line-height:1.4;text-wrap:pretty}
+.points p{font-size:clamp(1.1rem,1.35vw,1.33rem);margin-top:7px}
+.outro .wrap{align-items:flex-end}
+.outro blockquote,.outro a{width:51%;justify-content:flex-start}
+.outro blockquote{font-size:clamp(1.4rem,1.82vw,2rem);line-height:1.69;text-wrap:pretty}
+.outro:after{background:linear-gradient(270deg,#021223c4,#02122380 48%,transparent 85%)}
+.base p{text-align:right}
+dialog h2{font-size:1.35rem;line-height:1.32}
+dialog [role=status]{font-size:.95rem}
+#cover-view.magnified img{width:min(200vw,125.390625vh);width:min(200vw,125.390625dvh)}
+.cover-stage{scrollbar-width:thin}
+@media(min-width:761px) and (max-width:900px){.hero picture img{object-position:34% center}}
+@media(min-width:1720px){
+ .hero-copy{margin:0;justify-self:center}
+}
+@media(max-width:1130px){
+ .hero-copy{margin-inline:0 1.5%}
+ .hero h1{font-size:4.55rem}
+ .subtitle{font-size:clamp(1.12rem,1.94vw,1.37rem);max-width:99%}
+ .byline{font-size:1.2rem}
+ .bar nav{gap:clamp(15px,1.9vw,22px)}
+ .tools{gap:15px}
+ .base nav{gap:15px}
+ .base nav a,.base p{font-size:.92rem}
+ .book p{font-size:1.18rem}
+}
+@media(max-width:960px){
+ .hero-copy{margin-inline:0 1%}
+ .hero h1{font-size:4.15rem}
+ .bar{gap:12px}
+ .bar nav a{font-size:.965rem}
+ .bar .tools{gap:8px}
+ #share:not([hidden])+a{padding-inline:0 12px}
+ .subtitle{font-size:clamp(1rem,2.05vw,1.24rem);max-width:100%}
+ .byline{font-size:1.1rem;margin-block:9px 18px;gap:12px}
+ .actions a{font-size:.94rem;padding-inline:12px;gap:8px}
+ .outro:after{background:linear-gradient(to left,#041428ed,#021223b5 53%,transparent 90%)}
+ .outro blockquote,.outro a{width:55%}
+ .base p{text-align:center}
+}
+@media(max-width:870px){
+ .bar{gap:0}
+ .hero h1{font-size:3.95rem}
+ .hero-copy{margin-inline:0 1.2%}
+ .actions{gap:9px}
+ .actions a{font-size:.9rem;padding-inline:10px;gap:7px}
+ .section-title{font-size:1.7rem;gap:11px}
+ .controls{gap:15px}
+ .outro blockquote,.outro a{width:58%}
+ .bar nav{flex-wrap:wrap}
+}
+@media(max-width:760px){
+ .hero-copy{margin:0;padding:0 4% 34px}
+ .hero picture img{object-position:32% center}
+ .hero h1{filter:drop-shadow(0 2px 4px #000814)}
+ .hero h1{font-size:clamp(2.25rem,9.52vw,4.25rem);width:45%;padding:0 2.8% 0 0;inset-inline:auto 0}
+ .hero h1 .name-line:first-child{padding-bottom:.23em}
+ .subtitle{margin-top:6px;font-size:clamp(1rem,4.45vw,1.4rem);max-width:100%}
+ .byline{font-size:clamp(1.06rem,4.5vw,1.3rem);margin:10px auto 18px}
+ .byline:before,.byline:after{width:clamp(26px,9vw,53px)}
+ .actions{max-width:397px;gap:11px}
+ .actions a{font-size:1rem;padding-inline:13px}
+ .outro .wrap{align-items:flex-start}
+ .outro blockquote,.outro a{width:100%}
+ .outro:after{background:linear-gradient(to bottom,#031630 calc(100% - 310px),transparent calc(100% - 100px))}
+ .outro blockquote{font-size:1.43rem;line-height:1.65}
+ .book .section-title{font-size:1.85rem}
+ .chapter-card h3{font-size:1.4rem}
+ .chapter-card p{font-size:1.13rem}
+ .section-head{gap:8px}
+ .section-title{font-size:1.54rem;gap:9px}
+ .controls{flex-shrink:0;gap:10px}
+ #expand{gap:4px;font-size:.94rem}
+ .book p{font-size:1.18rem}
+ .book .standfirst{font-size:1.36rem}
+ .book summary{font-size:1.27rem}
+ .points h4{font-size:1.25rem}
+ .points p{font-size:1.14rem}
+ .base .rights{line-height:1.8}
+}
+@media(max-width:590px){
+ .section-title{font-size:clamp(1.25rem,5.35vw,1.65rem);text-wrap:balance;gap:8px}
+ .section-head{margin-bottom:16px}
+ .hero h1{font-size:10vw}
+ .hero h1 .middle{font-size:.52em}
+ .actions{width:100%;max-width:390px;gap:9px}
+ .actions a{padding-inline:4px;gap:6px;font-size:clamp(.91rem,3.85vw,1rem);min-width:0}
+ .actions a.secondary{flex:1.12}
+ .chapter-card h3{font-size:1.46rem}
+ .chapter-card p{font-size:1.15rem}
+ .base nav{gap:4px 17px}
+ #expand{font-size:.9rem}
+ .book p{font-size:1.16rem}
+ .book .standfirst{font-size:1.33rem}
+ .outro blockquote{font-size:1.35rem}
+ .tools a[lang=ar]{font-size:1.11rem}
+}
+@media(max-width:420px){
+ .hero h1{width:46%;font-size:10.15vw}
+ .hero picture img{object-position:33% center}
+ .subtitle{font-size:clamp(.98rem,4.52vw,1.2rem)}
+ .actions a{font-size:clamp(.875rem,3.82vw,1rem)}
+}
+@media(max-width:365px){
+ .hero-copy{padding-inline:3%}
+ .subtitle{font-size:clamp(.925rem,4.57vw,1rem)}
+ .byline{font-size:1rem}
+ .actions{gap:7px}
+ .actions a{font-size:.86rem;gap:5px}
+ .actions a svg{width:17px}
+ .section-title{font-size:1.18rem}
+ .book .section-title{font-size:1.65rem}
+ .book .standfirst{font-size:1.24rem}
+ .book p,.points p{font-size:1.1rem}
+ .book summary,.points h4{font-size:1.17rem}
+ .bar .tools{gap:2px}
+ #expand{font-size:.875rem}
+}
+@media print{
+ .tools,.controls,.base nav,.actions,#share-dialog,#cover-view,.read,.toc-link{display:none!important}
+ .hero h1 .name-line,.hero h1 i{background:none;color:#3d2a0b}
+ #cards.rail{display:grid;grid-template-columns:1fr 1fr;overflow:visible}
+ #cards li,figure,.points>div{break-inside:avoid}
+ .hero,.outro{background:white;color:#082439;text-shadow:none}
+ .hero picture,.outro>img,.outro:after{display:none}
+ .hero-copy,.outro blockquote{width:100%;margin:0;transform:none}
+ .outro{padding:16px}
+}
