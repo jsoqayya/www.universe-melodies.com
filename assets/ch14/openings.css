@@ -1,0 +1,86 @@
+/* لوحات المباحث في الفصل الرابع عشر */
+.tc-opening {
+  width: min(100%, 1024px);
+  margin: 1.65rem auto 1.8rem;
+  break-inside: avoid;
+}
+.tc-opening .art {
+  position: relative;
+  display: block;
+  width: 100%;
+  border-radius: 17px;
+  padding: 0;
+  background: #182b43;
+  border: 0;
+  overflow: hidden;
+  line-height: 0;
+  box-shadow: 0 0 0 1px #e6bc706e, 0 12px 30px -15px #000b;
+  cursor: zoom-in;
+}
+.tc-opening img {display:block;width:100%;height:auto}
+.tc-opening .full {
+  position: absolute;
+  left: clamp(9px, 1.6vw, 18px);
+  bottom: clamp(9px, 1.6vw, 18px);
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  color: #fff;
+  border: 1px solid #fff9;
+  border-radius: 50%;
+  background: #0c243dd6;
+}
+.tc-opening .art:is(:hover,:focus-visible) .full {background:#0d515a}
+.tc-opening .art:focus-visible, #tc-picture button:focus-visible {outline:3px solid #facc79;outline-offset:4px}
+html:has(#tc-picture[open]) {overflow:hidden}
+#tc-picture {
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  border: none;
+  background: #07131d;
+  color: #f7f5ea;
+  overflow: hidden;
+}
+#tc-picture[open] {display:flex;flex-direction:column}
+#tc-picture::backdrop {background:#07131d}
+#tc-picture .tc-picture-tools {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex:none;
+  padding: max(9px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 9px max(16px,env(safe-area-inset-left));
+}
+#tc-picture .tc-picture-tools button {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  padding:7px 15px;
+  min-height:44px;
+  border-radius:12px;
+  background:#132b3a;
+  border:1px solid #83a2aa66;
+  font:700 16px/1.5 Tajawal,Tahoma,sans-serif;
+  color:inherit;
+  cursor:pointer;
+}
+#tc-picture .tc-picture-tools button:hover {background:#224257}
+#tc-picture .tc-picture-view {flex:1;min-height:0;overflow:auto;direction:ltr;overscroll-behavior:contain}
+#tc-picture img {height:100%;width:100%;max-width:none;object-fit:contain;display:block;cursor:zoom-in}
+#tc-picture .tc-closeup img {height:auto;min-height:100%;width:220%;cursor:zoom-out}
+@media (max-width:640px) {
+  .tc-opening {margin-block:1.35rem}
+  .tc-opening .art {border-radius:12px}
+  .tc-opening .full {width:32px;height:32px}
+}
+@media print {
+  .tc-opening {max-width:145mm;margin:5mm auto}
+  .tc-opening .art {box-shadow:none}
+  .tc-opening .full, #tc-picture[open] {display:none}
+}
