@@ -1,0 +1,138 @@
+@font-face{font-family:BookLora;src:url('../../home/en/lora.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:BookLora;src:url('../../home/en/lora-bold.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:BookDisplay;src:url('../../home/en/playfair-display.woff') format('woff');font-style:normal;font-weight:400 900;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans-bold.woff') format('woff');font-weight:700;font-display:swap}
+html[lang=en]{--main:BookLora,Georgia,TN,serif;--display:BookDisplay,Georgia,TN,serif;--ui:BookUI,Arial,TS,sans-serif;--book:var(--main);--leading:1.78;--font-base:22px;--note-size:max(18px,calc(var(--reading-size)*.91))}
+html[lang=en][data-air=true]{--leading:2.06}
+body{font-kerning:normal}
+.booktitle,.parttitle,div.term,.sublist{direction:ltr}
+div.term{text-align:left}
+header .tc-reader-nav{--nav-font:700 14px/1.5 var(--ui);font-family:var(--ui)}
+header .navbtns{margin-right:0;margin-left:auto}
+#here{border:0;border-left:1px solid var(--rule);padding:0 0 0 16px;white-space:nowrap}
+#progress{right:auto;left:0;background:linear-gradient(to right,#c79552,#e6b951)}
+.booktitle h1{font-size:clamp(31px,3.62vw,67px);line-height:1.19;margin:.24em 0 .35em;text-wrap:balance}
+.booktitle span{font-size:clamp(17px,1.52vw,30px)}
+.booktitle small{margin-top:.58em}
+.parttitle h2,#intro h2,#notes h2,.finaltitle{line-height:1.24;font-size:clamp(29px,3.5vw,50px);text-wrap:balance}
+.parttitle .subtitle{font-size:clamp(18px,1.8vw,26px);margin-top:.4em}
+#intro h2{margin:.25em auto .72em}
+main .prose :is(h3,h4),.major h3,.group,.nass figcaption{line-height:1.4;text-wrap:balance}
+article:not(.question,.result,.major,.mainhead)>h3{background:linear-gradient(to right,var(--pale),transparent);border-radius:8px 3px 3px 8px;padding-block:.3em}
+main .prose :is(p,li,blockquote){text-wrap:pretty}
+main .prose :is(.nass,.experience,.hukm,.reflection,.report,.poem,blockquote,figcaption),#noteContents{min-width:0;overflow-wrap:anywhere}
+.nass p+p{margin-top:.78em}
+#intro blockquote:last-of-type{font:400 1.2em/1.55 var(--display);text-wrap:balance}
+.aya,.ar-inline,a[hreflang=ar],.hashtag{font-family:Amiri,TN,serif;direction:rtl;unicode-bidi:isolate;letter-spacing:normal;word-break:normal}
+.aya{font-weight:400;overflow-wrap:normal;color:var(--teal)}
+a[hreflang=ar]{font-size:1.25em}
+.ayah-meaning{font-family:var(--main);font-weight:400;font-style:normal;font-size:.96em;direction:ltr;unicode-bidi:isolate;color:var(--bronze);line-height:1.62}
+.ayah-meaning.open-speech:after{content:'”'}
+.ayah-meaning.close-speech:before{content:'“'}
+.qr,.verse-id{unicode-bidi:isolate;color:var(--sub);font-size:.86em;white-space:normal}
+:is(blockquote,.verse-block)>.aya:first-child{display:block;margin:0 auto .26em;text-align:center}
+:is(blockquote,.verse-block)>.aya:first-child+.ayah-meaning{display:block;margin:.38em auto .18em;color:var(--tone,var(--teal));max-width:42em;text-align:center}
+.verse-block{text-align:center}
+:is(blockquote,.verse-block)>.qr{font-family:var(--ui);font-size:.74em}
+#notes bdi[lang=en],#noteContents bdi[lang=en],.nass bdi[lang=en]{font:inherit}
+.q-credit{display:block;color:var(--sub);font:400 14px/1.6 var(--ui);text-align:center;margin-top:.65rem}
+.q-credit a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
+.tiers a:before{content:counter(tier,decimal)}
+#notes ol,.process{list-style-type:decimal}
+#notes ol{padding-inline-start:2.32em}
+#notes li{line-height:1.73}
+#notes .links a,#noteContents .links a{line-height:1.5}
+#toc .sublist{border:none;border-left:2px solid var(--edge);padding:0 0 0 12px;margin-top:.22em}
+#toc .destination,#toc .single{font-size:18px;line-height:1.45;padding-right:.65em}
+#toc .sublist a{font-size:15px;line-height:1.48}
+#toc .row small{margin-bottom:3px}
+#viewer .dh{line-height:1.4}
+#viewer .canvas{direction:ltr}
+#viewer.big img{flex:none}
+#viewer .actions,.modes{font-family:var(--ui)}
+#viewer[open]{display:flex;flex-direction:column}
+#viewer .dh,#viewer .actions{flex:none}
+#viewer .canvas{min-height:0}
+#journal summary,.plates summary{font-weight:700}
+#notes a,#noteContents a{overflow-wrap:anywhere}
+.tc-ending{--tc-sans:var(--ui);--tc-serif:var(--main);text-align:left}
+.tc-ending .tc-pager a[rel="prev"],.tc-ending #comments :is(h2,p),.tc-ending .tc-reflect-form :is(input,textarea)::placeholder{direction:ltr;text-align:left}
+.tc-ending .tc-pager a[rel="next"]{text-align:right}
+.tc-ending .tc-pager a[rel="prev"] .tc-page-arrow svg{transform:scaleX(-1)}
+.tc-ending .tc-pager a[rel="next"] .tc-page-arrow svg{transform:none}
+.tc-ending .tc-pager .tc-page-title{font-size:clamp(17px,1.6vw,21px);line-height:1.4}
+.tc-ending .tc-pager,.tc-ending #comments{height:auto;overflow-wrap:anywhere}
+.tc-ending .tc-pager a{min-width:0}
+@media screen and (max-width:1230px){
+ header .tc-reader-nav{gap:10px;padding-inline:2%}
+ header .tc-reader-nav #here{display:none}
+ header .tc-reader-nav .navbtns{gap:13px}
+}
+@media screen and (max-width:1050px){
+ html[lang=en]{--font-base:21px}
+ header .tc-reader-nav .navbtns>:not(.tc-chapter) span{display:none}
+}
+@media screen and (min-width:741px) and (max-width:930px){
+ .booktitle h1{font-size:3.75vw}.booktitle span{font-size:17px}
+}
+@media screen and (max-width:755px){
+ html[lang=en]{--font-base:20px;--leading:1.75}
+ .booktitle h1{font-size:clamp(29px,7.9vw,43px);margin:.26em auto .35em;max-width:16em}
+ .booktitle span{font-size:17px}.parttitle .subtitle{font-size:18px}
+ main .prose :is(h3,h4){line-height:1.38}
+ #notes h3{font-size:1.06em}.group,.signoff{font-size:1.26em}
+}
+@media screen and (max-width:680px){
+ header .tc-reader-nav .navbtns{gap:2px;padding-inline:0;margin:0;width:100%}
+ header .tc-reader-nav .navbtns>a[href="#notes"] span{display:inline}
+ .day b{flex-basis:5.8em}
+ .tc-ending #comments h2{font-size:26px}
+ #viewer .actions{font-size:13px;gap:6px}
+}
+@media screen and (min-width:610px) and (max-width:680px){
+ header .tc-reader-nav .navbtns>:not(.tc-chapter) span{display:inline}
+}
+@media screen and (max-width:490px){
+ html[lang=en]{--font-base:19px;--note-size:max(17px,calc(var(--reading-size)*.92))}
+ .parttitle h2,#intro h2,#notes h2,.finaltitle{font-size:clamp(26px,7vw,34px);line-height:1.28}
+ main .prose h3{font-size:1.2em}
+ #intro blockquote:last-of-type,.poem{padding-inline:.74em}
+ .verse{display:block;padding:.38em 0;line-height:1.58}
+ .verse span{display:block}
+ #notes ol{padding-inline-start:2.05em}
+ .modes button,#viewer .actions button{padding:.6em .55em}
+ header .tc-reader-nav{--nav-font:700 13px/1.5 var(--ui)}
+ .tc-ending .tc-pager a{padding:12px}
+}
+@media screen and (max-width:380px){
+ header .tc-reader-nav{--nav-font:700 12px/1.5 var(--ui)}
+ header .tc-reader-nav .navbtns>.tc-chapter{padding-inline:6px;gap:4px}
+ header .tc-reader-nav .navbtns>a[href="#notes"]{padding-inline:2px}
+ #viewer .actions button{padding:.45em}
+}
+@page{@top-left{content:"Hymns of the Universe";font:10pt BookLora,Georgia,serif;color:#185852}
+ @top-right{content:"Chapter 2 · How the Universe Glorifies and Worships Allah";font:9pt BookLora,Georgia,serif;color:#826132}}
+@page:first{@top-left{content:none}@top-right{content:none}}
+@media print{
+ html[lang=en]{--font-base:12pt;--reading-size:12pt;--leading:1.6}
+ #opening{direction:ltr}
+ .booktitle h1{font-size:30pt}
+ .parttitle h2,#intro h2,#notes h2,.finaltitle{font-size:24pt}
+ main .prose,body{font-size:12pt;line-height:1.6}
+ .aya{font-size:15pt}
+ .tc-ending,dialog{display:none!important}
+}
+
+.ayah-meaning .vcut{display:none!important}
+.ayah-meaning .vbreak{display:inline-block;font-family:var(--ui);font-size:.66em;color:var(--teal);margin-inline:.28em;vertical-align:.14em;font-weight:700;line-height:1;letter-spacing:normal}
+.ayah-meaning .vbreak::before{content:attr(data-v);border:1px solid currentColor;border-radius:1.1em;padding:.04em .29em}
+.aya,.ayah-meaning{hyphens:none}
+.ar-inline{white-space:nowrap}
+.q-credit{padding:.36em 0}
+#journal textarea{font-family:var(--main);line-height:1.55}
+#toc input, #toc .destination,.tc-ending .tc-reflect-form :is(input,textarea){text-align:left}
+#toc .destination small,#toc .sublist{display:block}
+#toc .sublist[hidden]{display:none}
+#toc .sublist a[hidden],#toc .row[hidden],#toc .single[hidden]{display:none!important}
+#viewer .dh strong{line-height:1.4;overflow-wrap:anywhere}
