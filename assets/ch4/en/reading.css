@@ -1,0 +1,214 @@
+@font-face{font-family:BookLora;src:url('../../home/en/lora.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:BookLora;src:url('../../home/en/lora-bold.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:BookDisplay;src:url('../../home/en/playfair-display.woff') format('woff');font-style:normal;font-weight:400 900;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans-bold.woff') format('woff');font-weight:700;font-display:swap}
+
+html[lang=en]{--main:BookLora,Georgia,TN,serif;--display:BookDisplay,Georgia,TN,serif;--ui:BookUI,Arial,TS,sans-serif;--book:var(--main);--leading:1.78;--font-base:22px;--note-size:max(18px,calc(var(--reading-size)*.91))}
+html[lang=en][data-air=true]{--leading:2.06}
+html[lang=en][data-font=amiri]{--book:BookUI,Arial,TS,sans-serif}
+body{font-kerning:normal}
+.bar .tc-reader-nav{--nav-font:700 14px/1.5 var(--ui);font-family:var(--ui)}
+.bar .tools{margin-right:0;margin-left:auto}
+.bar #current{font-family:var(--ui);border:0;border-left:1px solid var(--border);padding:0 0 0 16px;white-space:nowrap}
+#progress{transform-origin:left}
+.wide>*{direction:ltr}
+.titleplate h1{font-size:clamp(30px,3vw,48px);line-height:1.2;margin:.2em 0 .35em;text-wrap:balance}
+.titleplate h1 span{font-size:.84em;line-height:1.28;color:#ffe6b6}
+.titleplate .author{font:400 clamp(16px,1.5vw,25px)/1.4 var(--main)}
+.kicker{font:700 14px/1.5 var(--ui);text-transform:uppercase;letter-spacing:.13em}
+.chapter-top h2,#title-notes{font:400 clamp(29px,3.5vw,50px)/1.23 var(--display);text-wrap:balance}
+.chapter-top .subtitle,.sect6 .chapter-top h2 span{font:400 clamp(18px,2vw,27px)/1.45 var(--book);margin-top:.55em}
+main .reading :is(h3,h4,p.turn),.sect7 .point h4{line-height:1.4;text-wrap:pretty}
+main .reading :is(p,li,blockquote){text-wrap:pretty}
+main .reading .quote b,.panel strong{line-height:1.5;margin-bottom:.65em}
+.reading .index{margin-inline:0 .45em;flex-shrink:0}
+.reading .dialogue p{min-width:0}
+.reading .head:before,.reading .section-title:before{margin:0 .5em .14em .13em}
+.aya,a[hreflang=ar],.ar-inline{font-family:Amiri,TN,serif;direction:rtl;unicode-bidi:isolate;font-weight:400;letter-spacing:normal;word-break:normal}
+a[hreflang=ar]{font-size:1.25em}
+.aya{color:var(--quran);overflow-wrap:normal;font-synthesis:none}
+html[lang=en] .aya{font-family:Amiri,TN,serif}
+.ayah-meaning{font-family:var(--main);font-weight:400;font-size:.96em;direction:ltr;unicode-bidi:isolate;color:var(--copper);line-height:1.62}
+.ayah-meaning.open-speech:after{content:'”'}
+.ayah-meaning.close-speech:before{content:'“'}
+.aya,.ayah-meaning{hyphens:none}
+.reading blockquote{max-width:100%;text-align:center}
+.reading blockquote>.aya{display:block;margin:.14em auto .32em;line-height:1.94;text-align:center}
+.reading blockquote>.ayah-meaning{display:block;font-size:1em;line-height:1.57;color:var(--navy);text-wrap:balance}
+.reading blockquote>.ayah-meaning~.aya{margin-top:.75em}
+.reading blockquote small{font-family:var(--ui);line-height:1.6;letter-spacing:.012em}
+.reading blockquote small .mark{margin-left:.5em}
+.q-credit{display:block;font:400 14px/1.6 var(--ui);color:var(--dim);padding:.9em 0 .4em;text-align:center}
+.q-credit a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.back{margin:0 .65em 0 0}
+.endgroup li,.endgroup li bdi,#excerpt,#excerpt bdi{line-height:1.7}
+:is(.endgroup,#excerpt) a.ref{font-family:var(--ui);line-height:1.6;white-space:normal;overflow-wrap:anywhere}
+.endgroup li .ref{margin-inline-start:.24em}
+.endgroup h3{line-height:1.4}
+#diary textarea,#excerpt,.rock p{font-family:var(--book);line-height:1.64}
+#contents :is(input,a,.subs,.tocrow){text-align:left}
+#contents a[lang=ar]{text-align:start}
+#contents .tocrow a{line-height:1.35;font-size:17px}
+#contents .subs a{font-family:var(--ui);line-height:1.42;font-size:15px;padding-block:9px}
+#contents .branch{flex-shrink:0}
+#contents .booklinks{flex-wrap:wrap}
+#contents .booklinks a{font-family:var(--ui)}
+.fonts button{font-family:var(--main);font-size:16px}
+.fonts button[data-font=amiri]{font-family:var(--ui)}
+#settings .pref,.actions,.modhead{gap:8px;flex-wrap:wrap}
+#settings .sz{direction:ltr}
+.tc-ending[dir=ltr]{direction:ltr;--tc-sans:var(--ui);--tc-serif:var(--main);text-align:left}
+.tc-ending .tc-page-arrow svg{transform:scaleX(-1)}
+.tc-ending .tc-pager a:first-child{text-align:left}
+.tc-ending .tc-pager a:last-child{text-align:right}
+.tc-ending .tc-pager a .tc-page-title,.tc-ending #comments h2,.tc-ending #comments h3{font-family:var(--display);line-height:1.3}
+.tc-ending .tc-reflect-form :is(input,textarea){text-align:left}
+.tc-ending .tc-reflect-intro p,.tc-ending .tc-reflect-form textarea{font-family:var(--main)}
+.tc-ending :is(button,label,.tc-compose,.tc-list-status,.tc-page-label,#tc-post-help){font-family:var(--ui)}
+.tc-ending :disabled{cursor:default}
+@media screen and (max-width:1100px){
+ .bar #current{display:none}
+ .titleplate h1{font-size:clamp(26px,3.1vw,36px)}
+}
+@media screen and (max-width:930px){
+ html[lang=en]{--font-base:21px}
+ .bar .tc-reader-nav .tools>:not(.tc-chapter) span{display:none}
+}
+@media screen and (max-width:680px){
+ html[lang=en]{--font-base:20px}
+ .titleplate h1{font-size:clamp(27px,6.5vw,40px);line-height:1.18;max-width:18em}
+ .titleplate h1 span{display:block;margin-top:.13em}
+ .titleplate .author{font-size:17px}
+ .bar .tc-reader-nav{--nav-font:700 13px/1.45 var(--ui)}
+ .bar .tc-reader-nav .tools{width:100%;padding-inline:0;margin:0;gap:3px}
+ .bar .tc-reader-nav .tools a[href="#notes"] span{display:inline}
+ .reading blockquote>.ayah-meaning{text-wrap:pretty}
+ .tc-ending #comments h2{font-size:25px}
+ .bar .tc-reader-nav .tools>:not(.tc-chapter){width:auto;gap:4px}
+}
+@media screen and (min-width:591px) and (max-width:680px){.bar .tc-reader-nav .tools>:not(.tc-chapter) span{display:inline}}
+@media screen and (max-width:490px){
+ html[lang=en]{--font-base:19px;--note-size:max(17px,calc(var(--reading-size)*.92))}
+ .chapter-top h2,#title-notes{font-size:clamp(26px,7vw,34px);line-height:1.26}
+ #settings .pref{padding-block:12px}
+ .tc-ending .tc-pager a{padding:12px}
+ .kicker{font-size:12px}
+ .bar .tc-reader-nav .tools{gap:1px}
+ #diary .actions button,#footnote .actions button{font-size:14px}
+ .bar .tc-reader-nav .tools>.tc-chapter{padding-inline:8px}
+}
+@media screen and (max-width:380px){
+ .bar .tc-reader-nav{--nav-font:700 12px/1.5 var(--ui)}
+ .bar .tc-reader-nav .tools>.tc-chapter{padding-inline:5px;gap:4px}
+ .bar .tc-reader-nav .tools a[href="#notes"]{padding-inline:2px}
+ .bar .tc-reader-nav .tools a[href="#notes"] span{display:none}
+ .bar .tc-reader-nav .tools>:not(.tc-chapter){padding-inline:5px}
+ .pref .colors button{padding-inline:6px}
+}
+@page{@top-left{content:"Hymns of the Universe";font:10pt BookLora,Georgia,serif;color:#185852}
+ @top-right{content:"Chapter 4 · The Universe’s Prostration and Humble Reverence";font:9pt BookLora,Georgia,serif;color:#826132}}
+@page:first{@top-left{content:none}@top-right{content:none}}
+@media print{
+ html[lang=en]{--font-base:12pt;--reading-size:12pt;--leading:1.6}
+ .titleplate h1{font-size:27pt}
+ .chapter-top h2{font-size:23pt}
+ main .reading,body{font-size:12pt;line-height:1.6}
+ .aya{font-size:15pt}
+ .tc-ending,dialog{display:none!important}
+ .reading blockquote,.reading .quote,.reading .point{break-inside:auto}
+ .reading blockquote small{break-before:avoid}
+}
+
+.tc-ending{--tc-sans:var(--ui);--tc-serif:var(--main);text-align:left}
+.tc-ending .tc-pager a[rel="prev"],.tc-ending #comments :is(h2,p),.tc-ending .tc-reflect-form :is(input,textarea)::placeholder{direction:ltr;text-align:left}
+.tc-ending .tc-pager a[rel="next"]{text-align:right}
+.tc-ending .tc-pager a[rel="prev"] .tc-page-arrow svg{transform:scaleX(-1)}
+.tc-ending .tc-pager a[rel="next"] .tc-page-arrow svg{transform:none}
+.tc-ending .tc-pager .tc-page-title{font-size:clamp(17px,1.6vw,21px);line-height:1.4}
+.tc-ending .tc-pager,.tc-ending #comments{height:auto;overflow-wrap:anywhere}
+.tc-ending .tc-pager a{min-width:0}
+:where(.reading,.endgroup,#excerpt) .inline-meaning{padding-inline:.07em;font-size:.97em}
+.reading .inline-meaning::before,#notes .inline-meaning::before,#excerpt .inline-meaning::before{content:'“'}
+.reading .inline-meaning::after,#notes .inline-meaning::after,#excerpt .inline-meaning::after{content:'”'}
+.reading .inline-meaning.open-speech::after,#notes .inline-meaning.open-speech::after{content:'’”'}
+.reading .inline-meaning.close-speech::before,#notes .inline-meaning.close-speech::before{content:'“‘'}
+@media screen and (min-width:681px) and (max-width:760px){.bar .tc-reader-nav{--nav-font:700 12px/1.4 var(--ui);gap:5px}.bar .tc-reader-nav .tools{gap:2px}}
+#contents #hits a{overflow-wrap:anywhere}
+#contents .subs[hidden]{display:none}
+#contents .subs{padding-inline-start:12px}
+#footnote .actions,#diary .actions{flex-wrap:wrap}
+#footnote .actions a{white-space:normal}
+
+html[lang=en]{--font:var(--book)}
+html[lang=en] .bookhead h1{font:400 clamp(35px,4.8vw,59px)/1.16 var(--display);margin:.19em auto .38em;max-width:18em;letter-spacing:-.012em}
+html[lang=en] .byline{font:400 clamp(17px,1.6vw,21px)/1.4 var(--main)}
+html[lang=en] .partno{font:700 14px/1.6 var(--ui);text-transform:uppercase;letter-spacing:.125em}
+html[lang=en] .part h2,html[lang=en] #title-notes{font:400 clamp(28px,3.5vw,46px)/1.24 var(--display);text-wrap:balance}
+html[lang=en] .openings{font:700 15px/1.5 var(--ui);row-gap:14px}
+html[lang=en] .openings>*{white-space:normal;max-width:100%;text-wrap:balance}
+main .flow .copy :is(h3,h4),main .flow .copy .cue{font-family:var(--book);line-height:1.37}
+main .flow .intertitle .copy h3, .endwords .copy .thought,main .flow #passing .copy h4{font:400 1.36em/1.36 var(--display);text-wrap:balance}
+.flow .copy :is(.saying,.thought,.accent,.cadence dd),#notes.appendix li{line-height:1.72}
+.flow .copy .question-set ol{list-style-type:decimal}
+html[lang=en] .copy .reflect b{display:block;width:fit-content;font:700 .82em/1.6 var(--ui);margin:0 0 .38em}
+html[lang=en] .memoir::before{inset:0 auto auto 1em}
+html[lang=en] .copy .cadence>div{grid-template-columns:minmax(7em,22%) 1fr}
+html[lang=en] .cadence dt{font:700 .86em/1.4 var(--ui);text-align:start;justify-content:flex-start}
+html[lang=en] .cadence dd{min-width:0}
+html[lang=en] :is(.sources,.ext,.art-note,.partno,.notemenu,button){overflow-wrap:anywhere}
+main .flow .copy .verse{font:400 1em/1.65 var(--book);direction:ltr}
+main .flow .copy .verse .aya{display:block;font-size:var(--verse-size,1.2em);line-height:2.08;direction:rtl;text-align:center;margin:0 auto .46em}
+main .flow .copy .verse .ayah-meaning{display:block;line-height:1.6;color:var(--navy);font-family:var(--book);font-size:1em;text-align:center;text-wrap:balance}
+html[lang=en] .inlinev,html[lang=en] .ar-inline{font-family:Amiri,TN,serif;unicode-bidi:isolate;direction:rtl;letter-spacing:normal;line-height:1.95}
+html[lang=en] .inlinev{color:var(--quran)}
+html[lang=en] .copy bdi.ar-inline,html[lang=en] #notes bdi.ar-inline{font-family:Amiri,TN,serif}
+main .copy .inline-meaning::before{content:'“'}
+main .copy .inline-meaning::after{content:'”'}
+main .copy .inline-meaning.reported::before{content:'‘'}
+main .copy .inline-meaning.reported::after{content:'’'}
+main .copy .art-note figcaption .inlinev, main .copy #passing .inlinev{display:block;font-size:1.3em}
+main .copy .art-note figcaption{font:400 1.05em/1.65 var(--main)}
+html[lang=en] .art-note .ayah-meaning{font:400 1.03em/1.45 var(--main)}
+html[lang=en] .returner{direction:ltr}
+html[lang=en] .ext{font-family:var(--ui);white-space:normal}
+html[lang=en] .copy bdi,html[lang=en] #notes bdi{font:inherit}
+html[lang=en] #notes .sources{margin-top:6px}
+html[lang=en] #notes .ext,html[lang=en] #excerpt .ext{font-family:var(--ui);line-height:1.58}
+html[lang=en] .notemenu a{font:600 14px/1.6 var(--ui)}
+html[lang=en] #notes .q-credit{text-align:start}
+html[lang=en] #notes.appendix h3{font:700 19px/1.5 var(--ui)}
+html[lang=en] #memo,html[lang=en] #excerpt{font-family:var(--book);line-height:1.65}
+#contents .tocrow a{min-width:0;overflow-wrap:anywhere}
+#contents .subs a{white-space:normal}
+.art .full{left:auto;right:16px}
+@media screen and (max-width:700px){
+ .flow .copy .verse,.flow .copy .saying,.flow .copy .thought{padding:.8em .82em}
+ html[lang=en] .copy .cadence>div{display:block}
+ html[lang=en] .cadence dt{padding:.6em 1em}
+ html[lang=en] .copy .verse>.ayah-meaning{text-wrap:pretty}
+ html[lang=en] .partno{font-size:12px}
+ main .flow .intertitle .copy h3{font-size:1.35em}
+ .bookhead .openings{gap:12px 16px}
+ .openings a:first-child{flex-basis:100%;border:0}
+ html[lang=en] #notes.appendix li{gap:5px;padding-inline:0}
+ #notes .returner{font-size:12px;min-width:42px}
+ .overview summary{max-width:100%}
+}
+@media screen and (max-width:390px){
+ .bookhead .openings{font-size:14px;gap:10px}
+ html[lang=en] .bookhead h1{font-size:30px}
+ html[lang=en] .part h2{font-size:26px}
+ .flow .copy .verse,.flow .copy .saying,.flow .copy .thought{padding:.65em}
+}
+@media print{
+ html[lang=en] .bookhead h1{font-size:28pt}
+ html[lang=en] .part h2,html[lang=en] #title-notes{font-size:22pt}
+ main .flow .copy,main .overview>div{font:400 12pt/1.52 var(--book)}
+ main .flow .copy :is(.thought,.saying,.verse,.memoir,.question-set){break-inside:auto}
+ main .flow .copy .verse .aya{font-size:15pt}
+ html[lang=en] .appendix li{display:block;font:400 11pt/1.52 var(--book)}
+ .partno,.part h2,.copy h3,.copy h4{break-after:avoid}
+ .bookhead .plate,.art-note,.part .plate{break-inside:avoid}
+ .openings,.bar,.top,.notemenu,.art .full{display:none!important}
+}
