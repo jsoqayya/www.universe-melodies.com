@@ -1,0 +1,131 @@
+@font-face{font-family:BookLora;src:url('../../home/en/lora.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:BookLora;src:url('../../home/en/lora-bold.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:BookDisplay;src:url('../../home/en/playfair-display.woff') format('woff');font-style:normal;font-weight:400 900;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans-bold.woff') format('woff');font-weight:700;font-display:swap}
+html[lang=en],html[lang=en] :is(#chapter-opening,#part-1,#part-2,#part-3,#part-4,#part-5,#part-6,#part-7,#conclusion,#notes){
+ --book:BookLora,Georgia,TN,serif;--ui:BookUI,'Trebuchet MS',Arial,TS,sans-serif
+}
+html[lang=en]{--leading:1.78;--font-base:22px}
+html[lang=en][data-air=true]{--leading:2.06}
+body{font-kerning:normal}
+html[lang=en] :is(.reader,.leaf,.initial-leaf,.reading,.ending-copy,.endnotes){overflow-wrap:anywhere;word-break:normal}
+html[lang=en] #main :is(h1,h2,h3,h4,h5,h6,.def-title,.kicker,.byline,.author-line,.superline,.caption,figcaption,.cred){overflow-wrap:anywhere;text-wrap:balance;white-space:normal}
+#main .reader :is(h3,h4,h5) {line-height:1.36}
+#main :is(.leaf,.reading,.ending-copy) :is(p,li,.def-body){text-wrap:pretty}
+#main .reader .leaf bdi[lang=en],#main .book-text bdi[lang=en]{font:inherit}
+#main :is(.revelation,.scripture) .verse-run{font-size:1.17em}
+#main .verse-run{unicode-bidi:isolate;direction:rtl;font-size:1.12em;word-break:normal;overflow-wrap:normal}
+#main .arabic-word,#main dt bdi[lang=ar],a[hreflang=ar]{font-family:Amiri,TN,serif!important;direction:rtl;unicode-bidi:isolate;line-height:1.35;letter-spacing:normal}
+#main .arabic-word{font-size:1.16em}
+#main .bless{white-space:nowrap}
+#main .q-block{display:block;text-align:center;line-height:1.9;margin:.25em auto}
+#main .ayah-meaning{font-family:var(--book)!important;direction:ltr;unicode-bidi:isolate;white-space:normal;letter-spacing:normal;font-style:normal;font-weight:400}
+#main .ayah-meaning.long{display:block;font-size:calc(var(--size,var(--font-base)) * .95);line-height:1.65;margin:.62em auto .5em;max-width:44em;color:var(--title);text-wrap:pretty}
+#main .ayah-meaning.short{color:var(--accent);font-size:.94em;line-height:1.5}
+#main .q-credit{display:block;color:var(--sub);font:400 13px/1.6 var(--ui);text-align:center;margin-top:.65rem}
+#main .q-credit a{color:inherit;text-decoration:underline;text-underline-offset:.18em}
+#main .q-block .v-mark{display:inline-block;color:var(--brass);font:700 .68em var(--ui);padding:0 .23em;vertical-align:super}
+#main .verse-run .ay-end{direction:rtl;unicode-bidi:isolate}
+#main #glossary dt bdi{font-size:1.07em}
+#main :is(.panel,.callout,.leaf,.list) .note-copy{letter-spacing:normal}
+#main :is(.endnotes,.reading) :is(.source-link,.note-copy,.note-copy [lang=en]){overflow-wrap:anywhere}
+#main .endnotes :is(.note-copy,.note-copy p){line-height:1.68}
+#main .endnotes li:target{scroll-margin-top:calc(var(--head) + 22px)}
+html[lang=en] .floating,html[lang=en] .drawer,html[lang=en] .tc-ending,html[lang=en] .listen{direction:ltr}
+html[lang=en] .tc-ending :is(button,.tc-reply,label,.tc-label,.tc-refresh,.tc-more,.tc-list-status,.tc-prev,.tc-next){font-family:var(--ui)}
+html[lang=en] .tc-ending :is(input,textarea)::placeholder{direction:ltr;text-align:left}
+html[lang=en] .tc-ending :is(h2,h3,p,input,textarea){font-family:var(--book)}
+html[lang=en] .tc-reader-nav{--nav-font:700 14px/1.45 var(--ui)}
+html[lang=en] .tc-reader-nav :is(.tc-home,.tc-book,.tools .tool,.chapter){font-family:var(--ui)}
+html[lang=en] :is(.idx-label,.entries a span,.idx-root,.idx-group,.idx-cap,.branch,.toc-nav,.toc-nav span,.drawer-main,.settings .choices button,.dialog-head,.tool,.idx-group small){font-family:var(--ui);line-height:1.4;white-space:normal;text-wrap:pretty}
+html[lang=en] .entries a span{min-width:0;overflow-wrap:anywhere}
+html[lang=en] .progress i{transform-origin:left}
+html[lang=en] .idx-cap{white-space:nowrap}
+html[lang=en] .drawer-main :is(.idx-label,.major span){font-size:16px}
+html[lang=en] #main .cover,html[lang=en] #chapter-opening .initial-cover{direction:rtl}
+html[lang=en] #main .cover-text,html[lang=en] #chapter-opening .cover-copy>*{direction:ltr}
+html[lang=en] #chapter-opening .initial-cover .cover-copy{align-items:center;justify-content:center;text-align:center;width:min(49%,670px);margin:0 clamp(2%,calc((100% - 1420px)/2),24%) 0 auto;padding:2.1rem 1.3rem}
+#chapter-opening .initial-cover h1#chapter-title{font:700 clamp(30px,3.45vw,56px)/1.18 BookDisplay,var(--book);letter-spacing:-.017em;max-width:16ch;text-align:center;margin:.12em auto .38em}
+#chapter-opening .initial-cover .author-line{font:400 clamp(16px,1.36vw,22px)/1.5 var(--book);align-items:center}
+#chapter-opening .initial-cover .superline{font:700 clamp(13px,1vw,17px)/1.4 var(--ui);text-transform:uppercase;letter-spacing:.16em}
+html[lang=en] #main .volume-section:not(#part-7) .cover h2{font:700 clamp(22px,3.5vw,57px)/1.16 BookDisplay,var(--book);letter-spacing:-.015em;max-width:100%;margin:.38em 0 .46em;padding:0 4%;text-align:center}
+html[lang=en] #main .volume-section:not(#part-7) .cover h2 span{display:block;white-space:normal;font-size:.73em;line-height:1.24;letter-spacing:0;margin:.18em 0 0;max-width:100%}
+html[lang=en] #main .volume-section:not(#part-7) .cover h2 .primary{font-size:1em;line-height:1.16;color:#103e45}
+html[lang=en] #main #part-4 .cover h2 .topline{font-size:.62em;line-height:1.02}
+html[lang=en] #main .volume-section .cover .byline{font:400 clamp(15px,1.42vw,23px)/1.5 var(--book)}
+html[lang=en] #main .volume-section .cover .kicker{font:700 clamp(13px,1.05vw,16px)/1.4 var(--ui);letter-spacing:.13em;text-transform:uppercase}
+html[lang=en] #main #part-7 h2,html[lang=en] #main #conclusion h2{font:700 clamp(31px,3.7vw,52px)/1.25 BookDisplay,var(--book)}
+html[lang=en] #main #part-7 .cover{direction:ltr}
+html[lang=en] #main .leaf h3>span{white-space:normal;line-height:1.38}
+html[lang=en] .tc-reflect-form [readonly]{cursor:default}
+@media screen and (max-width:1050px){
+ html[lang=en]{--font-base:21px}
+ html[lang=en] #main :is(.leaf,.reading) :is(h3,h4){font-size:1.24em}
+}
+@media screen and (max-width:755px){
+ html[lang=en]{--font-base:20px;--leading:1.75}
+ html[lang=en] .tc-reader-nav :is(.tc-home,.tc-book,.tool){font-size:13px}
+ html[lang=en] #chapter-opening .initial-cover .cover-copy{width:54%;margin-right:0;padding:1.55em .65em}
+ #chapter-opening .initial-cover h1#chapter-title{font-size:clamp(25px,4.7vw,35px)}
+ #chapter-opening .initial-cover .superline{font-size:12px;margin-bottom:.5em;letter-spacing:.12em}
+ #chapter-opening .initial-cover .author-line{font-size:15px;gap:.28em}
+}
+@media screen and (max-width:620px){
+ html[lang=en] #main .volume-section:not(#part-7) .cover h2{font-size:clamp(28px,6.44vw,40px);margin:.36em auto .42em;max-width:98%}
+ html[lang=en] #main .volume-section .cover .byline{margin:0 auto .6em;font-size:17px}
+ html[lang=en] #main .reader :is(h3,h4){line-height:1.4}
+ #main .endnotes :is(.note-copy,.note-copy p,.note-copy a:not(.source-link)){font-size:17px}
+ #main .panel .ayah-meaning.long{font-size:1rem;line-height:1.64}
+}
+@media screen and (max-width:490px){
+ html[lang=en]{--font-base:19px}
+ html[lang=en] #chapter-opening .initial-cover .cover-copy{width:57%;padding:1.72em .65em 1.72em 0}
+ #chapter-opening .initial-cover h1#chapter-title{font-size:clamp(22px,6vw,29px);line-height:1.22}
+ #chapter-opening .initial-cover .author-line{font-size:clamp(12px,3.2vw,15px)}
+ #chapter-opening .initial-cover .superline{font-size:11px}
+}
+@media print{
+ html[lang=en]{--font-base:12pt!important;--size:12pt!important;--leading:1.58!important}
+ html[lang=en] #main .volume-section:not(#part-7) .cover h2{font-size:23pt}
+ html[lang=en] .tc-ending{display:none!important}
+ html[lang=en] #main .verse-run{font-size:14pt}
+ #chapter-opening .initial-cover h1#chapter-title{font-size:23pt}
+}
+html[lang=en] #main :is(#chapter-opening,#part-1) .citation{margin-inline:calc(-.84 * var(--inset))}
+html[lang=en] #main :is(.chapter,.byline){text-wrap:balance}
+html[lang=en] .tc-reader-nav .chapter{white-space:normal;line-height:1.3;text-align:center;font-size:13px;text-wrap:balance;max-height:3em}
+@media (max-width:1220px){html[lang=en] .tc-reader-nav .chapter{display:none}}
+@media (max-width:370px){html[lang=en] .tc-reader-nav :is(.tc-destinations a,.tools .tool){font-size:11.5px;padding-inline:6px}}
+.diagramstage{display:block;position:relative;width:100%;container-type:inline-size;overflow:hidden}
+.legend-layer{position:absolute;inset:1px;pointer-events:none;display:block;overflow:hidden}
+.legend-layer .diagram-key{display:flex;align-items:center;justify-content:center;position:absolute;font-family:BookUI,Arial,sans-serif;color:#12394a;line-height:1.01;font-weight:700;letter-spacing:-.015em;background:#fdfefb;text-align:center;white-space:nowrap}
+.legend-layer .k-ttl,.legend-layer .k-f{background:linear-gradient(103deg,#f8fcfa,#fffdfa);font-family:BookLora,Georgia,serif}
+.legend-layer .k-f{background:#fdfbf6}
+.legend-layer .k-no{background:#fff1d6;color:#996011;border-radius:50%}
+.legend-layer .k-s{font-weight:500;background:#fffdf7}
+.legend-layer .k-b{color:#295b84}.legend-layer .k-g{color:#006e6a}.legend-layer .k-p{color:#6e4483}
+.legend-layer :is(.k-pt,.k-ps,.k-psl){background:#efe9f6}
+.legend-layer :is(.k-bt,.k-bs,.k-bsl){background:#e4f1fa}
+.legend-layer :is(.k-mt,.k-ms,.k-msl,.k-m){background:#dff2ed}
+.legend-layer :is(.k-y,.k-ys){background:#fff0d2}
+.legend-layer .k-y{color:#885215}.legend-layer :is(.k-m,.k-mt){color:#006661}
+.legend-layer .k-bt{color:#215d89}.legend-layer .k-pt{color:#724f89}
+.legend-layer :is(.k-bs,.k-ms,.k-ps){font-weight:500}
+.diagram-modal .imgscroll .diagramstage{width:min(100%,113dvh);margin:auto;cursor:zoom-in}
+.diagram-modal.zoomin .imgscroll .diagramstage{width:max(100%,1230px);cursor:zoom-out}
+.diagram-modal .imgscroll .diagramstage img{max-width:none;max-height:none;width:100%;height:auto;display:block}
+.diagram-modal .legend-layer{inset:0}
+.diagram-modal.show-original .legend-layer{display:none}
+.diagram-modal .imgbar button{font:700 14px/1.3 var(--ui);padding:.54em .94em}
+[data-mode=night] .plate .legend-layer{filter:brightness(.82)}
+@media(max-width:650px){.diagram-modal.zoomin .imgscroll .diagramstage{width:845px}.diagram-modal .imgbar{gap:3px;padding:8px}.diagram-modal .imgbar button{font-size:12px;padding:.59em .73em}}
+html[lang=en] #main .quoted-paragraph .citation{margin-inline:0!important}
+html[lang=en] #main #part-6 .plate{margin-inline:auto}
+html[lang=en] .head .tc-reader-nav .brand-line .chapter{font:600 13px/1.3 var(--ui)!important;overflow:visible!important;white-space:normal!important;max-height:none;text-align:center;padding:0 0 0 10px}
+html[lang=en] .head .tc-reader-nav .brand-line .chapter i{display:none}
+html[lang=en] .head .tc-reader-nav .brand-line .chapter span{display:block;font-size:12.5px;color:var(--nav-ink)}
+@media screen and (max-width:1290px){ html[lang=en] .head .tc-reader-nav .brand-line .chapter{display:none!important}}
+@media screen and (min-width:1291px){html[lang=en] .head .tc-reader-nav .brand-line .chapter span{font-size:12px}}
+#main .caption bdi[dir=rtl], #main .plate figcaption {unicode-bidi:isolate}
+@media print{#main .diagramstage{break-inside:avoid}}
