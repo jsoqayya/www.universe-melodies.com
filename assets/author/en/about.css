@@ -1,0 +1,104 @@
+/* About the Author. Keep the Arabic edition’s grid and original artwork. */
+:root{--body-text:clamp(1.25rem,1.51vw,1.45rem)}
+.knot,.specialty,.picture-top button,.action-row a,.cert-links a,.license-text .terms{font-family:var(--sans)}
+.knot{font-size:clamp(.95rem,1.15vw,1.17rem);line-height:1.5;gap:10px}
+.knot i,.flourish i{transform:rotate(180deg)}
+.knot i:last-child,.flourish i:last-child{transform:none}
+.profile-copy h1{font:400 clamp(2.25rem,4.38vw,4.1rem)/1.16 'Book Playfair',Georgia,serif;letter-spacing:-.027em;margin:13px auto 17px;overflow-wrap:normal;text-wrap:balance}
+.specialty{font-size:clamp(1rem,1.25vw,1.21rem);line-height:1.5;max-width:29em;margin-inline:auto;text-wrap:balance}
+.career{line-height:1.7;font-size:clamp(1.15rem,1.43vw,1.435rem);text-wrap:pretty}
+.career:before{margin:clamp(15px,1.45vw,23px) auto}
+/* Preserve the Arabic composition. Keep the text and controls left-to-right. */
+@media screen and (min-width:761px){
+ .portrait-grid,.story,.origin,.idea{direction:rtl}
+ .portrait-grid>*,.story>*,.origin>*,.idea>*{direction:ltr}
+ .portrait{justify-self:end}
+ .portrait-grid{padding-block:clamp(56px,4.95vw,104px) clamp(68px,6.15vw,128px)}
+}
+@media(max-width:870px){.enhanced #menu{margin-inline-end:0}}
+
+.directory a{text-align:center;line-height:1.32}
+main h2,.reading h2{font-size:clamp(1.76rem,2.5vw,2.5rem);line-height:1.3;letter-spacing:-.025em}
+.story,.origin,.reading,.idea,.horizon{line-height:1.76}
+.story p,.origin p,.reading p,.license p,.idea li span{text-wrap:pretty}
+.story blockquote{font-size:1.15em;line-height:1.7}
+.top-link{left:auto;right:16px}
+.origin .ayah{display:block;margin:.68em 0 .72em;text-align:center;break-inside:avoid}
+.origin .verse{display:block;unicode-bidi:isolate;color:#09645a;font:700 1.38em/1.77 book,serif;text-wrap:balance}
+.origin .meaning{display:block;color:var(--forest);font-weight:700;line-height:1.55;text-wrap:balance}
+.origin .aya-ref{display:block;color:#765021;font:700 .73em/1.6 var(--sans);margin-top:.33em;unicode-bidi:isolate}
+.idea ul{line-height:1.63}
+.idea li .spark{transform:translateY(.035em)}
+.personal h2{line-height:1.25}
+.personal blockquote,.wings{line-height:1.72}
+.license p{font-size:clamp(1.12rem,1.38vw,1.25rem);line-height:1.7}
+.license h2{line-height:1.32;margin-bottom:.4em}
+.license-text .terms{line-height:1.7}
+.action-row svg.icon{transform:scaleX(-1)}
+.action-row a,.cert-links a{line-height:1.4;text-align:center}
+.related{gap:10px clamp(15px,2.1vw,32px);text-align:center;padding-inline:4%;text-wrap:balance}
+@media (min-width:871px) and (max-width:1060px){
+ .bar.wrap{width:94%;gap:10px}
+ .bar nav{gap:clamp(12px,1.52vw,17px)}
+ .bar nav a{font-size:.955rem}
+ .bar .tools{gap:10px}
+ #share span{display:none}
+}
+@media (min-width:761px) and (max-width:1000px){
+ .directory-row{gap:6px;width:95%}
+ .directory a{font-size:.86rem;gap:5px}
+ .directory a .icon{width:17px;height:17px}
+ .story,.origin,.idea,.reading{font-size:1.16rem}
+ .portrait-grid{gap:5.2vw;width:90%}
+ .profile-copy h1{font-size:4.46vw}
+ .career{font-size:1.1rem}
+ .story .illustration img{aspect-ratio:.82}
+ .wings{font-size:1.04em}
+}
+@media (max-width:1000px){.related span{flex-basis:100%}}
+@media (max-width:760px){
+ :root{--body-text:clamp(1.155rem,3.2vw,1.26rem)}
+ .knot{font-size:.95rem}
+ .career{font-size:clamp(1.09rem,4.65vw,1.23rem);line-height:1.7}
+ .specialty{font-size:1rem;max-width:26em}
+ .profile-copy h1{font-size:clamp(1.65rem,8.32vw,3.15rem);margin:10px auto 14px}
+ .directory-row{column-gap:18px}
+ .story h2,.origin h2,.reading h2,.idea>div:first-child h2{gap:11px}
+ main h2,.reading h2{font-size:clamp(1.56rem,5.6vw,2rem);margin-bottom:.52em}
+ .personal h2{font-size:1.36em}
+ .personal blockquote{font-size:1.035em}
+ .story blockquote{font-size:1.095em}
+ .top-link{right:4px}
+ .related{padding-inline:6%}
+ .action-row a{flex:1 0 44%}
+ .action-row svg,.cert-links svg{width:1.25em;height:1.25em}
+}
+@media(max-width:570px){
+ .seal{float:left;margin:0 12px 4px 0}
+ .license h2{font-size:clamp(1.34rem,5.4vw,1.58rem);line-height:1.24;text-wrap:balance}
+ .license-text>p{clear:both}
+ .license-text .terms{font-size:.94rem}
+}
+@media(max-width:480px){
+ .directory a{font-size:.875rem}
+ .directory-row{column-gap:15px}
+ .directory a .icon{width:17px;height:17px}
+ .action-row a{flex-basis:100%;font-size:.96rem}
+}
+@media(max-width:374px){
+ .directory-row{column-gap:13px}
+ .directory a{font-size:.85rem}
+ .directory a .icon{width:15px;height:15px}
+ .knot{gap:7px}
+ .origin .verse{font-size:1.28em}
+ .cert-links a{font-size:.89rem}
+ .cert-links small{font-size:.77rem}
+ .picture-top{padding-inline:10px}
+}
+@media print{
+ :root{--body-text:13pt}
+ .profile-copy h1{font-size:24pt}
+ .career,.specialty,.license p{font-size:12pt}
+ .story,.origin,.reading,.idea,.horizon,.wings{line-height:1.52}
+ .license h2,main h2,.reading h2{font-size:18pt}
+}
