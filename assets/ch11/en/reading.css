@@ -352,13 +352,13 @@ html[lang=en] #cover .title-art{margin-inline:auto}
 html[lang=en] .part.is-illus{direction:rtl}
 html[lang=en] .part.is-illus>.illustitle,html[lang=en] .part.is-illus>.frontispiece{direction:ltr}
 @media screen{
- /* Match the Arabic em-based padding without changing the English body size. */
- html[lang=en] .part.is-illus{font-size:var(--chosen-size,24px)}
+ /* Keep the Arabic frame dimensions even when the reader saves a different English text size. */
+ html[lang=en] .part.is-illus{font-size:24px}
  html[lang=en] .part.is-illus>.frontispiece{margin-left:auto;margin-right:auto}
- @media(max-width:1120px){html[lang=en] .part.is-illus{font-size:var(--chosen-size,23px)}}
- @media(max-width:755px){html[lang=en] .part.is-illus{font-size:var(--chosen-size,22px)}}
- @media(max-width:490px){html[lang=en] .part.is-illus{font-size:var(--chosen-size,21px)}}
- @media(max-width:360px){html[lang=en] .part.is-illus{font-size:var(--chosen-size,20px)}}
+ @media(max-width:1120px){html[lang=en] .part.is-illus{font-size:23px}}
+ @media(max-width:755px){html[lang=en] .part.is-illus{font-size:22px}}
+ @media(max-width:490px){html[lang=en] .part.is-illus{font-size:21px}}
+ @media(max-width:360px){html[lang=en] .part.is-illus{font-size:20px}}
 }
 
 html[lang=en] .part.is-illus .s{font:500 clamp(30px,3vw,40px)/1.21 var(--display);letter-spacing:-.012em;text-wrap:balance;hyphens:none}
