@@ -1,0 +1,251 @@
+@font-face{font-family:BookLora;src:url('../../home/en/lora.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:BookLora;src:url('../../home/en/lora-bold.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:BookDisplay;src:url('../../home/en/playfair-display.woff') format('woff');font-style:normal;font-weight:400 900;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:BookUI;src:url('../../home/en/dm-sans-bold.woff') format('woff');font-weight:700;font-display:swap}
+
+html[lang=en]{--main:BookLora,Amiri,Georgia,TN,serif;--display:BookDisplay,Amiri,Georgia,TN,serif;--ui:BookUI,BookLora,Amiri,Arial,TS,sans-serif;--book:var(--main);--leading:1.78;--font-base:22px;--note-size:max(18px,calc(var(--reading-size)*.91))}
+html[lang=en][data-air=true]{--leading:2.06}
+html[lang=en][data-font=amiri]{--book:BookUI,BookLora,Amiri,Arial,TS,sans-serif}
+body{font-kerning:normal}
+.bar .tc-reader-nav{--nav-font:700 14px/1.5 var(--ui);font-family:var(--ui)}
+.bar .tools{margin-right:0;margin-left:auto}
+.bar #current{font-family:var(--ui);border:0;border-left:1px solid var(--border);padding:0 0 0 16px;white-space:nowrap}
+#progress{transform-origin:left}
+.kicker{font:700 14px/1.5 var(--ui);text-transform:uppercase;letter-spacing:.13em}
+.aya,a[hreflang=ar],.ar-inline{font-family:Amiri,TN,serif;direction:rtl;unicode-bidi:isolate;font-weight:400;letter-spacing:normal;word-break:normal}
+a[hreflang=ar]{font-size:1.25em}
+.aya{color:var(--quran);overflow-wrap:normal;font-synthesis:none}
+html[lang=en] .aya{font-family:Amiri,TN,serif}
+.ayah-meaning{font-family:var(--main);font-weight:400;font-size:.96em;direction:ltr;unicode-bidi:isolate;color:var(--copper);line-height:1.62}
+.aya,.ayah-meaning{hyphens:none}
+.q-credit{display:block;font:400 14px/1.6 var(--ui);color:var(--dim);padding:.9em 0 .4em;text-align:center}
+.q-credit a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+#diary textarea,#excerpt,.rock p{font-family:var(--book);line-height:1.64}
+#contents :is(input,a,.subs,.tocrow){text-align:left}
+#contents a[lang=ar]{text-align:start}
+#contents .tocrow a{line-height:1.35;font-size:17px}
+#contents .subs a{font-family:var(--ui);line-height:1.42;font-size:15px;padding-block:9px}
+#contents .branch{flex-shrink:0}
+#contents .booklinks{flex-wrap:wrap}
+#contents .booklinks a{font-family:var(--ui)}
+.fonts button{font-family:var(--main);font-size:16px}
+.fonts button[data-font=amiri]{font-family:var(--ui)}
+#settings .pref,.actions,.modhead{gap:8px;flex-wrap:wrap}
+#settings .sz{direction:ltr}
+.tc-ending[dir=ltr]{direction:ltr;--tc-sans:var(--ui);--tc-serif:var(--main);text-align:left}
+.tc-ending .tc-page-arrow svg{transform:scaleX(-1)}
+.tc-ending .tc-pager a:first-child{text-align:left}
+.tc-ending .tc-pager a:last-child{text-align:right}
+.tc-ending .tc-pager a .tc-page-title,.tc-ending #comments h2,.tc-ending #comments h3{font-family:var(--display);line-height:1.3}
+.tc-ending .tc-reflect-form :is(input,textarea){text-align:left}
+.tc-ending .tc-reflect-intro p,.tc-ending .tc-reflect-form textarea{font-family:var(--main)}
+.tc-ending :is(button,label,.tc-compose,.tc-list-status,.tc-page-label,#tc-post-help){font-family:var(--ui)}
+.tc-ending :disabled{cursor:default}
+@media screen and (max-width:1100px){
+ .bar #current{display:none}
+}
+@media screen and (max-width:930px){
+ html[lang=en]{--font-base:21px}
+ .bar .tc-reader-nav .tools>:not(.tc-chapter) span{display:none}
+}
+@media screen and (max-width:680px){
+ html[lang=en]{--font-base:20px}
+ .bar .tc-reader-nav{--nav-font:700 13px/1.45 var(--ui)}
+ .bar .tc-reader-nav .tools{width:100%;padding-inline:0;margin:0;gap:3px}
+ .bar .tc-reader-nav .tools a[href="#notes"] span{display:inline}
+ .tc-ending #comments h2{font-size:25px}
+ .bar .tc-reader-nav .tools>:not(.tc-chapter){width:auto;gap:4px}
+}
+@media screen and (min-width:591px) and (max-width:680px){.bar .tc-reader-nav .tools>:not(.tc-chapter) span{display:inline}}
+@media screen and (max-width:490px){
+ html[lang=en]{--font-base:19px;--note-size:max(17px,calc(var(--reading-size)*.92))}
+ #settings .pref{padding-block:12px}
+ .tc-ending .tc-pager a{padding:12px}
+ .kicker{font-size:12px}
+ .bar .tc-reader-nav .tools{gap:1px}
+ #diary .actions button,#footnote .actions button{font-size:14px}
+ .bar .tc-reader-nav .tools>.tc-chapter{padding-inline:8px}
+}
+@media screen and (max-width:380px){
+ .bar .tc-reader-nav{--nav-font:700 12px/1.5 var(--ui)}
+ .bar .tc-reader-nav .tools>.tc-chapter{padding-inline:5px;gap:4px}
+ .bar .tc-reader-nav .tools a[href="#notes"]{padding-inline:2px}
+ .bar .tc-reader-nav .tools a[href="#notes"] span{display:none}
+ .bar .tc-reader-nav .tools>:not(.tc-chapter){padding-inline:5px}
+ .pref .colors button{padding-inline:6px}
+}
+@page{@top-left{content:"Hymns of the Universe";font:10pt BookLora,Georgia,serif;color:#185852}
+ @top-right{content:"Chapter 8 · The Islamic Tradition";font:9pt BookLora,Georgia,serif;color:#826132}}
+@page:first{@top-left{content:none}@top-right{content:none}}
+@media print{
+ html[lang=en]{--font-base:12pt;--reading-size:12pt;--leading:1.6}
+ main .reading,body{font-size:12pt;line-height:1.6}
+ .aya{font-size:15pt}
+ .tc-ending,dialog{display:none!important}
+}
+
+.tc-ending{--tc-sans:var(--ui);--tc-serif:var(--main);text-align:left}
+.tc-ending .tc-pager a[rel="prev"],.tc-ending #comments :is(h2,p),.tc-ending .tc-reflect-form :is(input,textarea)::placeholder{direction:ltr;text-align:left}
+.tc-ending .tc-pager a[rel="next"]{text-align:right}
+.tc-ending .tc-pager a[rel="prev"] .tc-page-arrow svg{transform:scaleX(-1)}
+.tc-ending .tc-pager a[rel="next"] .tc-page-arrow svg{transform:none}
+.tc-ending .tc-pager .tc-page-title{font-size:clamp(17px,1.6vw,21px);line-height:1.4}
+.tc-ending .tc-pager,.tc-ending #comments{height:auto;overflow-wrap:anywhere}
+.tc-ending .tc-pager a{min-width:0}
+@media screen and (min-width:681px) and (max-width:760px){.bar .tc-reader-nav{--nav-font:700 12px/1.4 var(--ui);gap:5px}.bar .tc-reader-nav .tools{gap:2px}}
+#contents #hits a{overflow-wrap:anywhere}
+#contents .subs[hidden]{display:none}
+#contents .subs{padding-inline-start:12px}
+#footnote .actions,#diary .actions{flex-wrap:wrap}
+#footnote .actions a{white-space:normal}
+
+html[lang=en]{--font:var(--book)}
+html[lang=en] .bookhead h1{font:400 clamp(35px,4.8vw,59px)/1.16 var(--display);margin:.19em auto .38em;max-width:18em;letter-spacing:-.012em}
+html[lang=en] .byline{font:400 clamp(17px,1.6vw,21px)/1.4 var(--main)}
+html[lang=en] .partno{font:700 14px/1.6 var(--ui);text-transform:uppercase;letter-spacing:.125em}
+html[lang=en] .part h2,html[lang=en] #title-notes{font:400 clamp(28px,3.5vw,46px)/1.24 var(--display);text-wrap:balance}
+html[lang=en] .openings{font:700 15px/1.5 var(--ui);row-gap:14px}
+html[lang=en] .openings>*{white-space:normal;max-width:100%;text-wrap:balance}
+main .flow .copy :is(h3,h4),main .flow .copy .cue{font-family:var(--book);line-height:1.37}
+html[lang=en] :is(.sources,.ext,.art-note,.partno,.notemenu,button){overflow-wrap:anywhere}
+html[lang=en] .notemenu a{font:600 14px/1.6 var(--ui)}
+html[lang=en] #memo,html[lang=en] #excerpt{font-family:var(--book);line-height:1.65}
+#contents .tocrow a{min-width:0;overflow-wrap:anywhere}
+#contents .subs a{white-space:normal}
+.art .full{left:auto;right:16px}
+@media screen and (max-width:700px){
+ html[lang=en] .partno{font-size:12px}
+ .bookhead .openings{gap:12px 16px}
+ .openings a:first-child{flex-basis:100%;border:0}
+ html[lang=en] #notes.appendix li{gap:5px;padding-inline:0}
+ .overview summary{max-width:100%}
+}
+@media screen and (max-width:390px){
+ .bookhead .openings{font-size:14px;gap:10px}
+ html[lang=en] .bookhead h1{font-size:30px}
+ html[lang=en] .part h2{font-size:26px}
+}
+@media print{
+ html[lang=en] .bookhead h1{font-size:28pt}
+ html[lang=en] .part h2,html[lang=en] #title-notes{font-size:22pt}
+ main .flow .copy,main .overview>div{font:400 12pt/1.52 var(--book)}
+ html[lang=en] .appendix li{display:block;font:400 11pt/1.52 var(--book)}
+ .partno,.part h2,.copy h3,.copy h4{break-after:avoid}
+ .bookhead .plate,.art-note,.part .plate{break-inside:avoid}
+ .openings,.bar,.top,.notemenu,.art .full{display:none!important}
+}
+html[lang=en] .print-nav{font-family:var(--book)}
+html[lang=en] .print-nav a{text-align:start}
+/* Chapter 8. Keep the Arabic chapter’s plates, prose blocks and story sequence. */
+html[lang=en] #main{font-synthesis:style}
+html[lang=en] .part h2>.kicker{margin-bottom:12px}
+html[lang=en] .bookhead h1{font-weight:500;line-height:1.15;max-width:17em}
+html[lang=en] .part h2,.appendix h2{font-weight:500}
+html[lang=en] .copy :is(p,li,blockquote,aside){text-wrap:pretty}
+html[lang=en] main .flow .copy :is(h3,h4,h5){line-height:1.36;text-wrap:pretty}
+html[lang=en] .copy .v{line-height:1.81;border-radius:4px 22px 4px 22px}
+html[lang=en] .copy .v::before{left:1em;right:auto}
+html[lang=en] .copy h3::before{left:0;right:auto}
+html[lang=en] .points li::before{left:.14em;right:auto;top:.77em}
+html[lang=en] .points li{padding-inline-start:.98em}
+html[lang=en] .flow .copy .part .art{border-radius:18px 18px 18px 68px}
+html[lang=en] .copy .activity{border-radius:20px 4px 20px 4px}
+html[lang=en] .copy .z,html[lang=en] .copy .d,html[lang=en] .copy .c{line-height:1.73}
+html[lang=en] .copy .w strong{margin-inline-end:.12em}
+html[lang=en] .copy .q{padding:.7em 1.1em .85em}
+html[lang=en] .aya,html[lang=en] .copy .aya{direction:rtl;unicode-bidi:isolate;font:400 1.26em/2.07 AQ,Amiri,TN,serif;font-synthesis:none;hyphens:none;color:var(--verse)}
+html[lang=en] .copy .ayat{display:block;text-align:center;padding-bottom:.26em}
+html[lang=en] .aya.inlinev{font-size:1.16em;line-height:1.95}
+html[lang=en] .ayah-meaning{direction:ltr;unicode-bidi:isolate;color:var(--verse);font-family:var(--book)}
+html[lang=en] .q>.ayah-meaning{display:block;line-height:1.62;color:var(--navy);text-wrap:pretty;font-size:1em}
+html[lang=en] .q>.source{margin-top:.65em;letter-spacing:.023em}
+.inline-meaning::before{content:"“"}.inline-meaning::after{content:"”"}
+.c .inline-meaning::before{content:"‘"}.c .inline-meaning::after{content:"’"}
+html[lang=en] :is(.copy,.appendix,#excerpt) bdi[lang=ar]{direction:rtl;unicode-bidi:isolate;font:400 1.16em/1.7 Amiri,TN,serif}
+html[lang=en] .art-note figcaption{font-size:max(17px,.93em);line-height:1.7}
+html[lang=en] .art-note b{display:block;margin-bottom:4px;text-wrap:pretty}
+html[lang=en] #detail-caption{white-space:pre-line;font-size:clamp(16px,1.6vw,21px)}
+html[lang=en] .appendix h2{font:500 clamp(27px,3.3vw,44px)/1.25 var(--display)}
+html[lang=en] .appendix .kicker{letter-spacing:.08em;text-wrap:balance}
+html[lang=en] .appendix li{font:400 var(--note-size)/1.68 var(--book)}
+html[lang=en] #excerpt{font-size:max(17px,var(--note-size))}
+html[lang=en] .modhead h2{font:700 20px/1.4 var(--book)}
+html[lang=en] #contents .subs .level-h3{font-size:17px}
+html[lang=en] #contents .subs .level-h5{font-size:15px}
+html[lang=en] #contents .find .ico{right:auto;left:32px}
+html[lang=en] #contents .find input{padding:10px 12px 10px 42px}
+html[lang=en] #contents .subs a{border-right:none;border-left:2px solid var(--border)}
+html[lang=en] #hits a{font:400 17px/1.6 var(--book)}
+html[lang=en] .booklinks a[lang=ar]{font:700 18px/1.5 TN,Amiri,serif}
+html[lang=en] .journal-open{max-width:100%;font-size:16px}
+html[lang=en] .top{left:auto;right:14px}
+html[lang=en] #conclusion .v{font:500 1.32em/1.52 var(--display);color:var(--inkgold);border-radius:0;text-align:center}
+@media screen and (max-width:680px){
+ html[lang=en] .openings{gap:5px 16px;font-size:14px}
+ html[lang=en] .openings a:first-child{flex-basis:auto}
+ html[lang=en] .bookhead h1{margin:10px auto 14px;font-size:clamp(30px,8vw,39px)}
+ html[lang=en] .part h2{font-size:clamp(26px,6.6vw,36px)}
+ html[lang=en] .copy .q{padding:.65em .69em .74em}
+ html[lang=en] .copy .q>.ayat{font-size:1.33em}
+ html[lang=en] .appendix li{gap:8px}
+ html[lang=en] .top{right:6px}
+ html[lang=en] .appendix .kicker:before,html[lang=en] .appendix .kicker:after{width:6vw;flex:none}
+ #settings .pref,.actions{padding-inline:13px}
+ html[lang=en] #contents .modhead{flex-wrap:nowrap}
+ .modhead{padding:15px}
+ .journalbody{padding:14px}
+}
+@media screen and (max-width:490px){
+ html[lang=en] .bookhead .openings{gap:6px;font-size:13px}
+ html[lang=en] .bookhead .openings a:first-child{flex-basis:100%;margin-bottom:4px}
+ .part h2>.kicker{font-size:13px}
+}
+@media print{
+ #main,html[lang=en] main .copy,html[lang=en] main .flow .copy p{font-size:12pt;line-height:1.56}
+ html[lang=en] main .flow .copy :is(.v,.d,.q,.c,.z,.activity){break-inside:auto}
+ html[lang=en] .copy .q .aya{font-size:15pt;line-height:1.8}
+ html[lang=en] .appendix li{font:400 11pt/1.45 var(--book)}
+ .art-note figcaption{font-size:11pt!important}
+ .appendix .reflinks{display:none}
+ .appendix li .refno{display:inline-block;float:left;margin-right:8pt;text-align:center}
+ .copy .source{break-before:avoid}
+ .bookhead,.print-nav,.part{break-inside:avoid}
+ body{overflow:visible}
+}
+.d .inline-meaning::before{content:"‘"}.d .inline-meaning::after{content:"’"}
+html[lang=en] .bookhead h1{max-width:16em;text-wrap:balance}
+html[lang=en] .flow .copy .q.multi>.ayah-meaning{text-align:left}
+html[lang=en] .flow .copy .q.multi>.ayat{text-align:right}
+html[lang=en] #pact .part .kicker{font:700 clamp(12px,1.3vw,15px)/1.4 var(--ui);letter-spacing:.09em;text-wrap:balance}
+#pact .kicker::before,#pact .kicker::after{max-width:9vw}
+html[lang=en] .appendix .reflinks a,html[lang=en] #excerpt .reflinks a{white-space:normal;overflow-wrap:anywhere;line-height:1.6;font-weight:500}
+html[lang=en] #conclusion .copy .signed{font:500 1.32em/1.48 var(--display)}
+html[lang=en] .q>.source,.q-credit{max-width:100%;text-align:center;text-wrap:balance;white-space:normal}
+html[lang=en] .q .q-credit{margin-top:.3em;letter-spacing:normal;font:400 .9em/1.5 var(--ui)}
+html[lang=en] #intro .copy .lead,html[lang=en] #pact .copy p{line-height:1.8}
+html[lang=en] main .flow .copy :is(h3,h4,h5),html[lang=en] .overview,html[lang=en] .flow .copy,html[lang=en] .appendix li,html[lang=en] #excerpt{overflow-wrap:anywhere}
+html[lang=en] .part h2,html[lang=en] #pact .part h2{overflow-wrap:break-word;hyphens:auto}
+html[lang=en] .nref{margin-inline-start:.22em}
+html[lang=en] #main .ayah-meaning{word-break:normal}
+html[lang=en] #main .aya{word-break:normal;overflow-wrap:normal;white-space:normal}
+html[lang=en] .appendix li>div{min-width:0}
+@media(max-width:680px){html[lang=en] #pact .part h2{font-size:clamp(23px,6.5vw,32px)}html[lang=en] #pact .kicker{gap:7px}html[lang=en] .q>.source{padding-inline:.4em}html[lang=en] .q .q-credit{font-size:14px}}
+@media print{html[lang=en] #pact .part h2{font-size:20pt}html[lang=en] .copy .q .ayah-meaning{font-size:12pt;line-height:1.55}html[lang=en] .copy .q .source{break-before:avoid}html[lang=en] #pact{padding:.9em}html[lang=en] #pact .copy p,html[lang=en] #intro .copy .lead{font-size:12pt;line-height:1.54}}
+/* Chapter 8. English and Persian verse, long headings and shared notes. */
+html[lang=en] .flow .copy h6{font:700 1em/1.53 var(--book);text-wrap:pretty;overflow-wrap:anywhere}
+html[lang=en] .flow .copy .poem{font:400 1em/1.65 var(--book);overflow-wrap:break-word}
+html[lang=en] .flow .copy .poem[lang=fa]{font:400 1.15em/2 Amiri,TN,serif;direction:rtl;unicode-bidi:isolate}
+html[lang=en] .flow .copy .poem figcaption{font:400 1em/1.35 var(--ui)}
+html[lang=en] .copy .couplet{grid-template-columns:repeat(2,minmax(0,1fr));gap:.9em}
+html[lang=en] .copy .poem .couplet+.couplet{padding-top:.55em}
+@container stanzas (max-width:29em){html[lang=en] .copy .couplet{display:block}html[lang=en] .copy .couplet+.couplet{margin-top:.35em;border-top:1px solid var(--border)}}
+@media screen and (max-width:680px){html[lang=en] .copy .couplet{display:block}html[lang=en] .copy .poem{padding-inline:.55em}}
+html[lang=en] .sws{font:400 1em/1 Amiri,TN,serif;unicode-bidi:isolate}
+html[lang=en] .notes-intro p{line-height:1.75;text-align:start}
+html[lang=en] #references bdi[dir=ltr]{direction:ltr;unicode-bidi:isolate;white-space:normal;overflow-wrap:anywhere}
+html[lang=en] .q>.ayah-meaning[data-q="28"]::after{content:'"'}
+html[lang=en] .inline-meaning[data-q="29"]::after{content:'"”'}
+html[lang=en] .inline-meaning[data-q="13"]::before,html[lang=en] .inline-meaning[data-q="13"]::after,html[lang=en] .inline-meaning[data-q="29"]::before{content:none}
+html[lang=en] .inline-meaning[data-q="29"]::after{content:'"'}
+@media print{html[lang=en] .copy .poem{break-inside:auto;font-size:12pt}html[lang=en] .copy .couplet{break-inside:avoid}html[lang=en] .flow .copy h6{font-size:12pt}html[lang=en] .flow .copy .poem[lang=fa]{font-size:15pt}}
