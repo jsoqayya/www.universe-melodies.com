@@ -498,3 +498,51 @@ html[lang=en] .tc-ending .tc-pager,.tc-ending .tc-page-copy{direction:ltr;text-a
  html[lang=en] #main .copy .q{break-inside:avoid}
  html[lang=en] #main .copy h4,html[lang=en] #main .copy h3{break-after:avoid}
 }
+
+/* Follow Chapter 14's Arabic type scale and artwork across the shared breakpoints. */
+@media screen{
+ html[lang=en]{--font-base:24px;--note-size:max(20px,calc(var(--reading-size) * .9))}
+ html[lang=en] #cover.bookhead{background:radial-gradient(ellipse at 30% 43%,color-mix(in srgb,var(--frame) 9%,transparent),transparent 57%)}
+ html[lang=en] #cover .titlecopy .orbit{width:clamp(140px,14.9vw,200px)}
+ html[lang=en] #cover .partno{font-size:clamp(14px,1.22vw,17px)}
+ html[lang=en] #cover h1{margin:.16em auto}
+ html[lang=en] #cover .subline{margin:.54em auto .48em}
+ html[lang=en] #cover .openings{gap:7px;flex-wrap:nowrap;align-items:stretch;margin-top:1.55em}
+ html[lang=en] #cover .openings :is(a,button){min-width:0;gap:5px;font:700 14.5px/1.35 var(--ui);padding:7px 5px;text-align:center;flex-basis:auto;margin:0}
+ html[lang=en] #cover .openings .start{padding-inline:13px}
+ html[lang=en] #cover .openings svg{flex-shrink:0}
+ html[lang=en] #main .copy h3.thinker{background:linear-gradient(to right,color-mix(in srgb,var(--frame) 10%,transparent),transparent)}
+ html[lang=en] #main .copy h3.thinker:target{border-left-color:var(--verdigris);background:linear-gradient(to right,color-mix(in srgb,var(--verdigris) 10%,transparent),transparent)}
+ html[lang=en] #main .part.illuminated .illustitle .kicker{display:flex;line-height:1.6;font-size:clamp(14px,1.22vw,17px)}
+}
+@media screen and (max-width:1120px){
+ html[lang=en]{--font-base:23px}
+ html[lang=en] #cover .openings .ico{display:none}
+ html[lang=en] #cover .openings :is(a,button){font-size:14px}
+}
+@media screen and (max-width:950px){
+ html[lang=en] #cover .titlecopy .orbit{width:132px}
+ html[lang=en] #cover .openings{gap:4px}
+ html[lang=en] #cover .openings :is(a,button){font-size:13px;padding-inline:5px}
+ html[lang=en] #cover .openings .start{padding-inline:9px}
+}
+@media screen and (max-width:755px){
+ html[lang=en]{--font-base:22px}
+}
+@media screen and (max-width:710px){
+ html[lang=en] #cover .titlecopy .orbit{width:113px}
+ html[lang=en] #cover h1{font-size:clamp(31px,8.35vw,41px);margin:.18em 0}
+ html[lang=en] #cover .subline{margin:.37em auto .3em}
+ html[lang=en] #cover .byline{font-size:15px;margin-bottom:19px}
+ html[lang=en] #cover .openings{margin-block:20px .2em;column-gap:5px}
+ html[lang=en] #cover .openings :is(a,button){font-size:14px}
+ html[lang=en] #main .part.illuminated .illustitle .kicker{font-size:14px}
+}
+@media screen and (max-width:490px){
+ html[lang=en]{--font-base:21px}
+ html[lang=en] #cover .openings{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:3px;max-width:400px}
+ html[lang=en] #cover .openings :is(a,button){padding:5px 3px;font-size:clamp(12.5px,3.35vw,14px)}
+ html[lang=en] #cover .openings .start{padding-inline:4px}
+ html[lang=en] #main .copy .q .txt .q-credit{overflow-wrap:anywhere}
+}
+@media screen and (max-width:360px){html[lang=en]{--font-base:20px}}
