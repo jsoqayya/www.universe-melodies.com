@@ -1,442 +1,510 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr" data-skin="paper" data-font="naskh">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conclusion: Concluding Hymns for the Symphony of Conscious Existence</title>
-    <style>
-        :root {
-            --primary-color: #2c3e50;
-            --accent-color: #8e44ad; /* Changed to purple for the conclusion/spiritual theme */
-            --text-color: #333;
-            --bg-color: #fdfdfd;
-            --box-quran-bg: #e8f6f3;
-            --box-quran-border: #1abc9c;
-            --box-science-bg: #eaf2f8;
-            --box-science-border: #3498db;
-            --box-quote-bg: #f9ebea; /* Slightly reddish/warm for emotional reflection */
-            --box-quote-border: #c0392b;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.8;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            margin: 0;
-            padding: 0;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            background-color: white;
-            box-shadow: 0 0 20px rgba(0,0,0,0.05);
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 60px;
-            border-bottom: 2px solid var(--primary-color);
-            padding-bottom: 20px;
-        }
-
-        h1 {
-            color: var(--primary-color);
-            font-size: 2.5em;
-            margin-bottom: 10px;
-            font-weight: 700;
-        }
-
-        h2 {
-            color: var(--accent-color);
-            font-size: 1.8em;
-            margin-top: 50px;
-            border-left: 5px solid var(--accent-color);
-            padding-left: 15px;
-        }
-
-        h3 {
-            color: var(--primary-color);
-            font-size: 1.4em;
-            margin-top: 30px;
-        }
-
-        p {
-            margin-bottom: 20px;
-            text-align: justify;
-        }
-
-        /* Distinctive Boxes for Important Text */
-        .box {
-            padding: 20px;
-            margin: 25px 0;
-            border-radius: 8px;
-            border-left-width: 6px;
-            border-left-style: solid;
-            position: relative;
-        }
-
-        .box-quran {
-            background-color: var(--box-quran-bg);
-            border-left-color: var(--box-quran-border);
-            font-style: italic;
-        }
-        
-        .box-quran::before {
-            content: "Islamic Text / Quran / Hadith";
-            font-size: 0.75em;
-            color: var(--box-quran-border);
-            text-transform: uppercase;
-            font-weight: bold;
-            display: block;
-            margin-bottom: 10px;
-        }
-
-        .box-science {
-            background-color: var(--box-science-bg);
-            border-left-color: var(--box-science-border);
-        }
-
-        .box-science::before {
-            content: "Scientific Insight";
-            font-size: 0.75em;
-            color: var(--box-science-border);
-            text-transform: uppercase;
-            font-weight: bold;
-            display: block;
-            margin-bottom: 10px;
-        }
-
-        .box-quote {
-            background-color: var(--box-quote-bg);
-            border-left-color: var(--box-quote-border);
-            font-weight: 500;
-        }
-
-        .toc {
-            background-color: #f8f9fa;
-            padding: 20px;
-            border-radius: 8px;
-            margin-bottom: 40px;
-            border: 1px solid #ddd;
-        }
-
-        .toc h3 {
-            margin-top: 0;
-        }
-
-        .toc ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
-
-        .toc li {
-            margin-bottom: 10px;
-        }
-
-        .toc a {
-            text-decoration: none;
-            color: var(--primary-color);
-            font-weight: 600;
-        }
-
-        .toc a:hover {
-            color: var(--accent-color);
-            text-decoration: underline;
-        }
-
-        blockquote {
-            font-style: italic;
-            color: #555;
-            border-left: 3px solid #ccc;
-            margin: 20px 0;
-            padding-left: 20px;
-        }
-
-        @media (max-width: 600px) {
-            h1 { font-size: 2em; }
-            h2 { font-size: 1.5em; }
-            .container { padding: 20px 10px; }
-        }
-
-        /* Chapter Navigation */
-        .chapter-navigation {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 60px;
-            padding-top: 40px;
-            border-top: 2px solid #e5e7eb;
-            gap: 20px;
-        }
-
-        .nav-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            padding: 14px 28px;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            font-family: 'Segoe UI', sans-serif;
-            font-size: 16px;
-        }
-
-        .btn-home {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
-        }
-
-        .btn-home:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
-        }
-
-        .btn-next {
-            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
-            color: white;
-            box-shadow: 0 4px 15px rgba(245, 87, 108, 0.3);
-        }
-
-        .btn-next:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(245, 87, 108, 0.4);
-        }
-
-        @media (max-width: 768px) {
-            .chapter-navigation {
-                flex-direction: column;
-            }
-            .nav-btn {
-                width: 100%;
-                justify-content: center;
-            }
-        }
-    </style>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="/assets/home/book-logo.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Concluding Hymns for the Symphony of Conscious Existence | Hymns of the Universe | Chapter 16 | Dr. Jameel Al-Suqayya</title><meta name="author" content="Dr. Jameel Al-Suqayya"><meta name="theme-color" content="#143742">
+<meta name="description" content="Ten years since I paused over a verse in Sūrat al-Isrāʾ. As Hymns of the Universe draws to a close, I return to the garden and to the star I told you about in the first chapter.">
+<link rel="canonical" href="https://www.universe-melodies.com/en/conclusion">
+<link rel="alternate" hreflang="ar" href="https://www.universe-melodies.com/conclusion">
+<link rel="alternate" hreflang="en" href="https://www.universe-melodies.com/en/conclusion">
+<link rel="prev" href="/en/chapter15">
+<meta property="og:locale" content="en_US"><meta property="og:type" content="article"><meta property="og:site_name" content="Hymns of the Universe">
+<meta property="og:title" content="Concluding Hymns for the Symphony of Conscious Existence | Hymns of the Universe"><meta property="og:url" content="https://www.universe-melodies.com/en/conclusion">
+<meta property="og:description" content="Ten years since I paused over a verse in Sūrat al-Isrāʾ. As Hymns of the Universe draws to a close, I return to the garden and to the star I told you about in the first chapter.">
+<meta property="og:image" content="https://www.universe-melodies.com/assets/conclusion/share.jpg">
+<meta property="og:image:alt" content="From the edge of the garden a man looks toward the star above the horizon. A village, a valley, and a mountain lie beneath a sky full of stars.">
+<link rel="preload" as="font" href="/assets/home/en/lora.woff" crossorigin="" type="font/woff">
+<link rel="preload" as="font" href="/assets/ch1/fonts/amiri.woff2" crossorigin="" type="font/woff2">
+<link rel="stylesheet" href="/assets/ch6/chapter.css">
+<link rel="stylesheet" href="/assets/reading-ar.css" media="screen">
+<link rel="preload" as="font" href="/assets/ch6/fonts/quran.woff2" crossorigin="" type="font/woff2">
+<link rel="stylesheet" href="/assets/ch6/reading.css">
+<link rel="stylesheet" href="/assets/ch7/chapter.css">
+<link rel="stylesheet" href="/assets/ch15/chapter.css"><noscript><style>#comments,.tools button,.openings button,.art .full,.journal-open{display:none!important}.art{cursor:default}@media screen{.print-nav{display:block;margin:1.7em auto;width:min(100%,var(--read-col))}.print-nav a{display:block;border-top:1px solid var(--border);font-size:.86em;padding:.28em 0}}</style></noscript><link rel="stylesheet" href="/assets/home/book-logo.css">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
-</head>
-<body>
-    <div class="tc-strip"><a class="tc-logo" href="/" aria-label="Hymns of the Universe, home"><img src="/assets/home/logo.svg" width="263" height="134" alt="Hymns of the Universe"></a><a class="tc-lang" lang="ar" hreflang="ar" href="../conclusion.html">العربية</a></div>
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/home/chapter-nav.css"><link rel="stylesheet" href="/assets/home/reflections.css"><link rel="stylesheet" href="/assets/conclusion/coda.css">
+<meta name="twitter:title" content="Concluding Hymns for the Symphony of Conscious Existence"><meta name="twitter:description" content="Ten years since I paused over a verse in Sūrat al-Isrāʾ. As Hymns of the Universe draws to a close, I return to the garden and to the star I told you about in the first chapter."><meta name="twitter:image" content="https://www.universe-melodies.com/assets/conclusion/share.jpg"><meta name="twitter:image:alt" content="From the edge of the garden a man looks toward the star above the horizon. A village, a valley, and a mountain lie beneath a sky full of stars."><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Chapter", "name": "Concluding Hymns for the Symphony of Conscious Existence", "position": 16, "url": "https://www.universe-melodies.com/en/conclusion", "inLanguage": "en", "author": {"@type": "Person", "name": "Dr. Jameel Al-Suqayya"}, "isPartOf": {"@type": "Book", "name": "Hymns of the Universe", "url": "https://www.universe-melodies.com/en/"}, "image": "https://www.universe-melodies.com/assets/conclusion/share.jpg", "description": "Ten years since I paused over a verse in Sūrat al-Isrāʾ. As Hymns of the Universe draws to a close, I return to the garden and to the star I told you about in the first chapter."}</script><link rel="stylesheet" href="/assets/conclusion/en/reading.css?v=83f852148f04"></head>
+<body><svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="rosette" viewBox="0 0 40 40"><path d="M20 1L25 8H32V15L39 20L32 25V32H25L20 39L15 32H8V25L1 20L8 15V8H15Z" fill="currentColor" stroke="currentColor"></path><path d="M20 6L24 16L34 20L24 24L20 34L16 24L6 20L16 16Z" fill="#fff4ce"></path><circle cx="20" cy="20" r="4" fill="#276459"></circle></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"></path></symbol><symbol id="i-contents" viewBox="0 0 24 24"><path d="M16 5H3m13 7H3m13 7H3"></path><path d="M20 5h1m-1 7h1m-1 7h1" stroke-width="2.8"></path></symbol><symbol id="i-notes" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14M6 9l2 .4M6 13l2 .4m8-4L18 9m-2 4.4 2-.4"></path></symbol><symbol id="i-reader" viewBox="0 0 24 24"><path d="M3 6h9m4 0h5M3 12h3m4 0h11M3 18h10m4 0h4"></path><circle cx="14" cy="6" r="2"></circle><circle cx="8" cy="12" r="2"></circle><circle cx="15" cy="18" r="2"></circle></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="m3 21 4-1L21 6l-3-3L4 17l-1 4Zm12-15 3 3M11 21h10"></path></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"></path></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"></path></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"></circle><path d="m15.5 15.5 5 5"></path></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"></path></symbol><symbol id="i-print" viewBox="0 0 24 24"><path d="M6 7V3h12v4M6 17H3V8h18v9h-3M6 14h12v7H6ZM17 11h1"></path></symbol><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"></path></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12l-5-5m5 5 5-5M4 15v5h16v-5"></path></symbol><symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"></circle><path d="m16 16 5 5M7 10h6m-3-3v6"></path></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"></path></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"></path></symbol></defs></svg><a class="skip" href="#intro">Skip to the text</a>
+<header class="bar"><div class="bar-inner tc-reader-nav"><a class="tc-logo brand" href="/en/" aria-label="Hymns of the Universe · Home"><img src="/assets/home/logo.svg" width="263" height="134" alt="Hymns of the Universe"></a><div class="tc-destinations" role="group" aria-label="Browse the book"><a class="tc-home" href="/en/"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2.7 10.5 8-7a2 2 0 0 1 2.6 0l8 7M5 9v10a2 2 0 0 0 2 2h3v-7h4v7h3a2 2 0 0 0 2-2V9"></path></svg>Home</a><a class="tc-book" href="/en/contents"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14M5 9l3 .5M16 9.5l3-.5"></path></svg>Book contents</a></div><span class="live" id="current">Chapter 16</span>
+<nav aria-label="Reading tools" class="tools"><button data-dialog="contents" aria-label="Chapter contents and search" title="Chapter contents and search" class="tool contents-btn tc-chapter" aria-haspopup="dialog" aria-controls="contents"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-contents"></use></svg><span>Chapter contents</span></button><a href="#notes" aria-label="Notes" title="Notes" class="tool "><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-notes"></use></svg><span>Notes</span></a><button data-dialog="diary" aria-label="Reflection journal" title="Reflection journal" class="tool jbtn"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-pen"></use></svg><span>Reflection journal</span></button><button data-dialog="settings" aria-label="Reading settings" title="Reading settings" class="tool settings-btn"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-reader"></use></svg><span>Reading settings</span></button></nav></div><div class="track" aria-hidden="true"><div id="progress"></div></div></header>
 
-<div class="container">
 
-    <header>
-        <h1>Concluding Hymns</h1>
-        <h2>For the Symphony of Conscious Existence</h2>
-    </header>
 
-    <div class="box box-quran">
-        "The seven heavens and the earth and whatever is in them exalt Him. And there is not a thing except that it exalts Allah by His praise, but you do not understand their way of exalting. Indeed, He is ever Forbearing and Forgiving.”
-    </div>
-
-    <p>... I felt as if something inside me had suddenly opened up.</p>
-    <p>It never occurred to me-even in my wildest dreams-that these scattered musings would become a whole book. It was just a thought that came to me and I wondered:</p>
-    <p>Is everything in this universe really praising God?</p>
-    <p>The verse was like a window that opened in a dark wall, and light poured in that I didn't expect. Paths of knowledge that I didn't know existed, doors of contemplation that I thought the human mind was incapable of breaking through.</p>
-    <p>And here I find myself today... I am writing the conclusion of a journey that may be longer than the life of the book itself.</p>
-
-    <div class="toc">
-        <h3>Chapter Sections</h3>
-        <ul>
-            <li><a href="#symphony">A symphony we don't hear</a></li>
-            <li><a href="#faith-science">Between faith and science A wondrous convergence</a></li>
-            <li><a href="#pulse">The pulse and song of the universe</a></li>
-            <li><a href="#quran-science">Between the verses of the Qur'an and the theories of science</a></li>
-            <li><a href="#research">The Journey of Research and Verification</a></li>
-            <li><a href="#prospects">Prospects for research and exploration</a></li>
-            <li><a href="#future">A vision of the future</a></li>
-            <li><a href="#next-steps">Next steps</a></li>
-            <li><a href="#human">Human and the Conscious Universe</a></li>
-            <li><a href="#return">Returning to God</a></li>
-            <li><a href="#final">The final conclusion of these hymns</a></li>
-        </ul>
-    </div>
-
-    <hr>
-
-    <h2 id="symphony">A symphony we don't hear</h2>
-    <p>Is it an exaggeration to say that the universe is playing a symphony? A symphony so perfect and creative that it almost pierces the heart with its grandeur?</p>
-    <p>In the hustle and bustle of our busy lives, we barely hear the faintest whisper of it. It's like standing in the middle of a great music festival and plugging our ears with our fingers, only to hear a faint echo of harmonious melodies.</p>
-    <p>That's what I wanted to do in this book, to make you feel and understand it... Removing some of the blinders, opening the closed windows in our souls, making us contemplate - even for a moment - the magnificent scene of the harmony of the universe with all its components.</p>
-    
-    <div class="box box-quote">
-        <p>Consciousness - as it seems to me now, after all this research - is not just an accidental phenomenon created by chance in our brain cells. Consciousness is the very essence of existence.</p>
-        <p>Yes! The universe is not a hollow, deaf matter. The universe is a living, conscious, sentient, sensitive, aware entity. It interacts intelligently with its surroundings, testifying every moment to the oneness and greatness of its Creator.</p>
-    </div>
-
-    <p>One early morning - with the dew still glistening on the leaves - I stood on my balcony admiring the dewdrops on the petals of a small flower. A strange question occurred to me: Are these crystalline drops conscious? Do they realize the beauty of their composition? Do they feel the sweetness of their existence?</p>
-    <p>It may seem like a silly question at first glance, but it became an obsession. It prompted me to dig into modern physics books... What I found there exceeded my expectations!</p>
-    <p>Through this book, I wanted to remove the blinders... To open hearts and eyes to a magnificent scene. From the tiny atom to the great galaxy, from the tiny cell to the complex organism, from the roaring seas to the majestic mountains... They are all singing the poem of existence.</p>
-    <p>They all beat in a single rhythm. Harmonious. Integrated. The whole of it is directed towards the Creator, the Almighty.</p>
-
-    <h2 id="faith-science">Between faith and science A wondrous convergence</h2>
-    <p>It is strange that there is a harmony between what science whispers today and what the Qur'an proclaimed fourteen centuries ago!</p>
-    <p>I remember an evening... I was sitting with one of my colleagues under a starry sky. He suddenly said to me: "Do you know that modern physics theories are getting closer and closer to the Qur'anic conceptualization of the universe?"</p>
-    <p>I stopped stargazing and looked at him... He was completely serious.</p>
-    <p>The shift in the twentieth century was radical in physics. From the mechanical model that prevailed in the age of Newton, to the quantum model that unveiled a universe more complex, mysterious, and fascinating than we ever imagined.</p>
-    <p>A universe governed not by rigid determinism, but by multiple possibilities and possibilities.</p>
-    <p>In my journey with this book, I found that consciousness is not exclusive to humans. It is pervasive in all atoms of existence.</p>
-    <p>It manifests itself in the solid stone that appears to be rigid ... in the plant that grows towards the sun ... in the little ant that knows its way to its colony. In the little ant that knows its way to its colony... In the distant star that sends its radiation across the vastness of space.</p>
-    <p>They are all different expressions of a single consciousness that pervades everything. They are all diverse praises to the Great Creator.</p>
-    
-    <div class="box box-science">
-        <p>As we talked about in the chapters of the book, quantum physics has revealed an astonishing world of cosmic entanglement. Particles that remain interconnected and interact, even when separated by millions of light years!</p>
-        <p>This suggests that the separation we feel in our physical world is an illusion. The deepest truth of existence is unity and interconnectedness. It is as if the whole universe is one harmonious organism, whose parts are connected to each other in an intricate web of relationships and interactions.</p>
-    </div>
-
-    <p>What I wanted to prove through this book is not only the harmony and praise of the universe, but also the deep harmony between faith and science... between revelation and reason between religion and modernity.</p>
-    <p>In recent centuries, a misconception has prevailed: That science and religion are contradictory, and that every scientific advance is a victory for materialism at the expense of faith.</p>
-    <p>This is completely wrong!</p>
-    <p>Real science, as it deepens and expands, shows us more signs of creativity in creation, and more signs of purpose and design in the universe.</p>
-    <p>The twentieth century witnessed a radical transformation in physics. From the rigid mechanical model of the Newtonian era, to the mysterious quantum model that has revealed a universe more complex, mysterious and fascinating than we ever imagined.</p>
-    <p>A universe governed not by rigid determinism, but by probability and possibility. A universe in which the observer is not separate from the observed phenomenon, but influences it by simply observing it. A universe in which particles are intertwined across time and space, as if they are aware of each other and respond to each other.</p>
-    <p>This major shift in the scientific view of the universe has revealed new dimensions in understanding consciousness and its role in existence. Whereas in the classical materialist model, consciousness was merely a secondary phenomenon resulting from chemical reactions in the brain, in the new quantum model it has become more fundamental and essential.</p>
-    <p>Some contemporary scientific theories even suggest that consciousness may be the basic fabric of existence, and that matter itself is only a manifestation of this universal consciousness.</p>
-    <p>This coincides perfectly with the Qur'anic vision, which tells us that the entire universe is harnessed to God, praising Him and following His will. A vision that places consciousness and will at the center of existence, not at its margins. It sees the universe as a manifestation of the Creator's wisdom and power, not as a deaf machine running according to blind laws.</p>
-
-    <h2 id="pulse">The pulse and song of the universe</h2>
-    <p>The universe is, in essence, conscious and aware. It breathes, moves, listens and responds. And perhaps more than we realize.</p>
-    <p>Once, on a visit to a nature park, I sat alone under a tall tree. I closed my eyes and tried to listen with my whole being.</p>
-    <p>Suddenly, I felt a strange pulse in the air around me. It was as if the tree was breathing, the earth was whispering, and the breeze was telling a story.</p>
-    <p>I can't describe it, but it filled me with the certainty that the outwardly silent universe is teeming with life, movement, and consciousness.</p>
-    <p>I spoke to my wife one evening about the idea of consciousness in everything, and she smiled a smile... filled with both doubt and wonder at the same time.</p>
-    <p>She said: "Do you think that a stone is aware of its existence?"</p>
-    <p>I contemplated her question for a moment, then said: "I think it possesses a form of consciousness that we cannot perceive with our limited senses. Isn't the stone composed of atoms? And at the heart of each atom lies a moving world of subatomic particles whose strange behavior quantum physics reveals to us?"</p>
-    
-    <div class="box box-quote">
-        <p>The most profound thing we explored in this book is the living pulse that runs through the veins of the universe, from the smallest atom to the largest galaxy. A pulse that carries within it the secrets of creation, the secrets of the relationship between the Creator and the created, and the secrets of the purpose of existence.</p>
-        <p>We discovered that the universe, deep down, is conscious and aware. It listens and responds, interacts and communicates. This cosmic consciousness is not separate from our human consciousness, but is connected to it, embedded in it. It is as if we are drops from the infinite sea of divine consciousness, momentarily separated from it only to return to it in the end.</p>
-    </div>
-
-    <h2 id="quran-science">Between the verses of the Qur'an and the theories of science</h2>
-    <p>What struck me the most in my research journey was the amazing compatibility between what modern science reveals and what the Qur'an tells us.</p>
-    <p>Quantum physics reveals a wondrous world of cosmic entanglement, where particles remain connected and affect each other despite vast distances, as if they were communicating in an invisible language.</p>
-    <p>I was talking to a physicist one day about "quantum entanglement," and I asked him: "Isn't it strange that particles separated by worlds and universes can interact?"</p>
-    <p>He said something I didn't expect: "What we are discovering today makes me wonder... whether the entire universe is one interconnected body, and that the apparent separation between its components is an illusion?"</p>
-    <p>I paused at this answer...</p>
-    <p>In this book, we have been able to show the deep and surprising compatibility between the Qur'anic vision of the universe and the findings of modern scientific theories.</p>
-    <div class="box box-science">
-        <p>Quantum physics has revealed a strange world of cosmic entanglement, where particles communicate with each other across vast distances and are instantly affected by each other beyond the boundaries of time and space, as if they belong to a single integrated entity.</p>
-        <p>Recent biological studies have shown that living cells possess a kind of intelligence and cognition. They can sense and interact with their surroundings and make complex decisions that cannot be explained by mere random chemical reactions.</p>
-    </div>
-    <p>The cells communicate with each other in a complex language, and work in harmony like a musical orchestra, where each player plays his role perfectly, within an integrated tapestry of melodies and harmonies.</p>
-    <p>Recent cosmological theories have revealed an amazingly finely balanced universe, as if it were specifically designed to host life and consciousness. If any of the fundamental physical constants were to change even a tiny fraction of a percent, there would be no habitable universe. It is as if the universe already knew it would host consciousness, as if consciousness was part of the "plan" from the beginning.</p>
-    <p>All these modern scientific discoveries and theories miraculously intersect with the Quran's vision of the universe, a book that tells us that inanimate objects swim, trees prostrate, mountains bow, the sun, moon, stars and everything in the universe moves according to a tight divine order, and speaks of the oneness and greatness of the Creator.</p>
-
-    <h2 id="research">The Journey of Research and Verification</h2>
-    <p>The journey of writing this book was not easy. It took me years of research and exploration.</p>
-    <p>I remember long nights spent in front of the computer screen... Scrolling through dozens of websites and research papers... I read what physicists have come up with in their latest theories... I absorb what biologists have discovered in the behavior of cells... And what astronomers have deduced from the properties and laws of the universe.</p>
-    <p>I was moving between multiple sources like a bee between flowers, sipping the nectar of knowledge from here and there, and trying hard to weave from these scattered information an integrated fabric, linking the verses of the Qur'an with the data of modern science, honestly, accurately, and without pretense.</p>
-    <p>How many times have I tossed my papers aside and said to myself: "This research is bigger than me"!</p>
-    <p>But my longing to discover more about this wondrous universe and its praise kept me going.</p>
-    <p>I did not want to present the reader with mere self-reflections or personal impressions, but rather an integrated picture, based on solid scientific foundations and drawing on contemporary human knowledge in various fields.</p>
-    <p>I have been careful to be accurate in reporting scientific opinions and theories, to be honest in attributing statements to their owners, and to be objective in presenting different points of view.</p>
-    <p>I did not seek to adapt science to serve a preconceived idea, but rather followed the scientific method of thinking and investigation, believing that scientific truth, if reached with integrity and impartiality, cannot conflict with the truth of faith, because their source is one and the same.</p>
-    <p>I used dozens of specialized scientific sources and references and reviewed hundreds of researches and studies to compile the material for this book. My first concern was to provide accurate and reliable information that stands up to scientific criticism and is consistent with contemporary knowledge.</p>
-    <p>At the same time, I made sure to formulate this information in a literary style that addresses the heart as well as the mind, and evokes feelings of amazement and admiration in the face of the greatness of creation and the splendor of divine creativity.</p>
-    <p>Real science does not kill poetry and the sense of beauty, but rather deepens and deepens it, and opens wider and wider horizons.</p>
-
-    <h2 id="prospects">Prospects for research and exploration</h2>
-    <p>Despite the ideas, theories, and concepts presented in this book, I realize that the journey is just beginning, and that the road is still long and full of discoveries.</p>
-    <p>There are questions on my mind: How can human consciousness interact with the larger cosmic consciousness?</p>
-    <p>Can humans develop their cognitive abilities to sense and hear the praise of the beings around them? How can science develop its tools and concepts to explore the depths of consciousness and its deepest secrets?</p>
-    <p>Many questions remain unanswered: How does human consciousness interact with the larger cosmic consciousness?</p>
-    <p>How can humans communicate with the universe and listen to its songs?</p>
-    <p>When I was on an airplane one day, as it broke through the cloud layers, I looked out the window at the white sea of clouds and wondered: "Do these clouds have a consciousness of their own? Do they feel the touch of the airplane as it makes its way through?"</p>
-    <p>It may sound naïve or poetic, but theories of universal consciousness make it a rigorous scientific question worth exploring.</p>
-    <p>How can science develop its tools and concepts to explore the depths and mysteries of consciousness?</p>
-    <p>How can humans achieve greater harmony with the universe and its laws, rather than constant conflict with it?</p>
-    <p>These and other questions open the door for future generations of researchers, scholars and thinkers to continue the journey of exploration and discovery. It is my hope that this book will be a torch that will light some of the way and inspire them to continue their research and investigation.</p>
-
-    <h2 id="future">A vision of the future</h2>
-    <p>I see before me a critical crossroads: Either humanity will continue on the path of separation and alienation, considering itself the master of nature and the owner of the universe, and escalating its senseless war on the environment and the biosphere.</p>
-    <p>Or they can choose the path of harmony, realizing that they are part of a larger whole, and that their happiness and survival are inextricably linked to the well-being of the entire universe.</p>
-    <p>One evening I stood on the seashore... I contemplated the waves crashing and the stars twinkling in the clear sky... I wondered: "What awaits humanity in the future? How will man's relationship with the conscious universe evolve in the coming decades and centuries?</p>
-    <p>In recent years, I have noticed signs of hope in choosing the second path. A cognitive and spiritual awakening in global societies, a growing realization of the importance of environmental conservation and living in harmony with nature. A renewed interest in ancient wisdom and religious texts, which have long emphasized the unity of existence and the interconnectedness of beings.</p>
-    <p>The biggest indicator of this awakening is the growing convergence between science and spirituality, between physics and metaphysics. After centuries of separation and hostility, we are witnessing a constructive dialogue between these two fields, and a growing realization that they are two sides of the same coin: The search for the ultimate truth of existence.</p>
-    <p>I believe that this convergence will deepen and expand in the future, and will lead to a deeper and more comprehensive understanding of the conscious universe and its relationship with man. In the coming decades, we may witness a new cognitive revolution that radically changes our understanding of consciousness, matter, and life, and opens up new horizons of knowledge and realization.</p>
-    <p>At the conclusion of this future vision, what do we foresee? How will man's relationship with the conscious universe evolve in the coming decades and centuries?</p>
-
-    <h2 id="next-steps">Next steps</h2>
-    <p>There are several promising areas of research that could develop in the future and contribute to deepening our understanding of cosmic consciousness and its chanting:</p>
-    <ol>
-        <li><strong>Physics of Consciousness:</strong> Developing more accurate and comprehensive scientific theories to understand the relationship between consciousness and matter, and the role that consciousness plays in shaping physical reality.</li>
-        <li><strong>Quantum Neuroscience:</strong> Exploring quantum phenomena in the human brain and how they contribute to the formation of consciousness and cognition. Great research... But very complex!</li>
-        <li><strong>Cosmic Language:</strong> Deciphering the language in which the universe communicates, and discovering patterns of communication between different levels of existence. Do atoms have a language? Do stars talk? Questions that seem fanciful, but they may be the key to the future.</li>
-        <li><strong>Scientific Interpretation of Qur'anic Texts:</strong> Re-reading religious texts in light of the discoveries of quantum physics and consciousness, to extract deeper and more comprehensive meanings. A very fertile field for research!</li>
-        <li><strong>Practical Applications of Cosmic Consciousness:</strong> Developing techniques and practices that enable humans to utilize cosmic consciousness in their daily lives and achieve greater harmony with the universe and its laws.</li>
-    </ol>
-
-    <h2 id="human">Human and the Conscious Universe</h2>
-    <p>At the center of this vision, what is the place of the human being?</p>
-    <p>I explain throughout the book that humans occupy a special place in the cosmic consciousness system. Not because he is superior to other creatures, but because he possesses a unique capacity for conscious choice and free will.</p>
-    <p>While all creatures praise God by their innate and inspired nature, man alone has the freedom to join or deviate from this cosmic symphony.</p>
-    <p>This freedom is the basis of his mandate and test, and is the essence of his God-given caliphate on earth.</p>
-    <p>I meditate a lot on the meaning of man being "God's successor on earth"... and I see that this meaning is much deeper than what is commonly believed.</p>
-    <p>The caliph is the one who carries the trust of the one who created him, and works according to his will and will. If the whole universe swims in the praise of God, man is required to be the leader of this symphony, aware of its harmony, contributing to its harmony, not destroying its order and disrupting its harmony.</p>
-    <p>This freedom is the center of the mandate and test, and the basis of the caliphate that God gave to man on earth. God entrusted man with the earth and made him a caliph in it, and endowed him with the knowledge and ability to enable him to build and reform it.</p>
-    <p>But man, in his obliviousness and immersion in materialism, often forgets this trust, and uses his abilities to corrupt instead of reform, and to destroy instead of build.</p>
-    <p>Perhaps this obliviousness is the cause of the environmental, social and spiritual crises that the world suffers from today. When man becomes detached from his cosmic consciousness and forgets his belonging to the greater whole, he becomes an alienated, rootless being, living in constant conflict with nature, himself, and others.</p>
-    <p>The cure for this alienation lies in restoring man's cosmic consciousness and realizing that he is not separate from the universe, but is part of it, belongs to it, and is in harmony with it.</p>
-    <p>This is the essence of the message we have tried to present in this book: To help man regain his belonging to the universe, sense his unity with all creatures, and consciously and willingly join the symphony of cosmic praise.</p>
-
-    <h2 id="return">Returning to God</h2>
-    <p>From here the circle of existence is complete, back to the starting point: God Almighty, the One and Only Creator, the source of all consciousness and the beginning of all existence.</p>
-    <p>As we started from Him, so we return to Him. As the universe emerged from His will and consciousness, so it will ultimately return to Him.</p>
-    <div class="box box-quran">
-        This great truth is emphasized by the Holy Qur'an in many verses, including: "He is the First and the Last, the First and the Last, the Outer and the Inner, and He is all-knowing.
-    </div>
-    <p>Thus, the circle of existence is complete, and returns to the starting point: God the Creator, the One and Only, the source of all consciousness, the source of all existence. As we started from Him, so shall we return to Him. Just as the universe emerged from His will and consciousness, it will ultimately return to Him .</p>
-    <p>Perhaps man's greatest goal, and his highest purpose in this life, is to realize this truth with all his being: He is from God, to God, and by God. He should live his whole life in the light of this truth, so that he can be a true slave of God and his true successor on earth.</p>
-    <p>I remember a strange situation that happened to me on a cold winter night. I was walking alone in a park near my house... There was silence and stillness.</p>
-    <p>I stood staring up at the clear sky, and suddenly, I had a strange sense of mortality. A feeling that I was but a fleeting ripple in the ocean of eternal existence.</p>
-    <p>It was confusing and disconcerting at first, then gradually turned into a profound sense of peace and tranquility. It was as if I realized for a moment that I am not separate from this whole, but part of it, and that there is no reason to fear "annihilation", because it is actually "return" and "connection".</p>
-    <p>This true servitude is not slavery or enslavement, as some may imagine, but a true liberation from the bondage of passions and desires, and from the prison of ego and self.</p>
-    <p>It is the emancipation of the soul from the shackles of matter, and the release of human consciousness to merge with the cosmic consciousness and integrate into the great symphony of existence.</p>
-    <p>With this realization, this belonging, and this harmony, man achieves his true happiness and his desired perfection. In this realization, in this belonging, in this harmony, man achieves his true happiness and perfection.</p>
-
-    <h2 id="final">The final conclusion of these hymns</h2>
-    <p>Thus, I come to the conclusion of this journey of knowledge... The journey of exploring the hymns and praises of the universe. A journey that began as a flash of thought and ended as a book.</p>
-    <p>I do not claim that I have reached the end or realized the end, as the subject is too deep and broad for a book or a mind to grasp. But I have tried to present an integrated vision that combines the originality of revelation with the modernity of science, and links the heritage of the past with the future of knowledge.</p>
-    <p>I come to the conclusion of this exciting journey of knowledge, a journey that explores the hymns of the universe and its monads. A journey that began with a simple meditation on a Qur'anic verse and extended to encompass vast horizons of science, knowledge and faith.</p>
-    <p>I hope that I have succeeded in transmitting some of the notes of this cosmic music to your heart and mind, dear reader. If this book has any merit, it is that it may make you listen, if only for a moment, to the songs of the universe around you, and realize that you are not a stranger in this existence, but an integral part of it, belonging to it, and it belongs to you.</p>
-    <p>If there is one final message I would like to leave with you, dear reader, it is this: Listen to the hymns of the universe around you, listen to the voice of the Creator in the depths of your heart, and consciously and willingly join the symphony of cosmic praise.</p>
-    <p>The whole universe is praising its Lord and testifying to His oneness and greatness. Let it be your own note in this great symphony, and let it be your own tasbih in this majestic cosmic procession: tasbih day and night.</p>
-    <p>The question I leave for future generations of researchers and thinkers: How can man develop his cognitive and spiritual abilities to become more in tune with the conscious universe and in harmony with the great symphony of existence?</p>
-    <p>In the end, I would like to conclude this journey with a word of thanks and gratitude:</p>
-    <p>Thanks first and foremost to God, who inspired this idea and helped me turn it into a book. Without His guidance and favor, I would not have been able to accomplish this work.</p>
-    <p>Thanks also go to all those who contributed to bringing this book to light, including researchers, scholars and thinkers, whose ideas enlightened me and whose efforts benefited me. And to every friend, teacher and colleague who encouraged and supported me on this journey.</p>
-    <p>Thank you, kind reader, for giving me your time and attention and sharing this exciting intellectual journey with me. I hope that you enjoyed it as much as I did, and that you found something in it that enriches your knowledge, deepens your faith, and broadens your horizons of awareness.</p>
-    <p>Finally, I hope that this book is a modest contribution to the enrichment of human knowledge and a small step on the vast path of truth. I hope it will inspire other researchers and thinkers to continue to explore this fertile field, dive into the depths of cosmic consciousness, and discover more of its secrets and wonders.</p>
-    <p>Until we meet soon, in other knowledge journeys and new intellectual horizons, in which we will explore together more secrets of existence, and contemplate more signs of the Creator in the horizons and in the souls.</p>
-    <p>The universe may be greater than our minds can contain, and deeper than our understandings can grasp, but we will still seek to explore its secrets, listen to its hymns, and merge into its eternal symphony.</p>
-    <p>How beautiful it is to be part of this great cosmic epic, and how wonderful it is to join the chorus of praise in the eternal procession of existence!</p>
-    
-    <div class="box box-quran">
-        The seven heavens, the earth, and those who are in them ۚ and there is nothing but praise in His praise, but you do not understand their praise. ۗ He was wise and forgiving [Al-Isra: 44].
-    </div>
-
-    <div class="box box-quote" style="text-align: center;">
-        <p>O Allah, make this work purely for Your face, and make it a cause for the conversion of hearts, the enlightenment of minds, and the purification of souls.</p>
-        <p>Our last supplication is that praise be to Allah, the Lord of the Worlds.</p>
-    </div>
-
-    <div class="chapter-navigation">
-        <a href="index.html" class="nav-btn btn-home">
-            <i class="fas fa-home"></i> Back to Home
-        </a>
-        <a href="contents.html" class="nav-btn btn-next">
-            <i class="fas fa-list"></i> Table of Contents
-        </a>
-    </div>
-
+<main id="main">
+<div class="bookhead" id="cover" data-current="Chapter 16">
+<div class="titlecopy"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><div class="partno"><span>Chapter 16</span></div>
+<h1><span>Concluding Hymns</span> <span>for the Symphony of Conscious Existence</span></h1>
+<p class="byline">Dr. Jameel Al-Suqayya</p></div>
+<figure class="plate title-art" data-plate="0" id="cover-art"><button type="button" class="art zoomable cover-view" data-art="A Night in the Garden" aria-label="Enlarge A Night in the Garden" aria-haspopup="dialog"><img src="/assets/conclusion/night.webp" width="1024" height="1536" srcset="/assets/conclusion/night-sm.webp 550w, /assets/conclusion/night.webp 1024w" sizes="(max-width:710px) min(75vw,32vh), (max-width:980px) 41vw, 438px" data-preview="/assets/conclusion/night-sm.webp" loading="eager" fetchpriority="high" decoding="async" alt="A man gazes at a bright star from a mountainside garden. A path runs beneath an olive tree. The windows of Yemeni houses glow in the winter night." draggable="false"><span class="full"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-expand"></use></svg></span></button><figcaption class="plate-signature"><span>A Night in the Garden</span></figcaption></figure>
+<div class="welcome"><span id="toc" aria-hidden="true"></span>
+<nav class="openings" aria-label="Chapter links"><a href="#intro" class="start">Start reading<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"></path></svg></a><button type="button" data-dialog="contents" id="chapter-map" aria-haspopup="dialog"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-contents"></use></svg>Chapter contents</button><button type="button" data-dialog="album" aria-haspopup="dialog"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"></rect><path d="m3 16 6-6 7 8M14 15l3-3 4 4"></path><circle cx="15.3" cy="8.5" r="1.2"></circle></svg>Gallery</button></nav>
+<a id="resume" class="resume" hidden=""></a></div>
 </div>
+<nav class="print-nav" aria-label="Chapter contents for printing"><p>Concluding Hymns</p><a href="#intro"><span>Ten Years!</span><b></b></a><a href="#symphony"><span>A Symphony We Cannot Hear</span><b></b></a><a href="#faith"><span>Faith and Science… A Remarkable Convergence</span><b></b></a><a href="#pulse"><span>The Pulse of the Universe and Its Hymns</span><b></b></a><a href="#signs"><span>Between the Verses of the Qur’an and the Theories of Science</span><b></b></a><a href="#journey"><span>A Journey of Research and Verification</span><b></b></a><a href="#horizons"><span>Prospects for Research and Discovery</span><b></b></a><a href="#future"><span>A Vision for the Future</span><b></b></a><a href="#steps"><span>The Next Steps</span><b></b></a><a href="#human"><span>Humanity and the Conscious Universe</span><b></b></a><a href="#return"><span>Returning to Allah</span><b></b></a><a href="#conclusion"><span>The Very Last Notes of These Hymns</span><b></b></a><a href="#notes"><span>Notes and Sources</span><b></b></a><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg></nav>
+<div class="flow chapter-body"><details id="contents-outline" class="overview" data-current="Outline of the Conclusion"><summary>Outline of the Conclusion <span>· Original page numbers</span></summary><div id="outline-index"><a href="#intro" class="olink"><span class="txt">Ten Years!</span><b>751</b></a><a href="#symphony" class="olink"><span class="txt">A Symphony We Cannot Hear</span><b>751</b></a><a href="#faith" class="olink"><span class="txt">Faith and Science… A Remarkable Convergence</span><b>753</b></a><a href="#pulse" class="olink"><span class="txt">The Pulse of the Universe and Its Hymns</span><b>755</b></a><a href="#signs" class="olink"><span class="txt">Between the Verses of the Qur’an and the Theories of Science</span><b>756</b></a><a href="#journey" class="olink"><span class="txt">A Journey of Research and Verification</span><b>758</b></a><a href="#horizons" class="olink"><span class="txt">Prospects for Research and Discovery</span><b>759</b></a><a href="#future" class="olink"><span class="txt">A Vision for the Future</span><b>760</b></a><a href="#steps" class="olink"><span class="txt">The Next Steps</span><b>762</b></a><a href="#human" class="olink"><span class="txt">Humanity and the Conscious Universe</span><b>763</b></a><a href="#return" class="olink"><span class="txt">Returning to Allah</span><b>764</b></a><a href="#conclusion" class="olink"><span class="txt">The Very Last Notes of These Hymns</span><b>766</b></a></div></details>
+<section class="movement" id="intro" data-current="Ten Years!" aria-labelledby="p1001"><span class="legacy" id="sec0" aria-hidden="true"></span><span class="legacy" id="topic1" aria-hidden="true"></span><span class="legacy" id="s0" aria-hidden="true"></span><span class="legacy" id="part-1" aria-hidden="true"></span><span class="legacy" id="contents-461" aria-hidden="true"></span><div class="copy" data-section="intro">
+<p data-num="1001" class="opening-line" id="p1001"><span class="txt">Ten Years!</span></p>
+<p data-num="1002" class="p" id="p1002"><span class="txt">I never imagined ten years could weigh so much and pass so lightly. Ten years since I paused over a verse in Sūrat al-Isrāʾ,</span></p>
+<div data-num="1003" class="q" id="p1003"><span class="txt"><span class="ayat aya" data-verse="17:44" title="Qur’an 17:44" dir="rtl" lang="ar">﴿تُسَبِّحُ لَهُ السَّمَاوَاتُ السَّبْعُ وَالْأَرْضُ وَمَن فِيهِنَّ ۚ وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ وَلَٰكِن لَّا تَفْقَهُونَ تَسْبِيحَهُمْ﴾</span> <span class="ayah-meaning" data-verse="17:44" title="Qur’an 17:44" lang="en" dir="ltr" data-q="1">The seven heavens and the earth and whatever is in them exalt Him. And there is not a thing except that it exalts [Allāh] by His praise, but you do not understand their [way of] exalting.</span> <a class="source" href="https://quranenc.com/en/browse/english_saheeh/17#44" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">Qur’an 17:44</a><a class="nref" id="r1-1" href="#n1" title="Note 1" aria-label="Note 1" role="doc-noteref" aria-haspopup="dialog">1</a><span class="q-credit">English meanings of the Qur’an · <a href="https://quranenc.com/en/browse/english_saheeh/17#44" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2">Noor International Center · QuranEnc.com · v1.1.2</a></span></span></div>
+<p data-num="1004" class="p" id="p1004"><span class="txt">and felt as though something inside me had suddenly opened.</span></p>
+<p data-num="1005" class="p" id="p1005"><span class="txt">Even in my fondest dreams, it never occurred to me that those scattered reflections would grow into a whole book. It began with a passing thought. I found myself wondering…</span></p>
+<p data-num="1006" class="question" id="p1006"><span class="txt">Does everything in this universe really glorify Allah and praise Him?</span></p>
+<p data-num="1007" class="p" id="p1007"><span class="txt">That verse was like a window thrown open in a dark wall. Light came pouring through it, taking me by surprise. There were paths of knowledge I had never known existed, doors into realms of contemplation I had thought beyond the reach of the human mind.</span></p>
+<p data-num="1008" class="p" id="p1008"><span class="txt">And here I am today… writing the closing lines of a journey that may well outlast the book itself.</span></p>
+</div></section>
+<section class="movement" id="symphony" data-current="A Symphony We Cannot Hear" aria-labelledby="heading-symphony"><header class="part is-simple"><span class="legacy" id="sec1" aria-hidden="true"></span><span class="legacy" id="topic2" aria-hidden="true"></span><span class="legacy" id="s2" aria-hidden="true"></span><span class="legacy" id="part-2" aria-hidden="true"></span><span class="legacy" id="contents-462" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-symphony" data-num="1009"><span class="txt">A Symphony We Cannot Hear</span></h2></div></header><div class="copy" data-section="symphony">
+<p data-num="1010" class="p" id="p1010"><span class="txt">Would you think I was exaggerating if I said the universe plays a symphony? A symphony of such consummate artistry and invention that its grandeur all but pierces the heart?</span></p>
+<p data-num="1011" class="p" id="p1011"><span class="txt">The trouble is that in the rush of our lives, in the din of all that keeps us so frantically busy, we can barely hear a whisper of it. It’s as though we were standing in the midst of a great music festival with our fingers in our ears, catching only a faint echo of the melodies blending all around us.</span></p>
+<p data-num="1012" class="tint personal memoir" id="p1012"><span class="txt">Early one morning, while the dew still sparkled on the leaves, I stood on the balcony of my home looking at the dewdrops on the petals of a little flower. A strange question came to me. Were these crystal drops conscious? Were they aware of the beauty of their own form? Could they feel the sweetness of their own existence?</span></p>
+<p data-num="1013" class="tint personal memoir" id="p1013"><span class="txt">It may sound like a silly question at first. But it kept coming back to me until I could think of little else. It sent me digging through books on modern physics… and what I found there surpassed all my expectations!</span></p>
+<p data-num="1014" class="p" id="p1014"><span class="txt">It’s easy enough for me to ask how a dewdrop formed. What the drop itself feels is another question. When I read that verse, I don’t exclude the dewdrop from those all-embracing words of Allah, <span class="iq aya inlinev" data-verse="17:44" title="Qur’an 17:44" dir="rtl" lang="ar">﴿وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ﴾</span> <span class="ayah-meaning inline-meaning" data-verse="17:44" title="Qur’an 17:44" lang="en" dir="ltr" data-q="2">And there is not a thing except that it exalts [Allāh] by His praise</span> <a class="verse-ref" href="https://quranenc.com/en/browse/english_saheeh/17#44" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">[Qur’an 17:44]</a><a class="nref" id="r1-2" href="#n1" title="Note 1" aria-label="Note 1" role="doc-noteref" aria-haspopup="dialog">1</a>. Could it be that, lost in wonder at its beauty and glorifying Allah, I’ve overlooked the drop’s own glorification of Him?</span></p>
+<p data-num="1015" class="question" id="p1015"><span class="txt">This is how I see the universe after this journey, as a living whole glorifying and praising its Creator. And in the way each creature glorifies Him, I see a form of awareness suited to that creature. As for how a dewdrop glorifies Him, I still look at it and wonder.</span></p>
+<p data-num="1016" class="p" id="p1016"><span class="txt">That was what I wanted to do in this book. To clear away a little of the haze, to open windows long shut within us, so that for a moment, if only a moment, we might glimpse the extraordinary harmony of the universe and all that is in it. From the tiniest atom to the mightiest galaxy, from the minute cell to the complex organism, from the roaring seas to the towering mountains… all join in chanting the poem of existence. All pulse to a single rhythm, each in harmony with the rest, each completing the others, the whole directed toward the One who brought it all into being, the Creator, exalted is He.</span></p>
+</div></section>
+<section class="movement" id="faith" data-current="Faith and Science… A Remarkable Convergence" aria-labelledby="heading-faith"><span class="legacy" aria-hidden="true" id="faith-science"></span><header class="part is-simple"><span class="legacy" id="sec2" aria-hidden="true"></span><span class="legacy" id="topic3" aria-hidden="true"></span><span class="legacy" id="s5" aria-hidden="true"></span><span class="legacy" id="part-3" aria-hidden="true"></span><span class="legacy" id="contents-463" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-faith" data-num="1017"><span class="txt">Faith and Science… A Remarkable Convergence</span></h2></div></header><div class="copy" data-section="faith">
+<p data-num="1018" class="p" id="p1018"><span class="txt">What a remarkable harmony there is between what science whispers today and what the Qur’an proclaimed fourteen centuries ago!</span></p>
+<p data-num="1019" class="tint personal memoir" id="p1019"><span class="txt">I remember one evening… I was sitting with a colleague under a sky full of stars. Out of the blue he said, “Do you know that little by little the theories of modern physics are drawing closer to the Qur’anic view of the universe?”</span></p>
+<p data-num="1020" class="tint personal memoir" id="p1020"><span class="txt">I took my eyes off the stars and looked at him… He was perfectly serious.</span></p>
+<p data-num="1021" class="tint personal memoir" id="p1021"><span class="txt">One morning I woke at dawn with a thought that astonished me. What if my voice, when I glorify Allah, is just one voice in a choir of creatures beyond my counting? How many creatures I scarcely give a second thought to might be glorifying Him with me, while I have no inkling of how they glorify Him?</span></p>
+<p data-num="1022" class="p" id="p1022"><span class="txt">A question about the limits of our senses kept coming back to me as I traced the remarkable transformation physics underwent in the twentieth century. The deeper we ventured into the atom, the more we discovered about it that we could never have imagined just by looking at the things around us.</span></p>
+<p data-num="1023" class="p" id="p1023"><span class="txt">In the course of writing this book, I found that the longer I contemplated any creature, the harder it was for me to confine awareness to the form I know in myself.</span></p>
+<p data-num="1024" class="p" id="p1024"><span class="txt">This hard stone, seemingly inert… this plant growing toward the sun… the tiny ant that knows her way back to her colony… the distant star sending its rays across the depths of space. How far apart that ant and that star are! And yet a single verse brings them together. Both glorify Allah and praise Him.</span></p>
+<p data-num="1025" class="p" id="p1025"><span class="txt">When I read about quantum entanglement, I pictured the whole universe as a single harmonious organism, its parts bound to one another in an intricate web of relationships. I wondered how much truth there was in the picture that had taken shape in my mind. I had a conversation with a physicist about that, which I’ll tell you about in a moment.</span></p>
+<p data-num="1026" class="p" id="p1026"><span class="txt">In speaking of the harmony of the universe and the way it glorifies Allah, I also wanted to speak of the harmony I find between faith and science, between revelation and reason, between religion and modernity.</span></p>
+<p data-num="1027" class="p" id="p1027"><span class="txt">Some people see every scientific advance as a victory for materialism at the expense of faith. How could knowing a little of the intricacy of creation draw a veil between me and its Creator? The deeper and broader our scientific knowledge grows, the more it reveals of the artistry of creation, the more evidence of purpose and design we see in the universe.</span></p>
+<p data-num="1028" class="p" id="p1028"><span class="txt">Take the motion of the heavenly bodies. It has always amazed me that with Newton’s laws of motion and gravitation we can calculate where a celestial body will be at a given moment. Yet when we go down to the scale of the atom, we face questions of quite another kind. We can calculate very precisely the probability of detecting an electron here or there. We may still be unable to say where this particular electron will land.<a class="nref" id="r2-1" href="#n2" title="Note 2" aria-label="Note 2" role="doc-noteref" aria-haspopup="dialog">2</a></span></p>
+<p data-num="1029" class="p" id="p1029"><span class="txt">Perhaps the word most likely to give a reader pause when physicists speak of this realm is “observer.” We picture a person watching something unfold. What actually happened in the experiment?</span></p>
+<p data-num="1030" class="p" id="p1030"><span class="txt">Electrons passed through a device that offered them two paths. Wave interference left a measurable trace. When the researchers varied the sensitivity of the detector that distinguished one path from the other, the visibility of the interference pattern changed. What a difference the interaction between the measuring instrument and the thing we measure can make! The researchers were able to study this effect without having to bring human consciousness into the experiment.<a class="nref" id="r3-1" href="#n3" title="Note 3" aria-label="Note 3" role="doc-noteref" aria-haspopup="dialog">3</a></span></p>
+<p data-num="1031" class="p" id="p1031"><span class="txt">And what of that question that came to me at dawn? Could consciousness itself be part of the very fabric of existence? Does it arise from the interactions taking place in the brain, or is there something about our very conception of matter that we need to reconsider?</span></p>
+<p data-num="1032" class="p" id="p1032"><span class="txt">I pondered the views of philosophers who trace the roots of consciousness to the simplest constituents of nature. Others begin with the universe as a whole and postulate a consciousness of its own to account for ours. Others go further still and see matter itself as a manifestation of consciousness. These philosophical positions are worlds apart. The electron experiment settled nothing between them.<a class="nref" id="r4-1" href="#n4" title="Note 4" aria-label="Note 4" role="doc-noteref" aria-haspopup="dialog">4</a><a class="nref" id="r5-1" href="#n5" title="Note 5" aria-label="Note 5" role="doc-noteref" aria-haspopup="dialog">5</a></span></p>
+<p data-num="1033" class="p" id="p1033"><span class="txt">As for me, when I read the Qur’an, I find myself before a universe subject to Allah, glorifying and praising Him, following the course He wills and decrees for it. In everything it holds I see the mark of the Creator’s wisdom and power. I can scarcely imagine anything further from the picture of an insensate machine running on blind laws.</span></p>
+</div></section>
+<section class="movement" id="pulse" data-current="The Pulse of the Universe and Its Hymns" aria-labelledby="heading-pulse"><header class="part is-simple"><span class="legacy" id="sec3" aria-hidden="true"></span><span class="legacy" id="topic4" aria-hidden="true"></span><span class="legacy" id="s13" aria-hidden="true"></span><span class="legacy" id="part-4" aria-hidden="true"></span><span class="legacy" id="contents-464" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-pulse" data-num="1034"><span class="txt">The Pulse of the Universe and Its Hymns</span></h2></div></header><div class="copy" data-section="pulse">
+<p data-num="1035" class="p" id="p1035"><span class="txt">The universe has a pulse. That’s how I feel it. It breathes, moves, listens, responds, perhaps far more than we imagine.</span></p>
+<p data-num="1036" class="tint personal memoir" id="p1036"><span class="txt">Once, on a visit to a nature park, I sat alone beneath a tall tree. I closed my eyes and tried to listen with my whole being.</span></p>
+<p data-num="1037" class="tint personal memoir" id="p1037"><span class="txt">Suddenly I felt a strange pulse running through the air around me. It was as though the tree were breathing, the earth whispering, the breeze telling a story.</span></p>
+<p data-num="1038" class="tint personal memoir" id="p1038"><span class="txt">I can’t describe the feeling. But it filled me with the certainty that this seemingly silent universe teems within with life and movement and consciousness.</span></p>
+<p data-num="1039" class="tint personal memoir" id="p1039"><span class="txt">One evening I was telling my wife about the idea that there is consciousness in everything. She smiled… a smile of mingled skepticism and admiration.</span></p>
+<p data-num="1040" class="tint personal memoir" id="p1040"><span class="txt">“Do you think a stone knows it exists?” she asked.</span></p>
+<p data-num="1041" class="tint personal memoir" id="p1041"><span class="txt">I thought about her question for a moment. “I think it has a form of consciousness our limited senses can’t detect. Isn’t a stone made up of atoms? And isn’t there, at the heart of every atom, a whole world of subatomic particles in motion, whose strange behavior quantum physics is bringing to light?”</span></p>
+<p data-num="1042" class="p" id="p1042"><span class="txt">As I write these lines, I keep coming back to the first two words of my answer… “I think.” Had she asked me, “Do you think a stone glorifies Allah and praises Him?” I could have answered without those two words.</span></p>
+<p data-num="1043" class="p" id="p1043"><span class="txt">In the Book of Allah I read these words about stones, <span class="iq aya inlinev" data-verse="2:74" title="Qur’an 2:74" dir="rtl" lang="ar">﴿وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ اللَّهِ﴾</span> <span class="ayah-meaning inline-meaning" data-verse="2:74" title="Qur’an 2:74" lang="en" dir="ltr" data-q="3">and there are some of them that fall down for fear of Allāh.</span> <a class="verse-ref" href="https://quranenc.com/en/browse/english_saheeh/2#74" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">[Qur’an 2:74]</a><a class="nref" id="r6-1" href="#n6" title="Note 6" aria-label="Note 6" role="doc-noteref" aria-haspopup="dialog">6</a>. And I read the words of the Messenger of Allah <bdi class="bless" dir="rtl" lang="ar">ﷺ</bdi> as related by Jābir ibn Samurah, may Allah be pleased with him.</span></p>
+<p data-num="1044" class="tint quoted" id="p1044"><span class="txt">“I know a stone in Mecca that used to greet me with peace before I was sent as a prophet. I know it even now.”<a class="nref" id="r7-1" href="#n7" title="Note 7" aria-label="Note 7" role="doc-noteref" aria-haspopup="dialog">7</a></span></p>
+<p data-num="1045" class="p" id="p1045"><span class="txt">How those words astonish me. “I know it even now.” One particular stone among all the stones of Mecca, and the Messenger of Allah <bdi class="bless" dir="rtl" lang="ar">ﷺ</bdi> knows it. How did it greet him? What awareness had it been given? No description of the atoms in that stone, however precise, can answer my wife’s question.</span></p>
+<p data-num="1046" class="p" id="p1046"><span class="txt">That living pulse coursing through the veins of the universe, from the smallest atom to the largest galaxy, has occupied me more deeply than anything else in this book. In it lies the secret of the bond between a creature and its Creator, and something of the mystery of why we are here.</span></p>
+<p data-num="1047" class="question" id="p1047"><span class="txt">What do I have in common with the tree whose shade I sat in and the stone my wife asked me about? We are all servants of Allah. I understand what I’m saying when I glorify and praise Him. I don’t understand how they glorify Him. My Lord, who is also theirs, hears us all.</span></p>
+</div></section>
+<section class="movement" id="signs" data-current="Between the Verses of the Qur’an and the Theories of Science" aria-labelledby="heading-signs"><span class="legacy" aria-hidden="true" id="quran-science"></span><header class="part is-simple"><span class="legacy" id="sec4" aria-hidden="true"></span><span class="legacy" id="topic5" aria-hidden="true"></span><span class="legacy" id="s16" aria-hidden="true"></span><span class="legacy" id="part-5" aria-hidden="true"></span><span class="legacy" id="contents-465" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-signs" data-num="1048"><span class="txt">Between the Verses of the Qur’an and the Theories of Science</span></h2></div></header><div class="copy" data-section="signs">
+<p data-num="1049" class="p" id="p1049"><span class="txt">What astonished me most in my research was the agreement I sometimes glimpsed between what modern science is uncovering and what the Holy Qur’an has told us. At times, in the first flush of wonder, my imagination carried me a very long way.</span></p>
+<p data-num="1050" class="tint personal memoir" id="p1050"><span class="txt">One day I was talking to a physicist about quantum entanglement. “Isn’t it strange,” I asked him, “that particles should interact across entire worlds and universes?”</span></p>
+<p data-num="1051" class="tint personal memoir" id="p1051"><span class="txt">His answer took me by surprise. “With all we’re discovering today, I wonder… Could the whole universe be a single entangled body, and the apparent separation of its parts an illusion?”</span></p>
+<p data-num="1052" class="p" id="p1052"><span class="txt">I dwelt on that answer for a long time…</span></p>
+<p data-num="1053" class="p" id="p1053"><span class="txt">Today I find myself pausing over the words he used as he began his answer. “I wonder.” As for those worlds and universes, it was my own imagination that put them into the question. How great was the distance in one of the experiments that aroused all this wonder?</span></p>
+<p data-num="1054" class="p" id="p1054"><span class="txt">In an experiment published in 2017, researchers sent pairs of entangled photons from a satellite. One photon of each pair traveled to a ground station, its partner to a second station 1,203 kilometers away from the first. At each station the researchers recorded the results of measurements of the polarization of light.<a class="nref" id="r8-1" href="#n8" title="Note 8" aria-label="Note 8" role="doc-noteref" aria-haspopup="dialog">8</a></span></p>
+<p data-num="1055" class="p" id="p1055"><span class="txt">Imagine you’re standing at one station and I’m at the other. You look at your record and find no message from me. Nothing I choose to do here lets me write a single word in your record over there. The surprise comes when we bring the two records together and compare our measurements. The correlations were stronger than we could explain by supposing that each photon set out carrying a ready-made set of answers, one for every measurement we might make on it, independent of what went on at the other station.<a class="nref" id="r9-1" href="#n9" title="Note 9" aria-label="Note 9" role="doc-noteref" aria-haspopup="dialog">9</a></span></p>
+<p data-num="1056" class="p" id="p1056"><span class="txt">And I come back to my friend’s question about the universe as a whole. Could this connectedness have a wider reach than anything we’ve seen in this experiment? Here the questions begin all over again.</span></p>
+<p data-num="1057" class="p" id="p1057"><span class="txt">Now turn from those two distant stations to two leaves on a single plant. One is wounded. How does word reach the other, uninjured leaf?</span></p>
+<p data-num="1058" class="p" id="p1058"><span class="txt">Researchers traced the effects of the wound. They saw a chemical signal carried by glutamate go out from the site of injury. A wave of rising calcium levels within the cells traveled to distant parts of the plant, triggering defensive responses there.<a class="nref" id="r10-1" href="#n10" title="Note 10" aria-label="Note 10" role="doc-noteref" aria-haspopup="dialog">10</a></span></p>
+<p data-num="1059" class="p" id="p1059"><span class="txt">When I say that what a cell does resembles making a decision, what strikes me is the precision with which it singles out one response from among several. The more I learn about the chemistry of that communication, the more I marvel at how well the cells work together. They’re like an orchestra, each musician playing a part to perfection, all the notes and melodies woven into a single whole.</span></p>
+<p data-num="1060" class="p" id="p1060"><span class="txt">And when I look up from that plant to the sun, I remember reading about the delicate balances that sustain the stars. What if the strength of gravity were different, or the rate of nuclear reactions deep inside a star were to change? Could it go on shining for so long?</span></p>
+<p data-num="1061" class="p" id="p1061"><span class="txt">These are some of the questions physicists explore in their models. One of the surprises in those models is that nuclear fusion can be sustained in stars over a range of values for certain constants. And between the question of whether a star can shine and whether life like ours can arise around it lie a great many other questions.<a class="nref" id="r11-1" href="#n11" title="Note 11" aria-label="Note 11" role="doc-noteref" aria-haspopup="dialog">11</a></span></p>
+<p data-num="1062" class="p" id="p1062"><span class="txt">When I think of all that had to come together here on earth for that flower to grow, and for a human being to stand nearby contemplating the dew on its petals, I read these words of Allah,</span></p>
+<div data-num="1063" class="q" id="p1063"><span class="txt"><span class="ayat aya" data-verse="54:49" title="Qur’an 54:49" dir="rtl" lang="ar">﴿إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ﴾</span> <span class="ayah-meaning" data-verse="54:49" title="Qur’an 54:49" lang="en" dir="ltr" data-q="4">Indeed, all things We created with predestination.</span> <a class="source" href="https://quranenc.com/en/browse/english_saheeh/54#49" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">Qur’an 54:49</a><a class="nref" id="r12-1" href="#n12" title="Note 12" aria-label="Note 12" role="doc-noteref" aria-haspopup="dialog">12</a></span></div>
+<p data-num="1064" class="p" id="p1064"><span class="txt">These are some of the meeting points I tried to find in this book. The Qur’an tells me how the trees, the sun, the moon, and the stars prostrate themselves. It sets before me the image of a mountain, how it would bow in humility and split asunder in awe of Allah if the Qur’an were sent down upon it.<a class="nref" id="r13-1" href="#n13" title="Note 13" aria-label="Note 13" role="doc-noteref" aria-haspopup="dialog">13</a><a class="nref" id="r14-1" href="#n14" title="Note 14" aria-label="Note 14" role="doc-noteref" aria-haspopup="dialog">14</a> Then science takes me by the hand and shows me a little of the intricacy of Allah’s handiwork in them, and my reverence for their Maker grows.</span></p>
+</div></section>
+<section class="movement" id="journey" data-current="A Journey of Research and Verification" aria-labelledby="heading-journey"><span class="legacy" aria-hidden="true" id="research"></span><header class="part is-simple"><span class="legacy" id="sec5" aria-hidden="true"></span><span class="legacy" id="topic6" aria-hidden="true"></span><span class="legacy" id="s21" aria-hidden="true"></span><span class="legacy" id="part-6" aria-hidden="true"></span><span class="legacy" id="contents-466" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-journey" data-num="1065"><span class="txt">A Journey of Research and Verification</span></h2></div></header><div class="copy" data-section="journey">
+<p data-num="1066" class="p" id="p1066"><span class="txt">In the opening pages of this book I told you about the long nights I spent at my computer, browsing dozens of websites and research papers. I moved from source to source like a bee among flowers, from the world of physics to the world of biology, from the minute workings of a cell to what astronomers have deduced about the properties of the universe and the laws that govern it.</span></p>
+<p data-num="1067" class="tint personal memoir" id="p1067"><span class="txt">How many times I pushed my papers aside and said to myself, “This is more than I can take on!”</span></p>
+<p data-num="1068" class="p" id="p1068"><span class="txt">Yet my longing to discover more about this extraordinary universe and the way it glorifies Allah kept me going.</span></p>
+<p data-num="1069" class="p" id="p1069"><span class="txt">Perhaps the hardest part of research is to come upon a sentence that says exactly what you’ve been thinking and then, once the first delight has passed, to ask yourself, Did the author really put it that way? What was he talking about? And if it’s an experimental finding, what did the researcher actually measure? Where do his words end and mine begin?</span></p>
+<p data-num="1070" class="p" id="p1070"><span class="txt">How badly I needed those questions in a book whose very idea I loved before I wrote the first line! I wanted to investigate as thoroughly as I could, to do justice to a view and to the one that opposed it, and to resist bending science to fit an idea I already held. I’m certain that the truth we reach by sound reasoning cannot contradict what has come to us through revelation. As Ibn Rushd wrote in <em>Faṣl al-Maqāl</em>,</span></p>
+<p data-num="1071" class="tint quoted" id="p1071"><span class="txt">“For truth does not contradict truth. It accords with it and bears witness to it.”<a class="nref" id="r15-1" href="#n15" title="Note 15" aria-label="Note 15" role="doc-noteref" aria-haspopup="dialog">15</a></span></p>
+<p data-num="1072" class="p" id="p1072"><span class="txt">And how far are my own words from a truth in which no error is possible? I may misunderstand what I read. I may be mistaken about a connection I think I see between two things. Perhaps a reader who knows the field will see something in these pages that I’ve missed and point it out to me.</span></p>
+<p data-num="1073" class="p" id="p1073"><span class="txt">At the same time I wanted to speak to the heart as much as to the mind. True science leaves poetry and our feeling for beauty very much alive. It deepens them, gives them firmer roots, opens ever wider horizons to them.</span></p>
+</div></section>
+<section class="movement" id="horizons" data-current="Prospects for Research and Discovery" aria-labelledby="heading-horizons"><span class="legacy" aria-hidden="true" id="prospects"></span><header class="part is-simple"><span class="legacy" id="sec6" aria-hidden="true"></span><span class="legacy" id="topic7" aria-hidden="true"></span><span class="legacy" id="s23" aria-hidden="true"></span><span class="legacy" id="part-7" aria-hidden="true"></span><span class="legacy" id="contents-467" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-horizons" data-num="1074"><span class="txt">Prospects for Research and Discovery</span></h2></div></header><div class="copy" data-section="horizons">
+<p data-num="1075" class="p" id="p1075"><span class="txt">For all the ideas and theories I’ve surveyed in this book, I know that the journey has barely begun and there’s still a long way to go.</span></p>
+<p data-num="1076" class="p" id="p1076"><span class="txt">How does our human consciousness interact with this vast universe we inhabit? Could we develop our faculties to the point of sensing, perhaps even hearing, the creatures around us glorify Allah?</span></p>
+<p data-num="1077" class="tint personal memoir" id="p1077"><span class="txt">One day, aboard a plane flying through layer upon layer of cloud, I looked out the window at that white sea and wondered, “Do these clouds have a consciousness of their own? Do they feel the touch of the plane as it makes its way through them?”</span></p>
+<p data-num="1078" class="p" id="p1078"><span class="txt">The question may sound naïve, or poetic. I can describe what a plane does to the air it cuts through. What evidence could I offer that the cloud felt it pass? Even if we say that consciousness has roots in the simplest constituents of nature, we’re still left with the question of the cloud as a whole.<a class="nref" id="r4-2" href="#n4" title="Note 4" aria-label="Note 4" role="doc-noteref" aria-haspopup="dialog">4</a></span></p>
+<p data-num="1079" class="p" id="p1079"><span class="txt">How can we communicate with the universe and listen to its hymns? How can science refine its instruments and concepts to explore the depths and mysteries of consciousness? How can we live in greater harmony with the universe and its laws instead of constantly fighting against them?</span></p>
+<p data-num="1080" class="p" id="p1080"><span class="txt">These questions and others open a door for generations of researchers, scientists, and thinkers to come. I hope this book will be a torch that lights a little of their way and inspires them to keep searching and asking questions.</span></p>
+</div></section>
+<section class="movement" id="future" data-current="A Vision for the Future" aria-labelledby="heading-future"><header class="part is-simple"><span class="legacy" id="sec7" aria-hidden="true"></span><span class="legacy" id="topic8" aria-hidden="true"></span><span class="legacy" id="s26" aria-hidden="true"></span><span class="legacy" id="part-8" aria-hidden="true"></span><span class="legacy" id="contents-468" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-future" data-num="1081"><span class="txt">A Vision for the Future</span></h2></div></header><div class="copy" data-section="future">
+<p data-num="1082" class="tint personal memoir" id="p1082"><span class="txt">One evening I stood by the sea… watching the waves break against one another, the stars glittering across a clear sky… and I wondered, “What lies ahead for humanity? How will our relationship with the conscious universe change in the decades and centuries to come?”</span></p>
+<p data-num="1083" class="p" id="p1083"><span class="txt">I see us at a decisive fork in the road. We can go on down the road of estrangement and isolation, seeing ourselves as masters of nature and owners of the universe, waging an ever more reckless war on the environment and the whole biosphere.</span></p>
+<p data-num="1084" class="p" id="p1084"><span class="txt">Or we can choose to live in harmony, recognizing that we belong to a larger whole and that our happiness and our very survival are bound up with the health of the earth we live on.</span></p>
+<p data-num="1085" class="p" id="p1085"><span class="txt">In recent years I’ve seen hopeful signs that we may take the second road. We’re growing more aware of the need to protect the environment. We’re taking a fresh interest in the wisdom of our heritage and in what the verses of Allah remind us of. We and all other creatures have one Lord whom we worship, glorify, and praise.</span></p>
+<p data-num="1086" class="p" id="p1086"><span class="txt">What gives me hope is the prospect of a wider conversation among scientists, thinkers, and people of faith, a conversation in which the questions of the spirit find a place alongside the questions physics raises about matter and existence.</span></p>
+<p data-num="1087" class="p" id="p1087"><span class="txt">Remember that stretch of sea where I stood on the shore? Someone who studies what fouls its waters can point out the source of the pollution to me and may even be able to remove it. But when I’m alone on that shore and no one can see me, who will keep me from harming the sea myself?</span></p>
+<p data-num="1088" class="p" id="p1088"><span class="txt">I believe this conversation will grow deeper and wider. In the coming decades we may even witness a revolution in knowledge that changes our understanding of consciousness, matter, and life, opening up new horizons in what we can know and perceive.</span></p>
+</div></section>
+<section class="movement" id="steps" data-current="The Next Steps" aria-labelledby="heading-steps"><span class="legacy" aria-hidden="true" id="next-steps"></span><header class="part is-simple"><span class="legacy" id="sec8" aria-hidden="true"></span><span class="legacy" id="topic9" aria-hidden="true"></span><span class="legacy" id="s29" aria-hidden="true"></span><span class="legacy" id="part-9" aria-hidden="true"></span><span class="legacy" id="contents-469" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-steps" data-num="1089"><span class="txt">The Next Steps</span></h2></div></header><div class="copy" data-section="steps">
+<p data-num="1090" class="p" id="p1090"><span class="txt">What can we see on those horizons? I see several promising fields of inquiry that may deepen our understanding of this universe and its hymns.</span></p>
+<h3 data-num="1091" class="h" id="p1091"><span class="txt"><span class="overline">First</span> The Physics of Consciousness</span></h3>
+<p data-num="1092" class="p" id="p1092"><span class="txt">How are we to understand the relationship between consciousness and matter? When a researcher chooses to measure one property over another, how much of the result is due to the way the apparatus was set up? And where would we look for an effect of consciousness itself, if it has any effect we can measure?</span></p>
+<h3 data-num="1093" class="h" id="p1093"><span class="txt"><span class="overline">Second</span> Quantum Neuroscience</span></h3>
+<p data-num="1094" class="p" id="p1094"><span class="txt">Do quantum phenomena play a part in the emergence of consciousness and perception in the brain? A fascinating field of inquiry… and an extraordinarily complicated one!</span></p>
+<p data-num="1095" class="p" id="p1095"><span class="txt">Here my work as an anesthesiologist brings me back to a question I took up at the beginning of this book. How does a person lose consciousness under anesthesia, and how does it return?</span></p>
+<p data-num="1096" class="p" id="p1096"><span class="txt">In an experiment with rats, researchers measured how long it took a rat under the anesthetic isoflurane to lose the ability to right itself when placed on its back. On average, it took longer after the rats had received a drug that stabilizes the microtubules inside cells.<a class="nref" id="r16-1" href="#n16" title="Note 16" aria-label="Note 16" role="doc-noteref" aria-haspopup="dialog">16</a></span></p>
+<p data-num="1097" class="p" id="p1097"><span class="txt">I can tell you to the second when the animal could no longer right itself. Can I tell you with the same precision when it lost awareness of its surroundings? And how would we test whether a quantum phenomenon in those microtubules had anything to do with it?</span></p>
+<h3 data-num="1098" class="h" id="p1098"><span class="txt"><span class="overline">Third</span> The Language of the Universe</span></h3>
+<p data-num="1099" class="p" id="p1099"><span class="txt">Do atoms have a language? Do the stars speak to one another? Questions that sound fanciful, yet they may hold a key to the future. In the light of a star we can read part of its story and identify some of the elements it contains.<a class="nref" id="r17-1" href="#n17" title="Note 17" aria-label="Note 17" role="doc-noteref" aria-haspopup="dialog">17</a> When is “language” the name we give to what we read in a trace left behind, and when is one creature actually communicating with another?</span></p>
+<h3 data-num="1100" class="h" id="p1100"><span class="txt"><span class="overline">Fourth</span> Scientific Interpretation of Qur’anic Texts</span></h3>
+<p data-num="1101" class="p" id="p1101"><span class="txt">A question in biology or quantum physics may open up a new line of reflection for me when I return to a verse. My first questions then are what the Arabic language allows, what the context of the verse indicates, and what the commentators have said about it. If our understanding of quantum entanglement were to change tomorrow, what would change in these words of Allah, <span class="iq aya inlinev" data-verse="17:44" title="Qur’an 17:44" dir="rtl" lang="ar">﴿وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ﴾</span> <span class="ayah-meaning inline-meaning" data-verse="17:44" title="Qur’an 17:44" lang="en" dir="ltr" data-q="5">And there is not a thing except that it exalts [Allāh] by His praise</span> <a class="verse-ref" href="https://quranenc.com/en/browse/english_saheeh/17#44" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">[Qur’an 17:44]</a>?<a class="nref" id="r1-3" href="#n1" title="Note 1" aria-label="Note 1" role="doc-noteref" aria-haspopup="dialog">1</a></span></p>
+<h3 data-num="1102" class="h" id="p1102"><span class="txt"><span class="overline">Fifth</span> Practical Applications of Cosmic Consciousness</span></h3>
+<p data-num="1103" class="p" id="p1103"><span class="txt">And what do we do with this knowledge in our daily lives? I wish we would take a closer look at how this sense of companionship with other creatures shapes the way we behave. How do we treat an animal? What do we do with the water at hand? What trace do we leave in a place where we stay a while and then move on?</span></p>
+</div></section>
+<section class="movement" id="human" data-current="Humanity and the Conscious Universe" aria-labelledby="heading-human"><header class="part is-simple"><span class="legacy" id="sec9" aria-hidden="true"></span><span class="legacy" id="topic10" aria-hidden="true"></span><span class="legacy" id="s35" aria-hidden="true"></span><span class="legacy" id="part-10" aria-hidden="true"></span><span class="legacy" id="contents-470" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-human" data-num="1104"><span class="txt">Humanity and the Conscious Universe</span></h2></div></header><div class="copy" data-section="human">
+<p data-num="1105" class="p" id="p1105"><span class="txt">At the heart of this vision, where do we human beings stand?</span></p>
+<p data-num="1106" class="p" id="p1106"><span class="txt">Throughout this book I’ve tried to show the special place we hold in a universe that glorifies Allah. I’ve often marveled at our ability to join this symphony consciously and willingly, and also to strike a discordant note in full knowledge of what we’re doing. That freedom is the very ground of our moral responsibility and of the test we face.</span></p>
+<p data-num="1107" class="p" id="p1107"><span class="txt">When I read the verse of the Trust, I find the heavens, the earth, and the mountains there. We’ve spoken at such length of how they glorify Allah and of their devout obedience to Him. And here they are in a verse that speaks to me about myself.</span></p>
+<div data-num="1108" class="q" id="p1108"><span class="txt"><span class="ayat aya" data-verse="33:72" title="Qur’an 33:72" dir="rtl" lang="ar">﴿إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَن يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنسَانُ ۖ إِنَّهُ كَانَ ظَلُومًا جَهُولًا﴾</span> <span class="ayah-meaning" data-verse="33:72" title="Qur’an 33:72" lang="en" dir="ltr" data-q="6">Indeed, We offered the Trust to the heavens and the earth and the mountains, and they declined to bear it and feared it; but man [undertook to] bear it. Indeed, he was unjust and ignorant.</span> <a class="source" href="https://quranenc.com/en/browse/english_saheeh/33#72" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">Qur’an 33:72</a><a class="nref" id="r18-1" href="#n18" title="Note 18" aria-label="Note 18" role="doc-noteref" aria-haspopup="dialog">18</a></span></div>
+<p data-num="1109" class="question" id="p1109"><span class="txt">How easy it is for me to talk about the mountains that shrank in fear from bearing the Trust! What about me, now that I’ve taken it on?</span></p>
+<p data-num="1110" class="p" id="p1110"><span class="txt">I often reflect on the meaning of these words of Allah, <span class="iq aya inlinev" data-verse="2:30" title="Qur’an 2:30" dir="rtl" lang="ar">﴿إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً﴾</span> <span class="ayah-meaning inline-meaning" data-verse="2:30" title="Qur’an 2:30" lang="en" dir="ltr" data-q="7">Indeed, I will make upon the earth a successive authority.</span> <a class="verse-ref" href="https://quranenc.com/en/browse/english_saheeh/2#30" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">[Qur’an 2:30]</a><a class="nref" id="r19-1" href="#n19" title="Note 19" aria-label="Note 19" role="doc-noteref" aria-haspopup="dialog">19</a>. I believe those words go far deeper than we generally imagine. The one whom Allah has made a steward on earth bears a trust. Allah has given him the knowledge and ability to cultivate the earth and set things right upon it.</span></p>
+<p data-num="1111" class="p" id="p1111"><span class="txt">If we are to take the lead in this symphony, let it be in caring for what has been entrusted to us. The tree I sat under isn’t waiting for me to teach it how to glorify Allah. I’m the one who can water it or cut it down.</span></p>
+<p data-num="1112" class="p" id="p1112"><span class="txt">Yet, heedless and absorbed in material things, we so often forget that trust. We use our powers to spoil what we could mend, to tear down what we could build.</span></p>
+<p data-num="1113" class="p" id="p1113"><span class="txt">Our heedlessness may well have a share in the environmental, social, and spiritual crises the world faces today. When we forget that we belong to this vast creation, we become strangers, cut off from our roots, perpetually at odds with nature, with ourselves, and with one another.</span></p>
+<p data-num="1114" class="p" id="p1114"><span class="txt">I think we begin to heal that estrangement when we become aware once again that we are part of this universe, that we belong here, and that we share with every other creature the bond of servitude to Allah.</span></p>
+<p data-num="1115" class="p" id="p1115"><span class="txt">That is the heart of the message I’ve tried to convey in this book. That we might feel that companionship and join, consciously and willingly, in the symphony of a universe glorifying Allah.</span></p>
+</div></section>
+<section class="movement" id="return" data-current="Returning to Allah" aria-labelledby="heading-return"><header class="part is-simple"><span class="legacy" id="sec10" aria-hidden="true"></span><span class="legacy" id="topic11" aria-hidden="true"></span><span class="legacy" id="s38" aria-hidden="true"></span><span class="legacy" id="part-11" aria-hidden="true"></span><span class="legacy" id="contents-471" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-return" data-num="1116"><span class="txt">Returning to Allah</span></h2></div></header><div class="copy" data-section="return">
+<p data-num="1117" class="p" id="p1117"><span class="txt">And so I return to where the journey began, to Allah, glorified and exalted is He, the Creator, the One, the Only. By His will and power He created us. He gave us the capacity to grasp something of this universe, and to Him we return. <span class="iq aya inlinev" data-verse="7:29" title="Qur’an 7:29" dir="rtl" lang="ar">﴿كَمَا بَدَأَكُمْ تَعُودُونَ﴾</span> <span class="ayah-meaning inline-meaning" data-verse="7:29" title="Qur’an 7:29" lang="en" dir="ltr" data-q="8">Just as He originated you, you will return [to life] -</span> <a class="verse-ref" href="https://quranenc.com/en/browse/english_saheeh/7#29" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">[Qur’an 7:29]</a><a class="nref" id="r20-1" href="#n20" title="Note 20" aria-label="Note 20" role="doc-noteref" aria-haspopup="dialog">20</a></span></p>
+<div data-num="1118" class="q" id="p1118"><span class="txt"><span class="ayat aya" data-verse="57:3" title="Qur’an 57:3" dir="rtl" lang="ar">﴿هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ ۖ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ﴾</span> <span class="ayah-meaning" data-verse="57:3" title="Qur’an 57:3" lang="en" dir="ltr" data-q="9">He is the First and the Last, the Ascendant and the Intimate, and He is, of all things, Knowing.</span> <a class="source" href="https://quranenc.com/en/browse/english_saheeh/57#3" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">Qur’an 57:3</a><a class="nref" id="r21-1" href="#n21" title="Note 21" aria-label="Note 21" role="doc-noteref" aria-haspopup="dialog">21</a></span></div>
+<p data-num="1119" class="p" id="p1119"><span class="txt">The prayer the Prophet <bdi class="bless" dir="rtl" lang="ar">ﷺ</bdi> would say at bedtime explains these four Names.</span></p>
+<p data-num="1120" class="tint quoted" id="p1120"><span class="txt">“O Allah, You are the First, and nothing was before You. You are the Last, and nothing comes after You. You are the Ascendant, and nothing is above You. You are the Intimate, and nothing is nearer than You.”<a class="nref" id="r22-1" href="#n22" title="Note 22" aria-label="Note 22" role="doc-noteref" aria-haspopup="dialog">22</a></span></p>
+<p data-num="1121" class="p" id="p1121"><span class="txt">How much that prayer takes in, and how close it comes to each of us! You say those words as you lay your head on your pillow and give yourself over to sleep.</span></p>
+<p data-num="1122" class="p" id="p1122"><span class="txt">Perhaps our highest aim, the noblest purpose we can have in this life, is to know with our whole being that we belong to Allah, that He sustains our very existence, and that to Him we shall return. To live all our days in the light of that truth, to be His servants in earnest, faithful to the trust He has placed in us on earth.</span></p>
+<p data-num="1123" class="p" id="p1123"><span class="txt">How extraordinary this servitude is! It frees us from bondage to our whims and desires. It lets us out of the prison of the self. The spirit grows wide enough to welcome the company of this vast creation, and we find our own voice in the choir of those who glorify Him.</span></p>
+<p data-num="1124" class="tint personal memoir" id="p1124"><span class="txt">I remember something strange that happened to me one cold winter night. I went out for a walk alone in a garden near my home… The silence was absolute. Nothing stirred.</span></p>
+<p data-num="1125" class="tint personal memoir" id="p1125"><span class="txt">I stood gazing up at the clear sky when a strange sense of my own mortality came over me. I was only passing through this world. How short my stay!</span></p>
+<p data-num="1126" class="tint personal memoir" id="p1126"><span class="txt">At first the feeling bewildered and troubled me. Little by little it gave way to a deep sense of peace and reassurance. As I stood thinking how brief my time in this world was, it seemed to me that what brought me the most peace was the certainty that I was going back to the Lord who had created me, and the hope I had in His mercy.</span></p>
+<p data-num="1127" class="p" id="p1127"><span class="txt">I was alone in the garden. In my servitude to Allah, I had the company of the earth I walked on and the sky to which I lifted my eyes. How true the words we say when we lose someone dear to us, <span class="iq aya inlinev" data-verse="2:156" title="Qur’an 2:156" dir="rtl" lang="ar">﴿إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ﴾</span> <span class="ayah-meaning inline-meaning" data-verse="2:156" title="Qur’an 2:156" lang="en" dir="ltr" data-q="10">Indeed we belong to Allāh, and indeed to Him we will return.</span> <a class="verse-ref" href="https://quranenc.com/en/browse/english_saheeh/2#156" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">[Qur’an 2:156]</a><a class="nref" id="r23-1" href="#n23" title="Note 23" aria-label="Note 23" role="doc-noteref" aria-haspopup="dialog">23</a>.</span></p>
+<p data-num="1128" class="p" id="p1128"><span class="txt">I return to Allah as His servant, just as He created me, and I shall stand before Him to give an account of myself. How, then, can I draw close to Him in the time I have left? In a hadith qudsī, Allah Most High says,</span></p>
+<p data-num="1129" class="tint quoted" id="p1129"><span class="txt">“My servant draws near to Me with nothing dearer to Me than what I have made obligatory upon him. And My servant keeps drawing near to Me through voluntary acts of worship until I love him.”<a class="nref" id="r24-1" href="#n24" title="Note 24" aria-label="Note 24" role="doc-noteref" aria-haspopup="dialog">24</a></span></p>
+<p data-num="1130" class="p" id="p1130"><span class="txt">In that closeness we find the happiness we seek. We go about the earth as stewards entrusted with its care, glorifying and praising our Lord as do the heavens and the earth and all who dwell in them.</span></p>
+<p data-num="1131" class="question" id="p1131"><span class="txt">What, then, has become clear to me after ten years? And what remains of my first question?</span></p>
+<p data-num="1132" class="p" id="p1132"><span class="txt">I am certain that everything glorifies Allah and praises Him. In that glorification I see a kind of awareness suited to each creature. That is what I’ve meant throughout this book by a conscious universe.</span></p>
+<p data-num="1133" class="p" id="p1133"><span class="txt">As for how the tree that sheltered me in its shade glorifies Him, or the stone my wife asked me about, I don’t know. Here I am, an anesthesiologist, still asking about human consciousness itself. How do we lose it? How does it come back? How, then, could I hope to fathom what that tree or that stone possesses?</span></p>
+</div></section>
+<section class="movement" id="conclusion" data-current="The Very Last Notes of These Hymns" aria-labelledby="heading-conclusion"><span class="legacy" aria-hidden="true" id="final"></span><header class="part is-simple illuminated"><span class="legacy" id="sec11" aria-hidden="true"></span><span class="legacy" id="topic12" aria-hidden="true"></span><span class="legacy" id="s42" aria-hidden="true"></span><span class="legacy" id="part-12" aria-hidden="true"></span><span class="legacy" id="contents-472" aria-hidden="true"></span><div class="illustitle"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg><h2 class="s" id="heading-conclusion" data-num="1134"><span class="txt">The Very Last Notes of These Hymns</span></h2></div><figure class="plate landscape" data-plate="1" id="art-1"><button type="button" class="art zoomable" data-art="Do You Remember That Star?" aria-label="Enlarge Do You Remember That Star?" aria-haspopup="dialog"><img src="/assets/conclusion/valley.webp" width="1774" height="887" srcset="/assets/conclusion/valley-sm.webp 860w, /assets/conclusion/valley.webp 1774w" sizes="(max-width:980px) 94vw, 940px" data-preview="/assets/conclusion/valley-sm.webp" loading="lazy" id="tc-scene-1" decoding="async" alt="From the edge of the garden a man looks toward the star above the horizon. A village, a valley, and a mountain lie beneath a sky full of stars." draggable="false"><span class="full"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-expand"></use></svg></span></button><figcaption class="plate-signature"><span>Do You Remember That Star?</span></figcaption></figure></header><div class="copy" data-section="conclusion">
+<p data-num="1135" class="p" id="p1135"><span class="txt">And so I come to the end of my journey of discovery among the hymns of the universe and the many ways it glorifies Allah. It began with a thought that flashed across my mind as I pondered a verse in the Book of Allah. It took me far into the realms of science, knowledge, and faith.</span></p>
+<p data-num="1136" class="p" id="p1136"><span class="txt">I make no claim to have reached my goal or come to the end of the subject. It runs too deep and ranges too far for one book to encompass or one mind to grasp. What I’ve tried to offer is a way of seeing that brings the enduring truths of revelation into conversation with modern science and links the heritage of the past with the future of knowledge.</span></p>
+<p data-num="1137" class="p" id="p1137"><span class="txt">Dear reader, I hope I’ve managed to bring a few notes of this cosmic music to your heart and mind. If this book has any merit, perhaps it lies in getting you to listen, if only for a moment, to the hymns of the universe around you, and to realize that you’re no stranger here. You are part of the very fabric of this existence. You belong to it, and it belongs to you.</span></p>
+<p data-num="1138" class="p" id="p1138"><span class="txt">Do you remember that star I told you about in the first chapter? Here’s what I asked then.</span></p>
+<p data-num="1139" class="question" id="p1139"><span class="txt">When I glorify Allah out of wonder at the way He made that star, am I the only one glorifying Him?</span></p>
+<p data-num="1140" class="p" id="p1140"><span class="txt">Now, as I say goodbye, I hope that one night, when your eye falls on a star, you’ll remember that it, too, has a bond with its Creator. And perhaps, before you look away, you’ll say from the depths of your heart, “Glory be to Allah.”</span></p>
+<p data-num="1141" class="p" id="p1141"><span class="txt">The whole universe glorifies and praises its Lord and bears witness to His oneness and His greatness. Let your own voice be heard glorifying Him in this majestic procession of the universe. Let it be a conscious act, freely chosen.</span></p>
+<div data-num="1142" class="q" id="p1142"><span class="txt"><span class="ayat aya" data-verse="33:42" title="Qur’an 33:42" dir="rtl" lang="ar">﴿وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا﴾</span> <span class="ayah-meaning" data-verse="33:42" title="Qur’an 33:42" lang="en" dir="ltr" data-q="11">And exalt Him morning and afternoon.</span> <a class="source" href="https://quranenc.com/en/browse/english_saheeh/33#42" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">Qur’an 33:42</a><a class="nref" id="r25-1" href="#n25" title="Note 25" aria-label="Note 25" role="doc-noteref" aria-haspopup="dialog">25</a></span></div>
+<p data-num="1143" class="p" id="p1143"><span class="txt">One question I leave to future generations of researchers and thinkers. How can we develop our powers of perception and our spiritual faculties to live in closer harmony with the conscious universe, more fully in tune with the great symphony of existence?</span></p>
+<p data-num="1144" class="p" id="p1144"><span class="txt">As the journey draws to a close, I’d like to end it with a word of thanks and gratitude.</span></p>
+<p data-num="1145" class="p" id="p1145"><span class="txt">First and last, my thanks are to Allah, who inspired me with this idea and helped me turn it into a book. Without His grace and the help He gave me, I could never have completed it.</span></p>
+<p data-num="1146" class="p" id="p1146"><span class="txt">My thanks go to everyone who helped bring this book to light, to the researchers, scholars, and thinkers whose ideas illuminated my way and whose labors I drew on, and to every friend, teacher, and colleague who encouraged and supported me along the way.</span></p>
+<p data-num="1147" class="p" id="p1147"><span class="txt">And thank you, dear reader, for giving me your time and attention and sharing this exhilarating journey of the mind with me. I hope you’ve enjoyed it as much as I have, and that you’ve found something in it to enrich your knowledge, deepen your faith, and broaden the horizons of your awareness.</span></p>
+<p data-num="1148" class="p" id="p1148"><span class="txt">Finally, I hope this book makes a modest contribution to human knowledge, a small step along the vast road to truth. I hope it inspires other researchers and thinkers to continue exploring this fertile field, to plumb the depths of cosmic consciousness and discover more of its secrets and wonders.</span></p>
+<p data-num="1149" class="p" id="p1149"><span class="txt">Until we meet again soon, on other journeys of discovery, with new horizons of thought before us, to explore together more of the mysteries of existence and contemplate more of the Creator’s signs on the horizons and within ourselves.</span></p>
+<p data-num="1150" class="p" id="p1150"><span class="txt">The universe may be too vast for our minds to contain, too deep for our understanding to fathom. We’ll go on trying to discover its secrets, listening to its hymns, joining in as it glorifies Allah.</span></p>
+<p data-num="1151" class="p" id="p1151"><span class="txt">How beautiful to be part of this great cosmic epic, and what a joy to join the choir of those who glorify Him!</span></p>
+<p data-num="1152" class="p" id="p1152"><span class="txt">And now I’d like to go back with you to the verse I began with. This time, let’s read it to the very end.</span></p>
+<div data-num="1153" class="q" id="p1153"><span class="txt"><span class="ayat aya" data-verse="17:44" title="Qur’an 17:44" dir="rtl" lang="ar">﴿تُسَبِّحُ لَهُ السَّمَاوَاتُ السَّبْعُ وَالْأَرْضُ وَمَن فِيهِنَّ ۚ وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ وَلَٰكِن لَّا تَفْقَهُونَ تَسْبِيحَهُمْ ۗ إِنَّهُ كَانَ حَلِيمًا غَفُورًا﴾</span> <span class="ayah-meaning" data-verse="17:44" title="Qur’an 17:44" lang="en" dir="ltr" data-q="12">The seven heavens and the earth and whatever is in them exalt Him. And there is not a thing except that it exalts [Allāh] by His praise, but you do not understand their [way of] exalting. Indeed, He is ever Forbearing and Forgiving.</span> <a class="source" href="https://quranenc.com/en/browse/english_saheeh/17#44" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">Qur’an 17:44</a><a class="nref" id="r1-4" href="#n1" title="Note 1" aria-label="Note 1" role="doc-noteref" aria-haspopup="dialog">1</a></span></div>
+<p data-num="1154" class="p" id="p1154"><span class="txt">For ten years I’ve lingered over the way all things glorify Allah. And here I am, lingering over the last two words of the verse in Arabic… <span class="iq aya inlinev" data-verse="17:44" title="Qur’an 17:44" dir="rtl" lang="ar">﴿حَلِيمًا غَفُورًا﴾</span> <span class="ayah-meaning inline-meaning" data-verse="17:44" title="Qur’an 17:44" lang="en" dir="ltr" data-q="13">Forbearing and Forgiving</span> <a class="verse-ref" href="https://quranenc.com/en/browse/english_saheeh/17#44" rel="noopener noreferrer" target="_blank" title="Noor International Center · QuranEnc.com · v1.1.2" dir="ltr">[Qur’an 17:44]</a>. Now that I’ve finished writing about how the heavens and the earth glorify Him, how much I need Allah to be forbearing with me and to forgive me whenever I myself forget to glorify Him!</span></p>
+<p data-num="1155" class="p" id="p1155"><span class="txt">Imam al-Bukhārī closed his <em>Ṣaḥīḥ</em> with a hadith that Abū Hurayrah, may Allah be pleased with him, related from the Prophet <bdi class="bless" dir="rtl" lang="ar">ﷺ</bdi>. How dear it is to me to close these hymns with it!</span></p>
+<p data-num="1156" class="tint quoted" id="p1156"><span class="txt">“Two phrases are dear to the Most Merciful, light on the tongue and heavy in the balance. ‘Glory be to Allah and praise be to Him’ and ‘Glory be to Allah, the Magnificent.’”<a class="nref" id="r26-1" href="#n26" title="Note 26" aria-label="Note 26" role="doc-noteref" aria-haspopup="dialog">26</a></span></p>
+<p data-num="1157" class="p prayer" id="p1157"><span class="txt">O Allah, let this work be done in all sincerity, seeking Your noble countenance alone. Make it a means of guiding hearts, enlightening minds, and purifying souls.</span></p>
+<p data-num="1158" class="farewell" id="p1158"><span class="txt">And our final prayer is, “All praise belongs to Allah, Lord of all worlds.”</span></p>
+</div><div class="fin"><svg class="starlight" aria-hidden="true" focusable="false" viewBox="0 0 256 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path opacity=".6" d="M4 32h33m10 0h46m70 0h46m10 0h33"></path><path d="M2 32h5m242 0h5M39 32l3-3 3 3-3 3ZM211 32l3-3 3 3-3 3Z"></path><g transform="translate(128 32)"><circle r="30" stroke-dasharray=".1 3.04"></circle><circle r="23" stroke-width=".7" opacity=".8"></circle><path stroke-width=".85" d="M-59 32Q-50 11-27 4M59-32Q50-11 27-4" transform="rotate(22) scale(1 .72)"></path><path d="M0-29 3-8 13-13 8-3 29 0 8 3 13 13 3 8 0 29-3 8-13 13-8 3-29 0-8-3-13-13-3-8Z"></path><path fill="currentColor" d="M0-13 2-2 11 0 2 2 0 13-2 2-11 0-2-2Z"></path><g fill="currentColor"><circle cx="-71" cy="-6" r="1"></circle><circle cx="-48" cy="-10" r="1.25"></circle><circle cx="71" cy="6" r="1"></circle><circle cx="48" cy="10" r="1.25"></circle></g></g></svg></div></section>
+</div>
+<section id="notes" class="appendix" role="doc-endnotes" data-current="Notes and Sources"><span class="legacy" id="sec12" aria-hidden="true"></span><div id="references"><h2 id="heading-notes"><span class="kicker">Chapter 16</span>Notes and Sources</h2><p class="source-guide">Select a note number in the text to read it without losing your place. Select the title to open the source. The return links take you back to each passage that cites the note. Some journals make only the abstract available.</p><nav class="notemenu" aria-label="Browse notes"><a href="#n1" aria-label="Note 1">1</a><a href="#n11" aria-label="Note 11">11</a><a href="#n21" aria-label="Note 21">21</a><a href="#n26" aria-label="Note 26">26</a></nav><ol>
+<li id="n1"><span class="refno">1</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya44.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 17:44 · Al-Isrāʾ</a><p>The opening passage quotes the verse as far as “their [way of] exalting.” The verse appears in full at the close. The Arabic text of the verses follows the electronic muṣḥaf of King Saud University.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r1-1" aria-label="Return to reference 1 for note 1" title="Return to reference 1 for note 1">↩︎ Return 1</a><a class="backref" href="#r1-2" aria-label="Return to reference 2 for note 1" title="Return to reference 2 for note 1">↩︎ Return 2</a><a class="backref" href="#r1-3" aria-label="Return to reference 3 for note 1" title="Return to reference 3 for note 1">↩︎ Return 3</a><a class="backref" href="#r1-4" aria-label="Return to reference 4 for note 1" title="Return to reference 4 for note 1">↩︎ Return 4</a></span></div></div></li>
+<li id="n2"><span class="refno">2</span><div><a class="note-text name" href="https://www.feynmanlectures.caltech.edu/III_01.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">The Feynman Lectures on Physics · Quantum Behavior</a><div class="meta" lang="en" dir="ltr">R. P. Feynman, R. B. Leighton &amp; M. Sands · Vol. III, Ch. 1 · Caltech, online edition.</div><p>The end of the chapter distinguishes between the probability of an electron arriving at a given point and a prediction of where it will arrive in a single trial.</p><div class="reflinks"><bdi dir="ltr">feynmanlectures.caltech.edu</bdi><span><a class="backref" href="#r2-1" aria-label="Return to reference 1 for note 2" title="Return to reference 1 for note 2">↩︎ Return</a></span></div></div></li>
+<li id="n3"><span class="refno">3</span><div><a class="note-text name" href="https://doi.org/10.1038/36057" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Dephasing in electron interference by a ‘which-path’ detector</a><div class="meta" lang="en" dir="ltr">E. Buks, R. Schuster, M. Heiblum, D. Mahalu &amp; V. Umansky · Nature 391, 871–874 (1998) · DOI 10.1038/36057.</div><p>The visibility of the interference pattern changed as the sensitivity of the which-path detector in a two-path device was varied.</p><div class="reflinks"><bdi dir="ltr">doi.org</bdi><span><a class="backref" href="#r3-1" aria-label="Return to reference 1 for note 3" title="Return to reference 1 for note 3">↩︎ Return</a></span></div></div></li>
+<li id="n4"><span class="refno">4</span><div><a class="note-text name" href="https://plato.stanford.edu/entries/panpsychism/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Panpsychism</a><div class="meta" lang="en" dir="ltr">P. Goff, W. Seager &amp; S. Allen-Hermanson · Stanford Encyclopedia of Philosophy · Revision of 13 May 2022.</div><p>A philosophical account of the view that consciousness is fundamental and pervasive in nature. It distinguishes approaches that begin with the constituents of nature from those that begin with the universe as a whole.</p><div class="reflinks"><bdi dir="ltr">plato.stanford.edu</bdi><span><a class="backref" href="#r4-1" aria-label="Return to reference 1 for note 4" title="Return to reference 1 for note 4">↩︎ Return 1</a><a class="backref" href="#r4-2" aria-label="Return to reference 2 for note 4" title="Return to reference 2 for note 4">↩︎ Return 2</a></span></div></div></li>
+<li id="n5"><span class="refno">5</span><div><a class="note-text name" href="https://plato.stanford.edu/entries/idealism/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Idealism</a><div class="meta" lang="en" dir="ltr">P. Guyer &amp; R.-P. Horstmann · Stanford Encyclopedia of Philosophy, introductory discussion.</div><p>The opening of the entry distinguishes the various forms of metaphysical idealism from idealism concerning our knowledge of things.</p><div class="reflinks"><bdi dir="ltr">plato.stanford.edu</bdi><span><a class="backref" href="#r5-1" aria-label="Return to reference 1 for note 5" title="Return to reference 1 for note 5">↩︎ Return</a></span></div></div></li>
+<li id="n6"><span class="refno">6</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya74.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 2:74 · Al-Baqarah</a><p>From what Allah says of stones after describing the hardening of hearts.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r6-1" aria-label="Return to reference 1 for note 6" title="Return to reference 1 for note 6">↩︎ Return</a></span></div></div></li>
+<li id="n7"><span class="refno">7</span><div><a class="note-text name" href="https://sunnah.com/muslim:2277" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Ṣaḥīḥ Muslim, Book of Virtues, hadith 2277</a><p>Related by Jābir ibn Samurah, in the chapter on the excellence of the lineage of the Prophet <bdi class="bless" dir="rtl" lang="ar">ﷺ</bdi> and the stone that greeted him before his prophethood.</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r7-1" aria-label="Return to reference 1 for note 7" title="Return to reference 1 for note 7">↩︎ Return</a></span></div></div></li>
+<li id="n8"><span class="refno">8</span><div><a class="note-text name" href="https://doi.org/10.1126/science.aan3211" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Satellite-based entanglement distribution over 1200 kilometers</a><div class="meta" lang="en" dir="ltr">J. Yin et al. · Science 356 (6343), 1140–1144 (2017) · DOI 10.1126/science.aan3211.</div><p>The two receiving stations on the ground were 1,203 km apart. The researchers recorded a violation of a Bell inequality in measurements on pairs of entangled photons.</p><div class="reflinks"><bdi dir="ltr">doi.org</bdi><span><a class="backref" href="#r8-1" aria-label="Return to reference 1 for note 8" title="Return to reference 1 for note 8">↩︎ Return</a></span></div></div></li>
+<li id="n9"><span class="refno">9</span><div><a class="note-text name" href="https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/mitsts_042j_f20_lecnote_bellsinequality.pdf#page=14" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Bell’s Inequality and Quantum Entanglement</a><div class="meta" lang="en" dir="ltr">D. Kaiser · MIT OpenCourseWare, 8.225 / STS.042, Fall 2020, p. 14.</div><p>Comparing the detector settings and outcomes on the two sides reveals the nature of the correlation. The image of ready-made answers is a simple way of illustrating local hidden variables, assuming independent choice of measurement settings. Entanglement alone cannot be used to send information faster than light.</p><div class="reflinks"><bdi dir="ltr">ocw.mit.edu</bdi><span><a class="backref" href="#r9-1" aria-label="Return to reference 1 for note 9" title="Return to reference 1 for note 9">↩︎ Return</a></span></div></div></li>
+<li id="n10"><span class="refno">10</span><div><a class="note-text name" href="https://doi.org/10.1126/science.aat7744" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Glutamate triggers long-distance, calcium-based plant defense signaling</a><div class="meta" lang="en" dir="ltr">M. Toyota et al. · Science 361 (6407), 1112–1115 (2018) · DOI 10.1126/science.aat7744.</div><p>The researchers tracked the signal from the wound and the response of distant cells in the plant. Communication here means the transmission of a detectable signal.</p><div class="reflinks"><bdi dir="ltr">doi.org</bdi><span><a class="backref" href="#r10-1" aria-label="Return to reference 1 for note 10" title="Return to reference 1 for note 10">↩︎ Return</a></span></div></div></li>
+<li id="n11"><span class="refno">11</span><div><a class="note-text name" href="https://arxiv.org/abs/0807.3697" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Stars in other universes: stellar structure with different fundamental constants</a><div class="meta" lang="en" dir="ltr">F. C. Adams · Journal of Cosmology and Astroparticle Physics 08 (2008), 010 · DOI 10.1088/1475-7516/2008/08/010.</div><p>In his model, Adams varied the gravitational constant, the fine-structure constant, and a parameter governing nuclear reactions. He looked for values that would permit sustained stellar fusion. The model does not measure the probability of life arising.</p><div class="reflinks"><bdi dir="ltr">arxiv.org</bdi><span><a class="backref" href="#r11-1" aria-label="Return to reference 1 for note 11" title="Return to reference 1 for note 11">↩︎ Return</a></span></div></div></li>
+<li id="n12"><span class="refno">12</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya49.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 54:49 · Al-Qamar</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r12-1" aria-label="Return to reference 1 for note 12" title="Return to reference 1 for note 12">↩︎ Return</a></span></div></div></li>
+<li id="n13"><span class="refno">13</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura22-aya18.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 22:18 · Al-Ḥajj</a><p>The verse speaks of the prostration of the sun, the moon, the stars, the mountains, the trees, the animals, and many human beings.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r13-1" aria-label="Return to reference 1 for note 13" title="Return to reference 1 for note 13">↩︎ Return</a></span></div></div></li>
+<li id="n14"><span class="refno">14</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura59-aya21.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 59:21 · Al-Ḥashr</a><p>The mountain’s humility and its splitting apart occur in a parable that asks us to imagine the Qur’an being sent down upon it.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r14-1" aria-label="Return to reference 1 for note 14" title="Return to reference 1 for note 14">↩︎ Return</a></span></div></div></li>
+<li id="n15"><span class="refno">15</span><div><a class="note-text name" href="https://qurangallery.com/maktabah/book/12727" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Ibn Rushd al-Ḥafīd, Faṣl al-Maqāl, pp. 31–32</a><p>Page numbers follow the electronic text in the Quran Gallery library. The paragraph begins “And since this revealed Law…” Ibn Rushd is discussing demonstrative reasoning and the teachings of revealed law.</p><div class="reflinks"><bdi dir="ltr">qurangallery.com</bdi><span><a class="backref" href="#r15-1" aria-label="Return to reference 1 for note 15" title="Return to reference 1 for note 15">↩︎ Return</a></span></div></div></li>
+<li id="n16"><span class="refno">16</span><div><a class="note-text name" href="https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats</a><div class="meta" lang="en" dir="ltr">S. Khan et al. · eNeuro 11 (8), ENEURO.0291-24.2024 (2024) · DOI 10.1523/ENEURO.0291-24.2024.</div><p>In eight male rats exposed to 4% isoflurane, the researchers compared the time to loss of the righting reflex before and after administration of epothilone B. It took longer in seven of the eight rats, with a mean difference of 69 seconds across the group. See Figure 1 and Table 1. This is a behavioral measure. The finding does not establish a quantum mechanism for consciousness.</p><div class="reflinks"><bdi dir="ltr">eneuro.org</bdi><span><a class="backref" href="#r16-1" aria-label="Return to reference 1 for note 16" title="Return to reference 1 for note 16">↩︎ Return</a></span></div></div></li>
+<li id="n17"><span class="refno">17</span><div><a class="note-text name" href="https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Spectroscopy 101 – How Absorption and Emission Spectra Work</a><div class="meta" lang="en" dir="ltr">NASA Science · James Webb Space Telescope · Spectroscopy 101.</div><p>Absorption lines in the light of a star can reveal the presence of particular elements in its atmosphere.</p><div class="reflinks"><bdi dir="ltr">science.nasa.gov</bdi><span><a class="backref" href="#r17-1" aria-label="Return to reference 1 for note 17" title="Return to reference 1 for note 17">↩︎ Return</a></span></div></div></li>
+<li id="n18"><span class="refno">18</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya72.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 33:72 · Al-Aḥzāb</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r18-1" aria-label="Return to reference 1 for note 18" title="Return to reference 1 for note 18">↩︎ Return</a></span></div></div></li>
+<li id="n19"><span class="refno">19</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya30.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 2:30 · Al-Baqarah</a><p>From Allah’s words to the angels at the beginning of the verse.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r19-1" aria-label="Return to reference 1 for note 19" title="Return to reference 1 for note 19">↩︎ Return</a></span></div></div></li>
+<li id="n20"><span class="refno">20</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya29.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 7:29 · Al-Aʿrāf</a><p>The closing words of the verse, preceded by the command to act justly and to devote one’s worship sincerely to Allah.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r20-1" aria-label="Return to reference 1 for note 20" title="Return to reference 1 for note 20">↩︎ Return</a></span></div></div></li>
+<li id="n21"><span class="refno">21</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya3.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 57:3 · Al-Ḥadīd</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r21-1" aria-label="Return to reference 1 for note 21" title="Return to reference 1 for note 21">↩︎ Return</a></span></div></div></li>
+<li id="n22"><span class="refno">22</span><div><a class="note-text name" href="https://sunnah.com/muslim:2713a" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Ṣaḥīḥ Muslim, Book of Remembrance, Supplication, Repentance, and Seeking Forgiveness, hadith 2713</a><p>Related by Abū Hurayrah, in the chapter on what to say when going to bed. The excerpt is part of a longer prayer. It is followed by a plea for help in paying off debts and for freedom from poverty.</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r22-1" aria-label="Return to reference 1 for note 22" title="Return to reference 1 for note 22">↩︎ Return</a></span></div></div></li>
+<li id="n23"><span class="refno">23</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura2-aya156.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 2:156 · Al-Baqarah</a><p>Part of what those who are patient say when calamity befalls them.</p><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r23-1" aria-label="Return to reference 1 for note 23" title="Return to reference 1 for note 23">↩︎ Return</a></span></div></div></li>
+<li id="n24"><span class="refno">24</span><div><a class="note-text name" href="https://sunnah.com/bukhari:6502" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Ṣaḥīḥ al-Bukhārī, Book of Heart-Softening Narrations, hadith 6502</a><p>Chapter on humility. Abū Hurayrah relates this from the Prophet <bdi class="bless" dir="rtl" lang="ar">ﷺ</bdi>, who reports the words of his Lord, mighty and majestic. The passage quoted concerns drawing near to Allah through obligatory and voluntary acts of worship.</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r24-1" aria-label="Return to reference 1 for note 24" title="Return to reference 1 for note 24">↩︎ Return</a></span></div></div></li>
+<li id="n25"><span class="refno">25</span><div><a class="note-text name" href="https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya42.html" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Qur’an 33:42 · Al-Aḥzāb</a><div class="reflinks"><bdi dir="ltr">quran.ksu.edu.sa</bdi><span><a class="backref" href="#r25-1" aria-label="Return to reference 1 for note 25" title="Return to reference 1 for note 25">↩︎ Return</a></span></div></div></li>
+<li id="n26"><span class="refno">26</span><div><a class="note-text name" href="https://sunnah.com/bukhari:7563" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">Ṣaḥīḥ al-Bukhārī, Book of Divine Oneness, hadith 7563</a><p>The final hadith in the Ṣaḥīḥ, related by Abū Hurayrah, in the chapter on the words of Allah, “And We place the scales of justice for the Day of Resurrection” (Qur’an 21:47).</p><div class="reflinks"><bdi dir="ltr">sunnah.com</bdi><span><a class="backref" href="#r26-1" aria-label="Return to reference 1 for note 26" title="Return to reference 1 for note 26">↩︎ Return</a></span></div></div></li>
+</ol></div></section></main>
 
-</body>
-</html>
+
+
+<div class="tc-ending" dir="ltr">
+ <nav class="tc-pager" aria-label="Browse the book">
+  <a href="/en/chapter15" rel="prev"><span class="tc-page-arrow"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></span><span class="tc-page-copy"><span class="tc-page-label">Previous chapter</span><span class="tc-page-title">Hymns of Healing and Pulses of Praise</span></span></a>
+  <a href="/en/introduction"><span class="tc-page-arrow"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></span><span class="tc-page-copy"><span class="tc-page-label">Back to the beginning</span><span class="tc-page-title">Opening Hymns</span></span></a>
+ </nav>
+ <section id="comments" aria-labelledby="tc-reflect-title">
+  <div class="tc-reflect-intro">
+   <svg class="tc-feather" aria-hidden="true" focusable="false" viewBox="0 0 230 124" fill="none" width="230" height="124">
+ <g stroke="currentColor" stroke-width=".8">
+  <ellipse cx="96" cy="66" rx="104" ry="33" transform="rotate(16 96 66)" opacity=".41"></ellipse>
+  <ellipse cx="106" cy="55" rx="116" ry="37" transform="rotate(-25 106 55)" opacity=".26"></ellipse>
+  <circle cx="102" cy="61" r="49" opacity=".38" stroke-dasharray="1.6 4"></circle>
+  <circle cx="102" cy="61" r="43" opacity=".25"></circle>
+ </g>
+ <g fill="currentColor">
+  <path d="M131 15c-7 22-7 34-16 45l-10 4 7 1c-6 7-9 10-20 13l6 1c-6 5-13 7-22 8 14-21 26-36 40-51-17 15-31 31-43 49-2-9 2-17 6-24l2 6 1-12c6-10 12-15 19-21l-1 8 4-11c8-6 18-12 27-16Z"></path>
+  <path d="M61 101c12-25 34-50 53-63C91 60 77 80 65 101Z"></path>
+  <path d="M57 21c.6 6 1.8 7.4 8 8-6 .5-7.5 2-8 8-.8-6-2-7.5-8-8 6-.7 7.3-2 8-8M153 61c.6 8 2 9 9 10-7 1-8 2-9 10-1-8-2-9-9-10 7-1 8.5-2 9-10M189 35c.4 4 1 5 5 5-4 .6-4.6 1-5 5-.5-4-1-4.4-5-5 4-.4 4.5-1 5-5"></path>
+  <circle cx="31" cy="63" r="2.5"></circle><circle cx="149" cy="25" r="1.7"></circle><circle cx="127" cy="103" r="1.6"></circle><circle cx="181" cy="99" r="2.5"></circle>
+ </g>
+ <path d="M56 105c-24 6-17 10 1 6s48-12 48-8-23 8-15 9 36-6 55-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path>
+</svg>
+   <h2 id="tc-reflect-title">Reflection Journal</h2>
+   <p>What has stayed with you from this journey?</p>
+  </div>
+  <div class="write-end" id="commentBox"><button type="button" data-dialog="diary" aria-haspopup="dialog">Write your reflections</button>
+  <p id="commentStatus">Your browser saves what you write on this device. You can also download it as a text file.</p></div>
+ </section>
+</div><footer><nav class="booklinks" aria-label="Browse the book"><a href="/en/">Home</a><a href="/en/introduction">Introduction</a><a href="/en/contents#chapter-16">Book contents</a><button type="button" data-dialog="album">Gallery</button><a href="/en/about">About the author</a><a href="/conclusion" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav><a class="tc-logo tc-foot" href="/en/" aria-label="Hymns of the Universe · Home"><img src="/assets/home/logo.svg" width="263" height="134" alt="Hymns of the Universe"></a><a href="#cover">Back to the beginning of the chapter <svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-up"></use></svg></a></footer><a class="top" href="#cover" aria-label="Back to the top" hidden=""><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-up"></use></svg></a>
+<dialog id="contents" aria-labelledby="contents-title"><div class="modhead"><h2 id="contents-title">Chapter 16 contents</h2><button data-close="" aria-label="Close"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div>
+<div class="find"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-search"></use></svg><input id="q" type="search" placeholder="Search the chapter and notes" aria-label="Search this chapter" autocomplete="off" enterkeyhint="search" spellcheck="false"></div>
+<div id="matches" hidden=""><p aria-live="polite" id="total"></p><div id="hits"></div></div>
+<nav class="booklinks" aria-label="Browse the book"><a href="/en/">Home</a><a href="/en/introduction">Introduction</a><a href="/en/contents#chapter-16">Book contents</a><button type="button" data-dialog="album">Gallery</button><a href="/en/about">About the author</a><a href="/conclusion" lang="ar" dir="rtl" hreflang="ar">العربية</a></nav><nav id="list" aria-label="Chapter contents"><a class="toc-home" href="#cover"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-home"></use></svg>Chapter cover</a>
+<div class="item"><div class="tocrow"><a href="#contents-outline">Outline of the Conclusion</a></div></div><div class="item"><div class="tocrow"><a href="#intro">Ten Years!</a></div></div><div class="item"><div class="tocrow"><a href="#symphony">A Symphony We Cannot Hear</a></div></div><div class="item"><div class="tocrow"><a href="#faith">Faith and Science… A Remarkable Convergence</a></div></div><div class="item"><div class="tocrow"><a href="#pulse">The Pulse of the Universe and Its Hymns</a></div></div><div class="item"><div class="tocrow"><a href="#signs">Between the Verses of the Qur’an and the Theories of Science</a></div></div><div class="item"><div class="tocrow"><a href="#journey">A Journey of Research and Verification</a></div></div><div class="item"><div class="tocrow"><a href="#horizons">Prospects for Research and Discovery</a></div></div><div class="item"><div class="tocrow"><a href="#future">A Vision for the Future</a></div></div><div class="item"><div class="tocrow"><a href="#steps">The Next Steps</a><button type="button" class="branch" aria-controls="subs-steps" aria-label="Headings in The Next Steps" aria-expanded="false"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-down"></use></svg></button></div><div class="subs" id="subs-steps" hidden><a href="#p1091" class="level-h3">First · The Physics of Consciousness</a><a href="#p1093" class="level-h3">Second · Quantum Neuroscience</a><a href="#p1098" class="level-h3">Third · The Language of the Universe</a><a href="#p1100" class="level-h3">Fourth · Scientific Interpretation of Qur’anic Texts</a><a href="#p1102" class="level-h3">Fifth · Practical Applications of Cosmic Consciousness</a></div></div><div class="item"><div class="tocrow"><a href="#human">Humanity and the Conscious Universe</a></div></div><div class="item"><div class="tocrow"><a href="#return">Returning to Allah</a></div></div><div class="item"><div class="tocrow"><a href="#conclusion">The Very Last Notes of These Hymns</a></div></div><div class="item"><div class="tocrow"><a href="#notes">Notes and Sources</a></div></div><div class="item"><div class="tocrow"><a href="#comments">Reflection Journal</a></div></div></nav></dialog><dialog id="album" aria-labelledby="galleryTitle"><div class="modhead"><h2 id="galleryTitle">Two Closing Illustrations</h2><button data-close="" aria-label="Close"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div><p class="gallery-label">From a winter night to a farewell to the reader</p><div id="panels"></div></dialog><dialog id="settings" aria-labelledby="settings-title"><div class="modhead"><h2 id="settings-title">Reading settings</h2><button data-close="" aria-label="Close"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div>
+<div class="pref"><span>Text size</span><div class="sz"><button id="plus" aria-label="Increase text size"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-plus"></use></svg></button><output id="size" aria-live="polite">22</output><button id="minus" aria-label="Decrease text size"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-minus"></use></svg></button></div></div>
+<div class="pref"><span>Page color</span><div class="colors"><button data-skin="paper">Ivory</button><button data-skin="day">White</button><button data-skin="night">Night</button></div></div>
+<div class="pref"><span>Typeface</span><div class="fonts"><button data-font="naskh">Lora</button><button data-font="amiri">DM Sans</button></div></div>
+<div class="pref actions"><button id="print"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-print"></use></svg>Print chapter</button><button id="reset">Reset</button></div></dialog><dialog id="diary" aria-labelledby="journal-title"><div class="modhead"><h2 id="journal-title">Reflection journal</h2><button data-close="" aria-label="Close"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div><div class="journalbody"><p id="journal-hint">Write down what caught your attention. You can download your reflections as a text file.</p>
+<textarea aria-label="My reflections" placeholder="My reflections on the Concluding Hymns…" rows="9" id="memo"></textarea>
+<div class="actions"><button id="save" class="solid"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-download"></use></svg>Download reflections</button><span id="memostate" aria-live="polite"></span></div></div></dialog><dialog id="footnote" aria-labelledby="footnote-title"><div class="modhead"><h2 id="footnote-title">Note</h2><button data-close="" aria-label="Close"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg></button></div><div id="excerpt"></div><div class="actions"><button class="solid" data-close="">Continue reading</button><a id="nlink" href="#notes">Go to note</a></div></dialog><dialog id="viewer" aria-label="View illustration"><div class="viewtools"><button data-close="" aria-label="Close image"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-x"></use></svg>Close</button><strong id="picturePosition" aria-live="polite"></strong><button id="zoom"><svg aria-hidden="true" class="ico " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><use href="#i-zoom"></use></svg><span>Zoom in</span></button></div><div id="viewport"><img id="big" alt=""></div><div id="detail-caption" hidden=""></div><nav class="pictureNav" aria-label="Browse images"><button id="prevImage">Previous</button><button id="allImages">All images</button><button id="inBook">In chapter</button><button id="nextImage">Next</button></nav></dialog>
+<script src="/assets/conclusion/en/reader.js?v=22e4515085f2"></script>
+<script type="text/plain" id="font-licence">
+Noto Arabic fonts. Copyright 2010, 2012–2020 Google Inc. and 2015–2020 Google LLC. SIL Open Font License 1.1.
+PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting --
+ in part or in whole --
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+
+Amiri
+Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri).
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org/
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display".
+The above fonts are licensed under the SIL Open Font License, Version 1.1, reproduced above.
+</script>
+</body></html>
