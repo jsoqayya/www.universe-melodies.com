@@ -1,0 +1,52 @@
+/* The language link stays with the book destinations, even when tools collapse. */
+header .tc-reader-nav .tc-destinations a.tc-language {
+  background:#102b46;
+  border:1px solid #b78a50;
+  color:#ffdda0;
+  min-width:46px;
+  gap:6px;
+  padding-inline:12px;
+  font:700 14px/1.5 TCNav,Tahoma,Arial,sans-serif;
+}
+header .tc-reader-nav .tc-destinations a.tc-language[lang=en] {
+  font-family:Arial,sans-serif;
+}
+header .tc-reader-nav .tc-destinations a.tc-language:hover {
+  background:#1b435e;
+  color:#fff5e3;
+}
+header .tc-reader-nav .tc-destinations a.tc-language:focus-visible {
+  outline:3px solid #b77c28;
+  outline-offset:2px;
+}
+header .tc-reader-nav .tc-destinations .tc-language svg {
+  width:17px;
+  height:17px;
+  margin:0;
+}
+/* Keep the Arabic label in the navigation face even on pages that set Amiri for all Arabic links. */
+header a.tc-language[lang=ar] {font-family:TCNav,Tahoma,Arial,sans-serif!important}
+@media (min-width:1171px) and (max-width:1310px) {
+  header .tc-reader-nav:is(.bar,.bar-inner,nav) {gap:10px;padding-inline:2%}
+  header .tc-reader-nav .tc-destinations a:is(.tc-book,.tc-home,.tc-language),
+  header .tc-reader-nav :is(.tools,.navbtns)>:not(.tc-chapter) {padding-inline:7px}
+}
+@media (max-width:455px), (min-width:681px) and (max-width:805px) {
+  header .tc-reader-nav .tc-destinations {gap:4px}
+  header .tc-reader-nav .tc-destinations a:is(.tc-book,.tc-home,.tc-language) {
+    padding-inline:7px;
+    font-size:13px;
+  }
+  header .tc-reader-nav .tc-destinations a svg {display:none}
+}
+@media (max-width:365px) {
+  header .tc-reader-nav .tc-destinations a:is(.tc-book,.tc-home,.tc-language) {
+    padding-inline:5px;
+    font-size:12px;
+  }
+  header .tc-reader-nav .tc-destinations {gap:3px}
+  header .tc-reader-nav a.tc-logo {width:64px}
+}
+@media (min-width:500px) and (max-width:585px), (min-width:981px) and (max-width:1100px) {
+  html[lang=en] header .tc-reader-nav .tools button.tool[aria-label]:not(.tc-chapter) span {display:none}
+}
