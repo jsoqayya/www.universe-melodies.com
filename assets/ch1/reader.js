@@ -191,14 +191,15 @@ const branchSet=all('.idx-group'),navroot=$('.toc-nav');
  });
  if($('#jump')){
  const num=$('#number'),err=$('#jump-error');
+ const notesByNumber=new Map(all('#notes li[role="doc-endnote"][value]').map(li=>[li.value,li]));
  num.addEventListener('input',()=>{err.hidden=true});
  $('#jump').addEventListener('submit',ev=>{
   ev.preventDefault();
   const value=num.value.trim().replace(/[٠-٩۰-۹]/g,c=>String(c.charCodeAt(0)&15));
-  const n=Number(value);
-  if(!/^\d{1,3}$/.test(value)||n<1||n>296){err.hidden=false;num.select();return}
-  err.hidden=true;const target=document.getElementById('fn-'+n);
-  if(target){location.hash=target.id;target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
+  const target=/^\d{1,3}$/.test(value) && notesByNumber.get(Number(value));
+  if(!target){err.hidden=false;num.select();return}
+  err.hidden=true;location.hash=target.id;
+  target.focus({preventScroll:true});target.scrollIntoView({block:'start'});
  });
  }
  const requested=new URLSearchParams(location.search).get('ref');

@@ -32,7 +32,9 @@
         });
       }
     }
-    const id = target && (target.id || target.dataset.section);
+    // A section published in only one edition can specify an existing destination.
+    const alternate = target && target.closest('[data-language-target]');
+    const id = alternate ? alternate.dataset.languageTarget : target && (target.id || target.dataset.section);
     link.setAttribute('href', id && id !== 'cover' ? page + '#' + id : page);
   }
 
