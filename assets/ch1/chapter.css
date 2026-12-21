@@ -1466,3 +1466,44 @@ html[data-mode=night]{--ay-surface:#393324;--ay-line:#927747;--ay-text:#fff3cb;-
 [data-page-guide]{display:none!important}#fn-263 bdi.actual{display:block;max-width:100%;overflow-wrap:anywhere;white-space:normal;unicode-bidi:isolate}
 
 .ch-bookmark{display:block;height:0;overflow:hidden;scroll-margin-top:calc(var(--head) + 12px);pointer-events:none}
+
+/* على حدود الوعي */
+#human-awareness .cover h2{font-size:clamp(42px,5.25vw,80px);line-height:1.55}
+#human-awareness .cover h2 span{line-height:1.55;font-size:.52em;white-space:normal;margin-top:.17em}
+#human-awareness .cover-text{width:44%}
+#human-awareness .cover{isolation:isolate}
+#life-body .aya{unicode-bidi:isolate}
+#life-body .life-leaf h3>span{min-width:0}
+#life-body .panel{overflow-wrap:anywhere}
+#human-awareness .scene{width:71%}
+#human-awareness .scene img{object-position:center}
+#human-awareness .life-leaf{margin-block:2.6em}
+#life-body .aya{font-family:Amiri,var(--book);font-weight:400;color:var(--accent);font-size:1.07em}
+#life-body .revelation .aya{color:var(--tone);font-size:1.14em}
+#life-body .revelation p{text-align:center}
+#life-body .surah{display:block;font:400 .63em/1.8 var(--ui);color:var(--sub);margin-top:.64em}
+#life-body .life-surah{display:inline;font:400 .64em/1.5 var(--ui);color:var(--sub)}
+#life-body h4{margin-top:1.6em;font-size:1.19em;color:var(--accent)}
+#life-body h3 small{font-size:.48em;color:var(--brass)}
+#life-body .had{--wash:var(--sky);--rim:var(--sky2);color:var(--ink)}
+#life-body .panel{break-inside:avoid}
+#life-body .reflection p{font-weight:700}
+#life-body .fn a{min-width:1.96em}
+#notes .sources a{overflow-wrap:anywhere;white-space:normal;max-width:100%}
+.life-jump{margin:0 auto 2.2em;display:flex;align-items:center;justify-content:center;gap:12px;width:fit-content;max-width:96%;padding:12px 25px;border:1px solid var(--mint2);color:var(--accent);background:var(--mint);border-radius:14px;font:700 16px/1.75 var(--ui);text-align:center}
+.life-jump:after{content:"↓";color:var(--gold);font:20px serif}
+.life-jump:hover{border-color:var(--gold)}
+@media screen and (max-width:760px){#human-awareness .cover{height:auto;min-height:0;display:block;padding:0 0 1.5em}
+#human-awareness .scene{display:block;width:100%;height:auto;max-height:none;position:relative;inset:auto;mask-image:linear-gradient(to bottom,black 74%,transparent);-webkit-mask-image:linear-gradient(to bottom,black 74%,transparent)}
+#human-awareness .scene img{width:100%;height:auto}
+#human-awareness .cover-text{width:100%;margin:-2.2vw auto 0;padding:0 10px}
+#human-awareness .cover h2{font-size:clamp(32px,10.2vw,56px);margin:7px auto 10px}
+#human-awareness .cover h2 span{font-size:.55em}
+#life-body .life-leaf{margin-block:1.8em}
+.life-jump{font-size:14px;padding:10px 18px;gap:8px}}
+@media print{
+.life-jump{display:none!important}
+#human-awareness .cover h2{font-size:30pt}
+#life-body .life-leaf{margin-block:1.3em}
+#life-body .revelation .aya{font-size:1.04em}
+}

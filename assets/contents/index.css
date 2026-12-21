@@ -264,3 +264,9 @@ mark{color:#523200;background:#ffe4a0;border-radius:3px}
  .entry .line,.entry .outline{border:none}
  .entry summary .topic{color:#112f40}
 }
+
+/* Nested headings in the chapter one index */
+#chapter-1 .life-heading .caption{font-weight:700;color:#1b514d}
+#chapter-1 .life-detail{padding-inline-start:clamp(28px,5vw,50px)}
+#chapter-1 .life-detail>a:before{width:4px;height:4px;border-radius:50%;background:#a28a62}
+@media print{#chapter-1 .life-detail{padding-inline-start:18pt}}
