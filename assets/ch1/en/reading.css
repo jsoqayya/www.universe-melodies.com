@@ -157,3 +157,9 @@ html[lang=en] #main .life-jump{font-family:var(--ui);text-wrap:balance}
  #main #life-body h3,#main #life-body h4{break-after:avoid}
  #main #life-body p{widows:3;orphans:3}
 }
+#notes #notes-life .sources{gap:.32em 1.15em;margin-top:.56em}
+#notes #notes-life .sources a{display:inline-flex;align-items:center;gap:.32em;color:var(--blue);font:400 14px/1.7 var(--ui);border-bottom:1px solid var(--sky2);margin:0 0 .25em}
+#notes #notes-life .sources a:hover{color:var(--accent);border-color:currentColor}
+#notes #notes-life .sources a .svg{width:14px;height:14px;flex-shrink:0;margin:0}
+#main #life-body .life-leaf h3>span{text-wrap:balance}
+@media print{#notes #notes-life .sources a{font-size:9pt;border:0}#notes #notes-life .sources a .svg{display:none}}
