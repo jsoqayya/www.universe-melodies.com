@@ -196,8 +196,8 @@ const branchSet=all('.idx-group'),navroot=$('.toc-nav');
   ev.preventDefault();
   const value=num.value.trim().replace(/[٠-٩۰-۹]/g,c=>String(c.charCodeAt(0)&15));
   const n=Number(value);
-  if(!/^\d{1,3}$/.test(value)||n<1||n>296){err.hidden=false;num.select();return}
-  err.hidden=true;const target=document.getElementById('fn-'+n);
+  if(!/^\d{1,3}$/.test(value)||n<1||n>363){err.hidden=false;num.select();return}
+  err.hidden=true;const target=document.querySelector('#notes li[role="doc-endnote"][value="'+n+'"]');
   if(target){location.hash=target.id;target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}
  });
  }

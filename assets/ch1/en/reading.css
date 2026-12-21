@@ -3,7 +3,7 @@
 @font-face{font-family:BookDisplay;src:url('../../home/en/playfair-display.woff') format('woff');font-style:normal;font-weight:400 900;font-display:swap}
 @font-face{font-family:BookUI;src:url('../../home/en/dm-sans.woff') format('woff');font-weight:400;font-display:swap}
 @font-face{font-family:BookUI;src:url('../../home/en/dm-sans-bold.woff') format('woff');font-weight:700;font-display:swap}
-html[lang=en],html[lang=en] :is(#chapter-opening,#part-1,#part-2,#part-3,#part-4,#part-5,#part-6,#part-7,#conclusion,#notes){
+html[lang=en],html[lang=en] :is(#chapter-opening,#part-1,#part-2,#human-awareness,#part-3,#part-4,#part-5,#part-6,#part-7,#conclusion,#notes){
  --book:BookLora,Georgia,TN,serif;--ui:BookUI,'Trebuchet MS',Arial,TS,sans-serif
 }
 html[lang=en]{--leading:1.78;--font-base:22px}
@@ -129,3 +129,37 @@ html[lang=en] .head .tc-reader-nav .brand-line .chapter span{display:block;font-
 @media screen and (min-width:1291px){html[lang=en] .head .tc-reader-nav .brand-line .chapter span{font-size:12px}}
 #main .caption bdi[dir=rtl], #main .plate figcaption {unicode-bidi:isolate}
 @media print{#main .diagramstage{break-inside:avoid}}
+
+/* Keep the Arabic edition’s illustration, panels and type hierarchy in the English reader. */
+html[lang=en] #main #human-awareness .cover #life-title{font-size:clamp(29px,3.55vw,57px);line-height:1.13;text-wrap:balance}
+html[lang=en] #main #human-awareness .cover #life-title span{font:400 .55em/1.38 var(--book);margin:.65em auto 0;color:var(--tone);max-width:23em;text-wrap:balance}
+#main #life-body .life-leaf h3 .jewel{margin-inline:0 .45em;flex-shrink:0}
+#main #life-body .life-leaf h3>span{line-height:1.32}
+#main #life-body h4>span{min-width:0}
+#main #life-body .aya{font-family:Amiri,TN,serif!important;letter-spacing:normal;font-weight:400}
+#main #life-body .q-block{margin:0 auto}
+#main #life-body .q-block .ayah-meaning.long{font-size:.96em;line-height:1.65}
+#main #life-body .q-block .verse-run{display:block;direction:rtl;line-height:1.95}
+#main #life-body .surah,#main #life-body .life-surah{direction:ltr;unicode-bidi:isolate;white-space:nowrap;letter-spacing:.015em}
+#main #life-body .bless,#notes-life .bless{font-family:Amiri,TN,serif;line-height:1}
+#main #life-body h4 .ayah-meaning{display:block;font-weight:700}
+html[lang=en] #main .life-jump{font-family:var(--ui);text-wrap:balance}
+#life-list .sub{padding-inline-start:2em}
+#main #notes-life .explain p{line-height:1.68}
+@media screen and (max-width:760px){
+ html[lang=en] #main #human-awareness .cover #life-title{font-size:clamp(29px,8.2vw,43px);max-width:19ch;margin:.4em auto}
+ html[lang=en] #main #human-awareness .cover #life-title span{font-size:.61em}
+ #main #life-body .life-leaf h3{font-size:1.23em}
+ #main #life-body .life-leaf h4{font-size:1.1em}
+}
+@media print{
+ html[lang=en] #main #human-awareness .cover #life-title{font-size:24pt}
+ #main #life-body h3,#main #life-body h4{break-after:avoid}
+ #main #life-body p{widows:3;orphans:3}
+}
+#notes #notes-life .sources{gap:.32em 1.15em;margin-top:.56em}
+#notes #notes-life .sources a{display:inline-flex;align-items:center;gap:.32em;color:var(--blue);font:400 14px/1.7 var(--ui);border-bottom:1px solid var(--sky2);margin:0 0 .25em}
+#notes #notes-life .sources a:hover{color:var(--accent);border-color:currentColor}
+#notes #notes-life .sources a .svg{width:14px;height:14px;flex-shrink:0;margin:0}
+#main #life-body .life-leaf h3>span{text-wrap:balance}
+@media print{#notes #notes-life .sources a{font-size:9pt;border:0}#notes #notes-life .sources a .svg{display:none}}
